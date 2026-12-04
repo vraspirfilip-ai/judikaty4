@@ -1,0 +1,69 @@
+{
+  "id": "NS:UD-22_Cdo_2544_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_2544_2026.pdf",
+  "spisova_znacka": "22 Cdo 2544/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-02",
+  "datum_zverejneni": "2026-12-02",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": true
+  },
+  "zpracovano": "2026-12-04T17:55:29+01:00",
+  "delka_textu": 43581,
+  "rozbor": {
+    "shrnuti": "Žalobkyně se domáhaly určení vlastnického práva k pozemku, k němuž je v katastru zapsán duplicitně i žalovaný, který namítal mimořádné vydržení podle § 1095 o. z. Odvolací soud změnil zamítavý rozsudek soudu prvního stupně a žalobě vyhověl, protože žalovaný podle něj neprokázal nepřetržitou dvacetiletou držbu, když pozemek v letech 2005–2022 užívala zemědělská společnost na základě nájmu odvozeného od duplicitního vlastníka. Nejvyšší soud rozsudek zrušil. Uzavřel, že samotné uzavření nájemní smlouvy duplicitním vlastníkem není způsobem zániku již nabyté držby podle § 1009 o. z. a že odvolací soud nevysvětlil, kdy a jak držba žalovaného zanikla. Odvolací soud navíc pro nadbytečnost neprovedl důkazy navržené k prokázání výkonu držby, a zatížil tak řízení vadou. Věc vrátil odvolacímu soudu k dalšímu řízení.",
+    "klicove_otazky": [
+      {
+        "otazka": "Zaniká již nabytá držba nemovité věci pro účely mimořádného vydržení podle § 1095 o. z. tím, že věc po určitou dobu obhospodařovala třetí osoba na základě nájmu uzavřeného s jinou osobou, která k téže věci uplatňuje vlastnické právo (duplicitním vlastníkem), aniž je zjištěn některý ze způsobů zániku držby podle § 1009 o. z.?",
+        "odpoved": "Ne; uzavření nájemní smlouvy duplicitním vlastníkem je výkonem jím tvrzeného vlastnického práva, nikoli samo o sobě zánikem držby jiné osoby, a jednou nabytá držba trvá, dokud není prokázáno její pozbytí (vzdání se, vypuzení, trvalá ztráta možnosti výkonu) podle § 1009 o. z."
+      },
+      {
+        "otazka": "Lze vyloučit výkon držby vlastnického práva k pozemku pouze proto, že bezprostřední zemědělské obhospodařování provádí třetí osoba, jestliže držitel nadále rozhoduje o způsobu hospodaření, čerpá dotace a hospodářský užitek a pozemek třetí osobě sám pronajal?",
+        "odpoved": "Ne; držba není totožná s bezprostředním užíváním a může být vykonávána prostřednictvím jiné osoby, přičemž je nutné zkoumat všechny projevy držby v jejich souvislostech a vysvětlit, proč okolnosti svědčící o nepřímé držbě jednoho duplicitního vlastníka nesvědčí i o držbě druhého."
+      },
+      {
+        "otazka": "Může odvolací soud v řízení o mimořádném vydržení odmítnout jako nadbytečné důkazy navržené k prokázání faktického výkonu držby (hospodaření, pohyb techniky, dotace, sklizeň) jen proto, že neprokazují právní titul užívání, a poté rozhodnout, že držba nebyla prokázána?",
+        "odpoved": "Ne; takový postup bez přesvědčivého odůvodnění odporuje právu na spravedlivý proces (čl. 36 odst. 1 Listiny) a je jinou vadou řízení ve smyslu § 242 odst. 3 o. s. ř., neboť důkazy směřovaly k objasnění faktického panství a kontinuity držby."
+      }
+    ],
+    "pravni_vety": [
+      "Uzavření nájemní smlouvy k pozemku duplicitním vlastníkem je výkonem jím tvrzeného vlastnického práva, nikoli samo o sobě právní skutečností způsobující zánik držby jiné osoby; rozhodující je, zda držitel v důsledku takového jednání skutečně pozbyl faktické ovládání věci nebo vůli držet ji pro sebe jako vlastník.",
+      "Jednou nabytá držba pro účely mimořádného vydržení trvá až do okamžiku, kdy je prokázáno její pozbytí některým ze způsobů podle § 1009 o. z.; držba není totožná s bezprostředním užíváním věci a může být vykonávána i prostřednictvím jiných osob."
+    ],
+    "vysledek": "rozsudek odvolacího soudu zrušen a věc vrácena Krajskému soudu v Praze k dalšímu řízení",
+    "pravni_oblast": "občanské právo hmotné",
+    "dotcene_predpisy": [
+      "§ 987 o. z.",
+      "§ 989 odst. 1 o. z.",
+      "§ 1009 o. z.",
+      "§ 1091 odst. 2 o. z.",
+      "§ 1095 o. z.",
+      "§ 3066 o. z.",
+      "§ 237 o. s. ř.",
+      "§ 242 odst. 3 o. s. ř.",
+      "§ 213 odst. 4 o. s. ř.",
+      "§ 243e o. s. ř.",
+      "čl. 36 odst. 1 Listiny"
+    ],
+    "klicova_slova": [
+      "mimořádné vydržení",
+      "držba",
+      "zánik držby",
+      "nepřímá držba",
+      "duplicitní vlastnictví",
+      "nájemní smlouva",
+      "opomenuté důkazy",
+      "určení vlastnického práva"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí rozvíjí a potvrzuje judikaturu k trvání a zániku držby při mimořádném vydržení v situaci duplicitního vlastnictví a nájmu uzavřeného druhým vlastníkem, ale nemění ustálenou praxi.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01J1ezvCnw7tkZjRpU4MXceB"
+}

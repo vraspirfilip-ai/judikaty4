@@ -1,0 +1,57 @@
+{
+  "id": "NS:UD-22_Cdo_2605_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_2605_2026.pdf",
+  "spisova_znacka": "22 Cdo 2605/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-04",
+  "datum_zverejneni": "2026-12-04",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": true
+  },
+  "zpracovano": "2026-12-04T17:55:29+01:00",
+  "delka_textu": 21145,
+  "rozbor": {
+    "shrnuti": "Žalobci se domáhali, aby se žalovaný zdržel obtěžování hlukem z místní komunikace. Soudy nižších stupňů žalobu zamítly, protože žalobci netvrdili a neprokázali konkrétní obdobné lokality pro srovnání hlukové zátěže, a další důkazy proto neprováděly. Nejvyšší soud dovolání shledal přípustným a důvodným. Tvrzení konkrétních obdobných lokalit není podmínkou úspěchu negatorní žaloby; srovnání s nimi je jen širším podkladem pro soudcův úsudek o přiměřenosti imisí. Rozsudky obou soudů zrušil a věc vrátil soudu prvního stupně, který musí zkoumat skutkový stav v dotčeném místě a provést navržené důkazy. Dovolání proti nákladovému výroku je objektivně nepřípustné.",
+    "klicove_otazky": [
+      {
+        "otazka": "Je úspěch žaloby na zdržení se obtěžování hlukem z pozemní komunikace podmíněn tím, že žalobce tvrdí a prokáže konkrétní jiné obdobné lokality pro srovnání hlukové zátěže?",
+        "odpoved": "Ne, přihlédnutí k jiným obdobným lokalitám není procesní povinností žalobce ani podmínkou provádění dokazování, ale širším podkladem pro konečný úsudek soudu o tom, zda imise přesahují míru přiměřenou poměrům (§ 1013 odst. 1 o. z.)."
+      },
+      {
+        "otazka": "Může soud při posuzování přiměřenosti hluku z komunikace odmítnout provedení navržených důkazů o hlukové zátěži (včetně autorizovaného měření nadlimitního hluku) s tím, že žalobce neoznačil srovnatelné lokality?",
+        "odpoved": "Ne, nejprve je třeba skutkově zjistit stav v dotčeném místě a teprve poté jej porovnat s obdobnými lokalitami; i bez srovnání může být zřejmé, že jde o imisi nepřiměřenou místním poměrům."
+      }
+    ],
+    "pravni_vety": [
+      "Tvrzení konkrétních obdobných lokalit žalobcem není podmínkou úspěšného uplatnění žaloby na zdržení se obtěžování hlukem; přihlédnutí k jiným obdobným lokalitám je širším podkladem pro úsudek soudu o tom, zda imise přesahují míru přiměřenou poměrům podle § 1013 odst. 1 o. z., a soud musí nejprve zjistit skutkový stav v dotčeném místě."
+    ],
+    "vysledek": "rozsudky odvolacího soudu i soudu prvního stupně zrušeny a věc vrácena soudu prvního stupně k dalšímu řízení; dovolání proti nákladovému výroku nepřípustné",
+    "pravni_oblast": "občanské právo hmotné",
+    "dotcene_predpisy": [
+      "§ 1013 odst. 1 o. z.",
+      "§ 237 o. s. ř.",
+      "§ 238 odst. 1 písm. h) o. s. ř.",
+      "§ 243e odst. 1 a 2 o. s. ř.",
+      "§ 243g odst. 1 o. s. ř."
+    ],
+    "klicova_slova": [
+      "imise",
+      "hluk",
+      "negatorní žaloba",
+      "sousedské právo",
+      "místní poměry",
+      "obdobné lokality",
+      "pozemní komunikace"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí upřesňuje v návaznosti na dosavadní judikaturu, že srovnání s jinými obdobnými lokalitami není povinností žalobce ani podmínkou provádění dokazování u negatorní žaloby proti hluku.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01J1ezvCnw7tkZjRpU4MXceB"
+}

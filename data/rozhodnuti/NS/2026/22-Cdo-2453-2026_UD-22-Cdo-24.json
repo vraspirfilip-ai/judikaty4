@@ -1,0 +1,59 @@
+{
+  "id": "NS:UD-22_Cdo_2453_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_2453_2026.pdf",
+  "spisova_znacka": "22 Cdo 2453/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-02",
+  "datum_zverejneni": "2026-12-02",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": true
+  },
+  "zpracovano": "2026-12-04T17:55:29+01:00",
+  "delka_textu": 12314,
+  "rozbor": {
+    "shrnuti": "Obec se domáhala určení vlastnictví k částem pozemků zastavěným místní komunikací, které dlouhodobě držela, případně práva odpovídajícího věcnému břemeni. Soud prvního stupně žalobě vyhověl, odvolací soud ji zamítl, protože pouhá realizace veřejnoprávních povinností obce (správa a údržba komunikace) nezakládá držbu ani vydržení pozemku. Nejvyšší soud potvrdil, že samotný výkon veřejnoprávních povinností ani obecné užívání komunikace k vydržení pozemku nevede. Odvolací soud však nesprávně uzavřel, že umístění komunikace na pozemku není pro držbu právně významné: je-li komunikace samostatnou věcí (stavbou) a obec užívá pozemek bez dohody s vlastníkem, je držitelkou pozemku v rozsahu zastavění. Rozsudek odvolacího soudu proto zrušil a věc mu vrátil, protože se nezabýval tím, zda je komunikace samostatnou věcí a na jakém základě obec pozemek užívala.",
+    "klicove_otazky": [
+      {
+        "otazka": "Je obec držitelkou pozemku zastavěného místní komunikací, která je samostatnou věcí (stavbou), jestliže pozemek užívá k umístění komunikace bez dohody s jeho vlastníkem?",
+        "odpoved": "Ano, užíváním pozemku je umístění stavby na něm, a pokud obec nevychází z dohody s vlastníkem či jiného odvozeného důvodu, je v rozsahu zastavění držitelkou pozemku; při užívání na základě dohody je jen detentorkou (§ 129 obč. zák., § 989 odst. 1 o. z.)."
+      },
+      {
+        "otazka": "Zakládá držbu pozemku a jeho vydržení obcí pouhá správa a údržba místní komunikace či její obecné užívání jako realizace veřejnoprávních povinností obce?",
+        "odpoved": "Ne, realizace veřejnoprávní povinnosti obce není výkonem soukromoprávního oprávnění a k vydržení pozemku nevede ani obecné užívání komunikace."
+      }
+    ],
+    "pravni_vety": [
+      "Pouhá realizace veřejnoprávních povinností obce týkajících se místní komunikace (její správa a údržba) ani obecné užívání komunikace nezakládá držbu pozemku pod komunikací a nevede k jeho vydržení.",
+      "Je-li místní komunikace samostatnou věcí odlišnou od pozemku a obec užívá pozemek k umístění komunikace bez dohody s jeho vlastníkem či jiného odvozeného právního důvodu, je v rozsahu zastavění držitelkou pozemku; užívá-li jej na základě dohody, je jen detentorkou."
+    ],
+    "vysledek": "dovolání přípustné a důvodné, rozsudek odvolacího soudu zrušen a věc vrácena k dalšímu řízení",
+    "pravni_oblast": "občanské právo hmotné",
+    "dotcene_predpisy": [
+      "§ 129 odst. 1 obč. zák.",
+      "§ 989 odst. 1 o. z.",
+      "§ 237 o. s. ř.",
+      "§ 241a odst. 1 o. s. ř.",
+      "§ 243e odst. 1 a 2 o. s. ř."
+    ],
+    "klicova_slova": [
+      "vydržení",
+      "držba pozemku",
+      "místní komunikace",
+      "obec",
+      "samostatná věc",
+      "stavba",
+      "veřejnoprávní povinnost",
+      "určení vlastnictví"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí rozvíjí a upřesňuje ustálenou judikaturu o držbě a vydržení pozemku pod místní komunikací obcí, zejména významem samostatné věci a důvodu užívání pozemku, nejde však o změnu judikatury.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01J1ezvCnw7tkZjRpU4MXceB"
+}

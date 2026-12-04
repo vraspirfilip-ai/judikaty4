@@ -1,0 +1,61 @@
+{
+  "id": "NS:UD-22_Cdo_7_2025",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_7_2025.pdf",
+  "spisova_znacka": "22 Cdo 7/2025",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-02",
+  "datum_zverejneni": "2026-12-02",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": true
+  },
+  "zpracovano": "2026-12-04T17:55:29+01:00",
+  "delka_textu": 26281,
+  "rozbor": {
+    "shrnuti": "Po zániku společného jmění manželů se žalobkyně domáhala vypořádání; odvolací soud valorizoval vnos žalovaného, který z výlučných prostředků hradil mimořádné splátky společného hypotečního úvěru na byt. Nejvyšší soud uvedl, že vnos spočívající v úhradě společného dluhu z výlučných prostředků jednoho z manželů se podle § 742 odst. 2 o. z. neváleorizuje a uplatní se jen v nominální hodnotě, protože nebyl vynaložen na majetek, jehož hodnotu lze zjišťovat. Odvolací soud navíc nezjistil, zda, kdy a jak žalovaný valorizaci uplatnil, a opomenul disparitu podílů stanovenou soudem prvního stupně u jiného bytu. Dovolání proti nákladovým výrokům odmítl jako nepřípustné, rozsudek odvolacího soudu zrušil a věc vrátil k dalšímu řízení. Jde o zkrácené písemné vyhotovení z úřední desky, ale odůvodnění je k dispozici.",
+    "klicove_otazky": [
+      {
+        "otazka": "Lze při vypořádání společného jmění manželů valorizovat vnos spočívající v tom, že jeden z manželů uhradil z výlučných prostředků společný dluh, například splátky hypotečního úvěru na pořízení společné nemovitosti?",
+        "odpoved": "Ne, takový vnos se uplatní jen v nominální hodnotě, protože podle § 742 odst. 2 ve spojení s § 495 o. z. se valorizuje jen vnos vynaložený na majetek, nikoli na splnění dluhu, a nelze vycházet z vývoje hodnoty majetku pořízeného z úvěru."
+      },
+      {
+        "otazka": "Může soud při vypořádání společného jmění manželů rozhodnout o valorizovaném vnosu, jestliže z jeho rozhodnutí není zřejmé, zda, kdy a jak byla valorizace vnosu řádně uplatněna?",
+        "odpoved": "Ne, vzhledem k dispoziční zásadě nelze bez návrhu na vypořádání vnosu ve valorizované výši o něm tak rozhodnout; rozhodnutí, z něhož není seznatelné včasné a řádné uplatnění valorizace, je neúplné a nesprávné."
+      }
+    ],
+    "pravni_vety": [
+      "Vnos spočívající v použití výlučných prostředků jednoho z manželů na úhradu společného dluhu lze při vypořádání společného jmění manželů uplatnit jen v nominální hodnotě; ve smyslu § 742 odst. 2 o. z. jej nelze valorizovat ani redukovat podle změny hodnoty majetku, k jehož pořízení byl dluh převzat.",
+      "Bez návrhu na vypořádání vnosu ve výši zohledňující tvrzenou valorizaci nelze o vnosu ve valorizované výši rozhodnout."
+    ],
+    "vysledek": "dovolání proti výrokům o nákladech řízení odmítnuto; rozsudek Městského soudu v Praze zrušen a věc vrácena k dalšímu řízení",
+    "pravni_oblast": "občanské právo hmotné",
+    "dotcene_predpisy": [
+      "§ 742 odst. 1 písm. c) o. z.",
+      "§ 742 odst. 2 o. z.",
+      "§ 495 o. z.",
+      "§ 237 o. s. ř.",
+      "§ 238 odst. 1 písm. h) o. s. ř.",
+      "§ 241a odst. 1 o. s. ř.",
+      "§ 243c odst. 1 o. s. ř.",
+      "§ 243e o. s. ř."
+    ],
+    "klicova_slova": [
+      "vypořádání společného jmění manželů",
+      "vnos",
+      "valorizace vnosu",
+      "společný dluh",
+      "hypoteční úvěr",
+      "disparita podílů",
+      "dispoziční zásada"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí řeší dosud nevyřešenou otázku, zda lze valorizovat vnos spočívající v úhradě společného dluhu z výlučných prostředků manžela, a navazuje na nález Pl. ÚS 23/24.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01J1ezvCnw7tkZjRpU4MXceB"
+}

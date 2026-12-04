@@ -1,0 +1,61 @@
+{
+  "id": "NS:UD-22_Cdo_2181_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_2181_2026.pdf",
+  "spisova_znacka": "22 Cdo 2181/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-04",
+  "datum_zverejneni": "2026-12-04",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": true
+  },
+  "zpracovano": "2026-12-04T17:55:29+01:00",
+  "delka_textu": 28757,
+  "rozbor": {
+    "shrnuti": "Žalobkyně, vlastnice paláce, se domáhala vyklizení prostor v prvním nadzemním a prvním a druhém podzemním podlaží budovy, které slouží jako vstup do metra a související zázemí. Odvolací soud potvrdil zamítnutí žaloby s tím, že podzemní prostory jsou součástí samostatné stavby metra ve vlastnictví žalované a nadzemní prostory jsou veřejným prostranstvím. Nejvyšší soud dovolání v části týkající se podzemních podlaží odmítl: posouzení, zda původní podzemní stavba zanikla a prostory patří ke stavbě metra, závisí na individuálním posouzení a odvolací soud se neodchýlil od judikatury. Napadený rozsudek zrušil ohledně nadzemního podlaží, protože závěr, že reklamní plochy třetích osob nelze vyklidit, ale lze se domáhat jen jejich odstranění, nebyl odůvodněn a odporuje ustálené praxi, podle níž je žaloba na vyklizení obranou proti trvajícímu zásahu do vlastnického práva (§ 1042 o. z.).",
+    "klicove_otazky": [
+      {
+        "otazka": "Může se vlastník nemovitosti domáhat vyklizení prostor, které jsou veřejným prostranstvím, od osoby, která v nich bez jeho souhlasu umístila věci překračující rozsah veřejného užívání (např. reklamní plochy třetích osob), nebo je odkázán jen na žalobu na odstranění konkrétních věcí?",
+        "odpoved": "Veřejné užívání prostor samo o sobě vyklizení nevylučuje; žaloba na vyklizení je ustálenou praxí uznaným prostředkem obrany proti trvajícímu zásahu do vlastnictví podle § 1042 o. z. a soud se jí musí věcně zabývat, případně vysvětlit, proč nepostačuje, a posoudit, u kterých věcí je důvodná."
+      },
+      {
+        "otazka": "Zanikne podzemní část původní budovy a stane se prostor součástí samostatné stavby metra, jestliže byly při jeho výstavbě části budovy odtěženy a nahrazeny novou stavbou, která je opřena o nosné zdi budovy, ale převažují prvky technického, funkčního a architektonického oddělení?",
+        "odpoved": "Ano; kritéria nelze stanovit zcela přesně a závisí na individuálním posouzení konkrétní věci, přičemž opření o nosné konstrukce a zásada vertikálního dělení staveb jsou jen dílčí kritéria, která mohou být převážena jinými prvky. Stavba podzemní může být samostatným předmětem právních vztahů."
+      }
+    ],
+    "pravni_vety": [
+      "Žaloba na vyklizení je ustálenou judikaturou uznaným prostředkem obrany vlastníka proti trvajícímu zásahu do vlastnického práva podle § 1042 o. z.; soud se jí musí věcně zabývat a nemůže vlastníka bez řádného odůvodnění odkázat na žalobu na odstranění jednotlivých věcí.",
+      "Zda podzemní část budovy zanikla a prostor je součástí samostatné stavby metra, nelze posoudit podle přesných kritérií, nýbrž na základě komplexního individuálního posouzení konkrétních okolností věci."
+    ],
+    "vysledek": "rozsudek odvolacího soudu zrušen ve výroku I ohledně prvního nadzemního podlaží, v závislých výrocích o nákladech a ve výroku II, věc vrácena odvolacímu soudu; dovolání ohledně prvního a druhého podzemního podlaží odmítnuto",
+    "pravni_oblast": "občanské právo hmotné",
+    "dotcene_predpisy": [
+      "§ 1042 o. z.",
+      "§ 237 o. s. ř.",
+      "§ 241a odst. 1 o. s. ř.",
+      "§ 157 odst. 2 o. s. ř.",
+      "§ 243c odst. 1 o. s. ř.",
+      "§ 243e o. s. ř.",
+      "§ 14b zákona č. 131/2000 Sb."
+    ],
+    "klicova_slova": [
+      "vyklizení nebytových prostor",
+      "stavba metra",
+      "podzemní stavba",
+      "zánik stavby",
+      "veřejné prostranství",
+      "negatorní žaloba",
+      "vlastnické právo",
+      "reklamní plochy"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí rozvíjí judikaturu o vlastnickém režimu podzemních částí staveb metra a potvrzuje, že veřejné užívání prostor nevylučuje žalobu na vyklizení, nejde však o změnu ani sjednocení judikatury.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01J1ezvCnw7tkZjRpU4MXceB"
+}

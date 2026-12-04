@@ -1,0 +1,63 @@
+{
+  "id": "NS:UD-22_Cdo_2247_2025",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_2247_2025.pdf",
+  "spisova_znacka": "22 Cdo 2247/2025",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-01",
+  "datum_zverejneni": "2026-12-01",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": true
+  },
+  "zpracovano": "2026-12-04T17:55:29+01:00",
+  "delka_textu": 16767,
+  "rozbor": {
+    "shrnuti": "Žalobci se domáhali určení promlčení služebnosti užívání pozemku, eventuálně jejího zrušení; služebnost byla mezitím vymazána z katastru nemovitostí na základě dohody účastníků, kterou obě strany považují za neúčinnou. Soudy obou stupňů obě žaloby zamítly, protože služebnost výmazem zanikla. Nejvyšší soud dovolání v části týkající se určení promlčení shledal nepřípustným, neboť po výmazu by rozhodnutí nemohlo vést ke změně zápisu v katastru a chybí naléhavý právní zájem. Ohledně zrušení služebnosti však odvolací soud pochybil: domněnka neexistence práva po výmazu z veřejného seznamu je vyvratitelná, a soud proto musel řešit účinnost dohody o zrušení služebnosti. Rozsudky soudů obou stupňů proto zrušil a věc vrátil soudu prvního stupně.",
+    "klicove_otazky": [
+      {
+        "otazka": "Zaniká služebnost výmazem z katastru nemovitostí provedeným na základě dohody účastníků, jejíž účinnost je mezi nimi sporná, nebo je domněnka neexistence práva podle § 980 odst. 2 o. z. vyvratitelná, takže soud musí účinnost dohody posoudit před rozhodnutím o žalobě na zrušení služebnosti?",
+        "odpoved": "Domněnka neexistence vymazaného práva je vyvratitelná, výmaz nezakládá nevyvratitelnou domněnku zániku; je-li dohoda o zrušení služebnosti neúčinná, služebnost nadále existuje, a soud proto nemůže zamítnout žalobu na zrušení služebnosti pro odpadnutí předmětu řízení, aniž by účinnost dohody posoudil (§ 980 odst. 2 o. z.)."
+      },
+      {
+        "otazka": "Je dán naléhavý právní zájem podle § 80 o. s. ř. na určení promlčení služebnosti, která již byla vymazána z katastru nemovitostí?",
+        "odpoved": "Ne, rozhodnutí vyhovující žalobě by již nemohlo být podkladem pro výmaz promlčené služebnosti z katastru podle § 618 o. z. ani by nevyřešilo spor o existenci práva, a proto naléhavý právní zájem chybí (§ 80 o. s. ř.)."
+      }
+    ],
+    "pravni_vety": [
+      "Výmaz práva z veřejného seznamu zakládá pouze vyvratitelnou domněnku jeho neexistence (§ 980 odst. 2 věta druhá o. z.); jestliže je dohoda o zrušení služebnosti, na jejímž základě byla služebnost vymazána, neúčinná, služebnost nadále existuje, ačkoliv není zapsána v katastru nemovitostí.",
+      "Určovací žaloba na určení promlčení služebnosti, která již byla vymazána z katastru nemovitostí, postrádá naléhavý právní zájem, neboť rozhodnutí by nemohlo být podkladem pro změnu zápisu v katastru ani by nevyřešilo spor účastníků o existenci práva."
+    ],
+    "vysledek": "Rozsudky odvolacího soudu a soudu prvního stupně zrušeny a věc vrácena soudu prvního stupně; dovolání proti výroku o nákladech odvolacího řízení odmítnuto.",
+    "pravni_oblast": "občanské právo hmotné",
+    "dotcene_predpisy": [
+      "§ 980 odst. 2 o. z.",
+      "§ 984 o. z.",
+      "§ 985 o. z.",
+      "§ 618 o. z.",
+      "§ 1300 o. z.",
+      "§ 80 o. s. ř.",
+      "§ 237 o. s. ř.",
+      "§ 241a odst. 1 o. s. ř.",
+      "§ 243e o. s. ř."
+    ],
+    "klicova_slova": [
+      "služebnost",
+      "výmaz z katastru nemovitostí",
+      "materiální publicita",
+      "domněnka neexistence práva",
+      "určovací žaloba",
+      "naléhavý právní zájem",
+      "promlčení služebnosti",
+      "zrušení služebnosti"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí rozvíjí a potvrzuje ustálenou judikaturu o vyvratitelnosti domněnky neexistence práva po výmazu z katastru a o chybějícím naléhavém právním zájmu na určení promlčení již vymazané služebnosti.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01J1ezvCnw7tkZjRpU4MXceB"
+}

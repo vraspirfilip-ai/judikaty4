@@ -6,8 +6,8 @@
   "US": true
  },
  "posledni_beh": {
-  "NS-deska": "2026-11-27",
-  "US": "2026-11-27"
+  "NS-deska": "2026-12-04",
+  "US": "2026-12-04"
  },
  "zname": {
   "NS:019BD35205FE8F35C1258E90004D6B33": {
@@ -76,9 +76,12 @@
    "stav": "preskoceno"
   },
   "NS:060618F0FEBB7883C1258E92004D0D1F": {
-   "datum": "2026-11-26",
+   "datum": "2026-12-04",
+   "den": "2026-11-26",
+   "duvod": "exekuce (podle AI rozboru)",
    "spzn": "21 Cdo 2196/2025",
-   "stav": "ok"
+   "stav": "vyrazeno",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/060618F0FEBB7883C1258E92004D0D1F?openDocument"
   },
   "NS:06B6215DB01B71F6C1258EA40052BA23": {
    "datum": "2026-11-26",
@@ -127,9 +130,12 @@
    "stav": "ok"
   },
   "NS:0AE412004D4F273CC1258E52004D53FD": {
-   "datum": "2026-11-26",
+   "datum": "2026-12-04",
+   "den": "2026-11-26",
+   "duvod": "exekuce (podle AI rozboru)",
    "spzn": "28 Cdo 1389/2026",
-   "stav": "ok"
+   "stav": "vyrazeno",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/0AE412004D4F273CC1258E52004D53FD?openDocument"
   },
   "NS:0B3469106911A866C1258E99004D554A": {
    "datum": "2026-11-26",
@@ -1345,9 +1351,12 @@
    "stav": "preskoceno"
   },
   "NS:82BEB9FE4C079E8CC1258DF5004D2AC5": {
-   "datum": "2026-11-26",
+   "datum": "2026-12-04",
+   "den": "2026-11-26",
+   "duvod": "exekuce (podle AI rozboru)",
    "spzn": "27 Cdo 1812/2025",
-   "stav": "ok"
+   "stav": "vyrazeno",
+   "url": "https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/82BEB9FE4C079E8CC1258DF5004D2AC5?openDocument"
   },
   "NS:832FE796BAE58CCAC1258E90004D6B23": {
    "datum": "2026-11-26",
@@ -2577,13 +2586,75 @@
    "stav": "preskoceno"
   },
   "NS:UD-21_Cdo_2446_2026": {
-   "datum": "2026-11-27",
+   "datum": "2026-12-04",
+   "den": "2026-11-27",
+   "duvod": "pracovní právo (podle AI rozboru)",
    "spzn": "21 Cdo 2446/2026",
+   "stav": "vyrazeno",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_21_Cdo_2446_2026.pdf"
+  },
+  "NS:UD-21_Cdo_2953_2025": {
+   "datum": "2026-12-04",
+   "den": "2026-12-04",
+   "duvod": "pracovní právo",
+   "spzn": "21 Cdo 2953/2025",
+   "stav": "vyrazeno",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_21_Cdo_2953_2025.pdf"
+  },
+  "NS:UD-22_Cdo_1622_2026": {
+   "datum": "2026-12-04",
+   "spzn": "22 Cdo 1622/2026",
    "stav": "ok"
   },
   "NS:UD-22_Cdo_1853_2026": {
    "datum": "2026-11-27",
    "spzn": "22 Cdo 1853/2026",
+   "stav": "ok"
+  },
+  "NS:UD-22_Cdo_2181_2026": {
+   "datum": "2026-12-04",
+   "spzn": "22 Cdo 2181/2026",
+   "stav": "ok"
+  },
+  "NS:UD-22_Cdo_2244_2026": {
+   "datum": "2026-12-04",
+   "den": "2026-12-04",
+   "duvod": "dědické právo",
+   "spzn": "22 Cdo 2244/2026",
+   "stav": "vyrazeno",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_2244_2026.pdf"
+  },
+  "NS:UD-22_Cdo_2247_2025": {
+   "datum": "2026-12-04",
+   "spzn": "22 Cdo 2247/2025",
+   "stav": "ok"
+  },
+  "NS:UD-22_Cdo_2453_2026": {
+   "datum": "2026-12-04",
+   "spzn": "22 Cdo 2453/2026",
+   "stav": "ok"
+  },
+  "NS:UD-22_Cdo_2544_2026": {
+   "datum": "2026-12-04",
+   "spzn": "22 Cdo 2544/2026",
+   "stav": "ok"
+  },
+  "NS:UD-22_Cdo_2605_2026": {
+   "datum": "2026-12-04",
+   "spzn": "22 Cdo 2605/2026",
+   "stav": "ok"
+  },
+  "NS:UD-22_Cdo_2886_2026": {
+   "datum": "2026-12-04",
+   "den": "2026-12-04",
+   "duvod": "restituce",
+   "spzn": "22 Cdo 2886/2026",
+   "stav": "vyrazeno",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_2886_2026.pdf"
+  },
+  "NS:UD-22_Cdo_7_2025": {
+   "datum": "2026-12-04",
+   "spzn": "22 Cdo 7/2025",
    "stav": "ok"
   },
   "NS:UD-23_Cdo_766_2026": {
@@ -2600,6 +2671,22 @@
    "stav": "vyrazeno",
    "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_24_Cdo_1781_2026.pdf"
   },
+  "NS:UD-24_Cdo_2591_2026": {
+   "datum": "2026-12-04",
+   "den": "2026-12-04",
+   "duvod": "dědické právo",
+   "spzn": "24 Cdo 2591/2026",
+   "stav": "vyrazeno",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_24_Cdo_2591_2026.pdf"
+  },
+  "NS:UD-24_Cdo_2842_2026": {
+   "datum": "2026-12-04",
+   "den": "2026-12-04",
+   "duvod": "rodinné právo (podle AI rozboru)",
+   "spzn": "24 Cdo 2842/2026",
+   "stav": "vyrazeno",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_24_Cdo_2842_2026.pdf"
+  },
   "NS:UD-24_Cdo_985_2026": {
    "datum": "2026-11-27",
    "den": "2026-11-27",
@@ -2607,6 +2694,11 @@
    "spzn": "24 Cdo 985/2026",
    "stav": "vyrazeno",
    "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_24_Cdo_985_2026.pdf"
+  },
+  "NS:UD-25_Cdo_1156_2026": {
+   "datum": "2026-12-04",
+   "duvod": "senát 25",
+   "stav": "preskoceno"
   },
   "NS:UD-25_Cdo_1466_2026": {
    "datum": "2026-11-27",
@@ -2746,6 +2838,43 @@
    "duvod": "senát 30",
    "stav": "preskoceno"
   },
+  "NS:UD-30_Cdo_312_2026": {
+   "datum": "2026-12-04",
+   "duvod": "senát 30",
+   "stav": "preskoceno"
+  },
+  "NS:UD-33_Cdo_1510_2026": {
+   "datum": "2026-12-04",
+   "duvod": "senát 33",
+   "stav": "preskoceno"
+  },
+  "NS:UD-33_Cdo_1838_2026": {
+   "datum": "2026-12-04",
+   "duvod": "senát 33",
+   "stav": "preskoceno"
+  },
+  "NS:UD-33_Cdo_1924_2025": {
+   "datum": "2026-12-04",
+   "duvod": "senát 33",
+   "stav": "preskoceno"
+  },
+  "NS:UD-33_Cdo_1960_2026": {
+   "datum": "2026-12-04",
+   "duvod": "senát 33",
+   "stav": "preskoceno"
+  },
+  "US:1-285-25_1": {
+   "datum": "2026-12-04",
+   "duvod": "rozhodnuto 2025-08-07",
+   "spzn": "I. ÚS 285/25",
+   "stav": "preskoceno"
+  },
+  "US:2-1824-24_1": {
+   "datum": "2026-12-04",
+   "duvod": "rozhodnuto 2025-04-02",
+   "spzn": "II. ÚS 1824/24",
+   "stav": "preskoceno"
+  },
   "US:2-2452-26_1": {
    "datum": "2026-11-27",
    "spzn": "II. ÚS 2452/26",
@@ -2815,6 +2944,12 @@
    "datum": "2026-11-26",
    "duvod": "rozhodnuto 2026-04-22",
    "spzn": "III. ÚS 643/24",
+   "stav": "preskoceno"
+  },
+  "US:4-3141-15_1": {
+   "datum": "2026-12-04",
+   "duvod": "rozhodnuto 2016-09-06",
+   "spzn": "IV. ÚS 3141/15",
    "stav": "preskoceno"
   }
  }

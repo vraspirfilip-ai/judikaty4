@@ -1,0 +1,65 @@
+{
+  "id": "NS:UD-22_Cdo_1622_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_22_Cdo_1622_2026.pdf",
+  "spisova_znacka": "22 Cdo 1622/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-03",
+  "datum_zverejneni": "2026-12-03",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": true
+  },
+  "zpracovano": "2026-12-04T17:55:29+01:00",
+  "delka_textu": 23536,
+  "rozbor": {
+    "shrnuti": "Šlo o vypořádání zaniklého společného jmění manželů, zejména nemovitostí, hypotečního úvěru a vnosů. Odvolací soud přikázal nemovitosti žalované v disparitním poměru 3:1 a zároveň jí zohlednil valorizovaný vnos. Nejvyšší soud dovolání žalobce i žalované částečně shledal přípustnými. Uzavřel, že okolnosti zakládající nárok na vypořádání vnosu (§ 742 odst. 1 písm. b) a c) o. z.) nelze znovu uplatnit jako důvod disparity podílů a že nemožnost přihlížet k vnosům nelze „dohánět“ zásluhovostí. Dále shledal vadu řízení, protože odvolací soud neprovedl důkaz o aktuální hodnotě podílových listů s odkazem na nespornost hodnoty. Napadený rozsudek proto zrušil a věc vrátil odvolacímu soudu.",
+    "klicove_otazky": [
+      {
+        "otazka": "Může soud při vypořádání společného jmění manželů zohlednit výlučné prostředky jednoho z manželů vynaložené na společný majetek (včetně splátek společného hypotečního úvěru) jak jako vnos, tak i jako důvod pro nerovnost vypořádacích podílů (disparitu)?",
+        "odpoved": "Ne, okolnosti zakládající nárok na vypořádání vnosu podle § 742 odst. 1 písm. b) a c) o. z. nelze zohlednit znovu jako důvod disparity; nemožnost přihlížet k vnosu nelze nahrazovat úvahami o zásluhovosti."
+      },
+      {
+        "otazka": "Má manžel, který z výlučných prostředků hradil společný dluh (splátky hypotéky), právo na náhradu vnosu podle § 742 odst. 1 písm. c) o. z. a jak se uplatní, pokud nebyl včas a řádně uplatněn?",
+        "odpoved": "Byl-li vnos včas a řádně uplatněn, musí jej soud vypořádat; pokud uplatněn nebyl, nelze jej zohlednit prostřednictvím disparity podílů."
+      },
+      {
+        "otazka": "Musí se odvolací soud zabývat tvrzením o zvýšení hodnoty společného majetku (podílových listů) nastalém po koncentraci řízení a důkazem k jeho prokázání, byla-li hodnota před soudem prvního stupně nesporná?",
+        "odpoved": "Ano, takové tvrzení a důkaz jsou výjimkou z koncentrace podle § 118b odst. 1 o. s. ř. a přípustnou novotou podle § 205a písm. f) o. s. ř.; odmítnutí důkazu pro nespornost hodnoty je vadou řízení."
+      }
+    ],
+    "pravni_vety": [
+      "Okolnosti, které zakládají nárok na vypořádání vnosu výlučných prostředků manžela do společného majetku podle § 742 odst. 1 o. z., nelze zohlednit též jako důvod pro nerovnost vypořádacích podílů; nemožnost přihlížet k vnosům nelze „dohánět“ úvahami o disparitě založenými na zásluhovosti.",
+      "Tvrzení o zvýšení hodnoty věci po koncentraci řízení a důkazní návrhy k jeho prokázání jsou výjimkou z koncentrace podle § 118b odst. 1 věty třetí o. s. ř. a jde o přípustnou novotu podle § 205a písm. f) o. s. ř., došlo-li ke zvýšení hodnoty po vyhlášení rozsudku soudu prvního stupně."
+    ],
+    "vysledek": "rozsudek odvolacího soudu zrušen a věc mu vrácena k dalšímu řízení",
+    "pravni_oblast": "občanské právo hmotné",
+    "dotcene_predpisy": [
+      "§ 742 odst. 1 písm. b) a c) o. z.",
+      "§ 237 o. s. ř.",
+      "§ 241a odst. 1 o. s. ř.",
+      "§ 120 odst. 4 o. s. ř.",
+      "§ 118b odst. 1 o. s. ř.",
+      "§ 205a písm. f) o. s. ř.",
+      "§ 243e odst. 1 a 2 o. s. ř."
+    ],
+    "klicova_slova": [
+      "společné jmění manželů",
+      "vypořádání",
+      "vnos",
+      "disparita podílů",
+      "hypoteční úvěr",
+      "zásluhovost",
+      "koncentrace řízení",
+      "podílové listy"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí potvrzuje a aplikuje ustálenou judikaturu o zákazu dvojího zohlednění vnosů a disparity podílů a upřesňuje vztah nespornosti hodnoty a koncentrace řízení, nepřináší však zásadně novou otázku.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01J1ezvCnw7tkZjRpU4MXceB"
+}
