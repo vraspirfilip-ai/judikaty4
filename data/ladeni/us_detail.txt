@@ -1,12 +1,10 @@
-https://nalus.usoud.cz/Search/GetText.aspx?sz=2-1824-24_1
+https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-25-25_1
 
 NALUS - databáze rozhodnutí Ústavního soudu
 
-II.ÚS 1824/24 ze dne 2. 4. 2025
+Pl.ÚS 25/25 ze dne 7. 10. 2026
 
-N 77/129 SbNU 368
-
-Odměna zmocněnce poškozené a doručování stížnosti proti rozhodnutí o přiznání odměny
+Církevní restituce – konflikt tvrzených právních titulů konfiskace
 
 Česká republika
 
@@ -16,16 +14,13 @@ NÁLEZ
 
 Jménem republiky
 
-Nález
-Ústavní soud rozhodl v senátu složeném z předsedy senátu Pavla Šámala, soudkyně zpravodajky Kateřiny Ronovské a soudkyně Dity Řepkové o ústavní stížnosti stěžovatelky JUDr. Petry Carvanové, advokátky, sídlem Huťská 1383, Kladno, proti usnesení Krajského soudu v Praze č. j. 13 To 121/2024-959 ze dne 7. 5. 2024, za účasti Krajského soudu v Praze jako účastníka řízení a Radima S. (jedná se o pseudonym) jako vedlejšího účastníka řízení, takto:
+Ústavní soud rozhodl v plénu složeném z předsedy soudu Josefa Baxy a soudkyň a soudců Michala Bartoně, Lucie Dolanské Bányaiové, Milana Hulmáka, Veroniky Křesťanové, Zdeňka Kühna, Tomáše Langáška, Jiřího Přibáně, Kateřiny Ronovské, Dity Řepkové, Martina Smolka, Jana Svatoně, Pavla Šámala (soudce zpravodaje), Jana Wintra a Daniely Zemanové o ústavní stížnosti evidované církevní právnické osoby Římskokatolická farnost - prelatura Český Krumlov, sídlem Horní 156, Český Krumlov, zastoupené JUDr. Jakubem Křížem, Ph.D., advokátem, sídlem Thákurova 676/3, Praha 6 - Dejvice, proti usnesení Nejvyššího soudu č. j. 28 Cdo 3518/2023-984 ze dne 14. prosince 2023, rozsudku Krajského soudu v Českých Budějovicích č. j. 7 Co 365/2023-955 ze dne 28. června 2023 a rozsudku Okresního soudu v Českých Budějovicích č. j. 34 C 422/2015-908 ze dne 10. října 2022, za účasti Nejvyššího soudu, Krajského soudu v Českých Budějovicích a Okresního soudu v Českých Budějovicích, jako účastníků řízení, a a) České republiky - Úřadu pro zastupování státu ve věcech majetkových, sídlem Rašínovo nábřeží 390/42, Praha 2 - Nové Město, a obchodních společností b) Rybářství Třeboň Hld. a. s., sídlem Rybářská 801, Třeboň, c) ODEON a. s., sídlem Josefská 425/25, Brno, a d) Táborská investiční a. s., sídlem 9. května 678/20, Tábor, zastoupených JUDr. Ing. Janem Zrzaveckým, Ph.D., advokátem, sídlem Vodičkova 710/31, Praha 1 - Nové Město, jako vedlejších účastnic řízení, takto:
 
-I. Usnesením Krajského soudu v Praze č. j. 13 To 121/2024-959 ze dne 7. 5. 2024 bylo porušeno základní právo stěžovatelky na soudní ochranu zaručené v čl. 36 odst. 1 Listiny základních práv a svobod ve spojení se základním právem na rovnost účastníků soudního řízení zaručeným čl. 37 odst. 3 Listiny základních práv a svobod a základním právem vyjádřit se ke všem prováděným důkazům zaručeným čl. 38 odst. 2 Listiny základních práv a svobod.
+Usnesením Nejvyššího soudu č. j. 28 Cdo 3518/2023-984 ze dne 14. prosince 2023, rozsudkem Krajského soudu v Českých Budějovicích č. j. 7 Co 365/2023-955 ze dne 28. června 2023 a rozsudkem Okresního soudu v Českých Budějovicích č. j. 34 C 422/2015-908 ze dne 10. října 2022 bylo porušeno právo stěžovatelky na soudní ochranu podle čl. 36 odst. 1 Listiny základních práv a svobod, a tato rozhodnutí se proto ruší.
 
-II. Usnesení Krajského soudu v Praze č. j. 13 To 121/2024-959 ze dne 7. 5. 2024 se ruší.
-
-Odůvodnění
-I. Skutkové okolnosti posuzované věci a obsah napadeného rozhodnutí
-1. Ústavní stížností podle čl. 87 odst. 1 písm. d) Ústavy České republiky (dále jen "Ústava") a § 72 a násl. zákona č. 182/1993 Sb., o Ústavním soudu, ve znění pozdějších předpisů, se stěžovatelka domáhá zrušení v záhlaví uvedeného rozhodnutí s tvrzením, že jím bylo porušeno její právo zaručené čl. 11 odst. 1, čl. 26 odst. 3, čl. 28, čl. 36 odst. 1 a čl. 37 odst. 3 Listiny základních práv a svobod (dále jen "Listina"). 
-2. Z ústavní stížnosti a vyžádaného soudního spisu vyplývá, že rozsudkem Okresního soudu v Kladně (dále jen "okresní soud") sp. zn. 2 T 6/2020 ze dne 12. 10. 2023 ve spojení s rozsudkem Krajského soudu v Praze (dále jen "krajský soud") sp. zn. 13 To 31/2024 ze dne 20. 2. 2024 byl vedlejší účastník pravomocně uznán vinným zločinem týrání osoby žijící ve společném obydlí podle § 199 odst. 1 a odst. 2 písm. b), d) trestního zákoníku a byl odsouzen k trestu odnětí svobody v trvání dvou let, jehož výkon byl podmíněně odložen na zkušební dobu v trvání tří let, a byla mu uložena povinnost nahradit poškozené (jeho manželce) náhradu nemajetkové újmy na zdraví odpovídající ztížení společenského uplatnění ve výši 206 376 Kč a náhradu nemajetkové újmy odpovídající ochraně osobnosti ve výši 100 000 Kč. 
-3. Usnesením okresního soudu č. j. 2 T 6/2020-952 ze dne 8. 4. 2024 byla s odkazem na § 151 odst. 6 ve spojení s § 151 odst. 2, 3 trestního řádu vedlejšímu účastníkovi uložena povinnost nahradit poškozené, která byla v postavení zvlášť zranitelné oběti a kterou jako zmocněnkyně zastupovala stěžovatelka, náklady potřebné k účelnému uplatnění nároku na náhradu újmy ve výši 72 600 Kč. Okresní soud stanovil odměnu za jeden úkon právní služby ve výši 9 540 Kč s odkazem na § 10 odst. 5 ve spojení s § 7 vyhlášky č. 177/1996 Sb., o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif), ve znění pozdějších předpisů. 
-4. Ke stížnosti vedlejšího účastníka krajský soud napadeným usnesením rozhodnutí okresního soudu zrušil a odměnu stěžovatelky stanovil v celkové výši 25 820,19 Kč. Krajský soud nesouhlasil s postupem okresního soudu, který rozhodl o povinnosti vedlejšího účastníka nahradit poškozené náklady potřebné k účelnému uplatnění nároku na náhradu škody s odkazem na § 151 odst. 6 trestního řádu, a zdůraznil, že povinnost lze přímo odsouzenému stanovit pouze podle § 154 odst. 1 trestního řádu. Krajský soud vysvětlil, že odměnu a náhradu hotových výdajů neměl okresní soud stanovit jako povinnost vedlejšího účastníka, nýbrž jako odměnu náležející přímo stěžovatelce, kterou bude moci následně stát podle § 155 odst. 5 trestního řádu požadovat po vedlejším účastníkovi. Krajský soud dále okresnímu soudu vytkl, že nepostupova
+Odůvodnění:
+I. Stručné shrnutí závěrů nálezu
+1. Ústavní soud se v posuzované věci zabýval nárokem církevní právnické osoby na restituci konfiskovaného majetku. Hodnotil, zda civilní soudy ústavně souladně vyřešily konflikt dvou tvrzených právních titulů konfiskace: konfiskace poválečným Československem před únorem 1948 podle Benešova dekretu č. 12/1945 Sb. a konfiskace komunistickým režimem po únoru 1948 podle zákona č. 142/1947 Sb., o revisi první pozemkové reformy. 
+2. Podle Ústavního soudu civilní soudy porušily stěžovatelčino právo na soudní ochranu, neboť řádně nezhodnotily, zda vůči ní (respektive její právní předchůdkyni) nastaly právní účinky tvrzené konfiskace podle Benešova dekretu, jinými slovy, zda byla naplněna výluka z restituce podle § 8 odst. 1 písm. h) zákona č. 428/2012 Sb., o majetkovém vyrovnání s církvemi a náboženskými společnostmi ("ZMV"). 
+3. Smyslem a účelem zákona o majetkovém vyrovnání s církvemi z roku 2012 bylo zmírnit některé majetkové křivdy, jež komunistický režim vůči církvím spáchal v rozhodném období od února 1948 do ledna 1990. Prostřednictvím určovací žaloby podle § 18 odst. 1 uvedeného zákona nelze zákonodárcem vymezený časový rámec obcházet. Církve se proto nemohou účinně domáhat určení vlastnického práva k majetku, který jim byl fakticky či právně zkonfiskován před únorem 1948. 
+4. Jelikož se restituce obecně dotýkají dávných historických událostí, je zřejmé, že i v rámci vypořádávání "církevních" restitucí často vznikají spory o tom, kdy a jak stát majetkovou křivdu způsobil. Pravý konflikt dvou tvrzených právních titulů konfiskace v rámci řízení o určovací žalobě církve podle § 18 odst. 1 ZMV (obdobně jako v jiných restitučních sporech) vzniká v případě, že žalující církevní právnická osoba na jedné straně tvrdí, že jí komunistický režim odňal majetek po únoru 1948 (ve smyslu § 5 ZMV), zatímco žalovaná strana tvrdí, že vlastnické právo k církevnímu majet

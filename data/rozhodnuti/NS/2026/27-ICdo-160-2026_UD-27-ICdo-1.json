@@ -1,0 +1,53 @@
+{
+  "id": "NS:UD-27_ICdo_160_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_27_ICdo_160_2026.pdf",
+  "spisova_znacka": "27 ICdo 160/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-10",
+  "datum_zverejneni": "2026-12-10",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 26250,
+  "rozbor": {
+    "shrnuti": "Insolvenční správkyně se po bývalém jednateli dlužníka domáhala plnění do majetkové podstaty podle § 66 odst. 1 písm. b) ZOK (ve znění od 1. 1. 2021) za porušení povinností jednatele před tímto datem. Insolvenční řízení bylo zahájeno 1. 2. 2021. Soudy nižších stupňů žalobu zamítly, protože všechna vytýkaná porušení předcházela účinnosti nové úpravy a žalovaný už nebyl jednatelem. Nejvyšší soud dovolání shledal přípustným a důvodným. Odkázal na ustálenou judikaturu, podle níž se na insolvenční řízení zahájená po 31. 12. 2020 použije § 66 odst. 1 písm. b) ZOK i na jednání před 1. 1. 2021, a jde o přípustnou nepravou retroaktivitu. Proto zrušil rozhodnutí odvolacího i insolvenčního soudu včetně nákladových výroků a věc vrátil insolvenčnímu soudu. Ostatními dovolacími otázkami se pro nadbytečnost nezabýval.",
+    "klicove_otazky": [
+      {
+        "otazka": "Lze § 66 odst. 1 písm. b) ZOK ve znění účinném od 1. 1. 2021 použít na porušení povinností člena statutárního orgánu přispívající k úpadku, k nimž došlo před tímto datem, bylo-li insolvenční řízení zahájeno až po 31. 12. 2020 a nebyl-li před 1. 1. 2021 pravomocně založen ručitelský závazek podle § 68 ZOK?",
+        "odpoved": "Ano, jde o přípustnou nepravou retroaktivitu: přechodné ustanovení čl. II bod 7 novely ponechává starou úpravu jen pro řízení zahájená před 1. 1. 2021, a nová úprava proto nezasahuje do již konstituovaných právních vztahů, neboť ručení podle § 68 ZOK vznikalo teprve konstitutivním rozhodnutím soudu."
+      }
+    ],
+    "pravni_vety": [
+      "Na insolvenční řízení zahájená po 31. prosinci 2020 se použije § 66 odst. 1 písm. b) zákona o obchodních korporacích ve znění účinném od 1. ledna 2021 i tehdy, přispěl-li člen statutárního orgánu porušením svých povinností k úpadku obchodní korporace před účinností nové právní úpravy; nejde o nepřípustnou pravou retroaktivitu, nebylo-li před 1. lednem 2021 pravomocným rozhodnutím založeno ručení podle § 68 téhož zákona ve znění účinném do 31. prosince 2020."
+    ],
+    "vysledek": "dovolání důvodné; rozsudek odvolacího soudu ve výrocích o věci samé a nákladech a rozsudek insolvenčního soudu zrušeny, stejně jako navazující usnesení o nákladech, věc vrácena Městskému soudu v Praze",
+    "pravni_oblast": "insolvenční právo",
+    "dotcene_predpisy": [
+      "§ 66 odst. 1 písm. b) z. o. k.",
+      "§ 68 z. o. k. (ve znění do 31. 12. 2020)",
+      "čl. II bod 7 zákona č. 33/2020 Sb.",
+      "§ 241a odst. 1 o. s. ř.",
+      "§ 243e odst. 1 a 2 o. s. ř."
+    ],
+    "klicova_slova": [
+      "odpovědnost jednatele",
+      "úpadek obchodní korporace",
+      "přechodné ustanovení",
+      "nepravá retroaktivita",
+      "incidenční spor",
+      "ručení člena orgánu",
+      "§ 66 ZOK"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí potvrzuje a aplikuje nedávno ustálenou judikaturu k časové působnosti § 66 odst. 1 písm. b) ZOK a opravuje odlišný závěr nižších soudů, sama však novou právní otázku nezavádí.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

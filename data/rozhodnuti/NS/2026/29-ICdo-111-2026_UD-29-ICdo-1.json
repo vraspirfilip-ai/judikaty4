@@ -1,0 +1,74 @@
+{
+  "id": "NS:UD-29_ICdo_111_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_111_2026.pdf",
+  "spisova_znacka": "29 ICdo 111/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-11",
+  "datum_zverejneni": "2026-12-11",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 68890,
+  "rozbor": {
+    "shrnuti": "Insolvenční správce se odpůrčí žalobou domáhal určení neúčinnosti dvou plateb dlužníka dodavateli (subdodavateli stavebních dílů) po splatnosti a vydání plnění do majetkové podstaty. Soudy nižších stupňů žalobu zamítly s odůvodněním, že platby naplnily výjimku podle § 241 odst. 5 písm. b) IZ. Nejvyšší soud shledal, že protiplnění za platbu je třeba posuzovat v rámci celého smluvního vztahu bez ohledu na časový odstup mezi provedením díla a zaplacením ceny, a že subdodávka není plněním ve prospěch investora. Závěr o náležité pečlivosti žalovaného však nemá oporu ve skutkových zjištěních, protože nebylo zjištěno ani shodně tvrzeno, že by žalovaný vyvinul jakoukoli aktivitu k rozpoznání úpadku dlužníka, přestože měl varovné signály v podobě opakovaných prodlení. Rozsudek odvolacího soudu proto zrušil a věc vrátil k dalšímu řízení, v němž musí žalovaného poučit podle § 118a odst. 3 o. s. ř. Rozhodnutí je dostupné ve zkrácené podobě s odůvodněním v textu.",
+    "klicove_otazky": [
+      {
+        "otazka": "Vyžaduje výjimka z neúčinnosti zvýhodňujícího právního jednání podle § 241 odst. 5 písm. b) IZ, aby přiměřené protiplnění bylo poskytnuto současně s odporovanou platbou ceny díla, nebo se přiměřenost protiplnění posuzuje v rámci celého smluvního vztahu ze smlouvy o dílo i při časovém odstupu mezi provedením díla a úhradou ceny?",
+        "odpoved": "Požadavek současnosti z § 241 odst. 5 písm. b) IZ nevyplývá; platba ceny díla se posuzuje v rámci celého vztahu ze smlouvy o dílo a rozhodná je přiměřenost provedeného díla, bez ohledu na časový odstup nebo prodlení dlužníka s úhradou."
+      },
+      {
+        "otazka": "Je plnění subdodavatele ve prospěch dlužníka jako objednatele, který dílo dále předává investorovi, plněním ve prospěch třetí osoby, takže nemůže být přiměřeným protiplněním podle § 241 odst. 5 písm. b) IZ?",
+        "odpoved": "Ne, subdodavatel plní dlužníku jako objednateli; že dlužník dílo následně předává investorovi, z plnění nečiní plnění ve prospěch třetí osoby."
+      },
+      {
+        "otazka": "Dostojí osoba, v jejíž prospěch dlužník platil, standardu náležité pečlivosti podle § 241 odst. 5 písm. b) IZ, jestliže měla varovné signály o platební morálce dlužníka, ale sama neučinila žádné kroky k prověření jeho schopnosti plnit, a lze nečinnost nahradit úvahou, že by úpadek stejně nezjistila?",
+        "odpoved": "Ne, osoba, která o problémech dlužníka s platební morálkou věděla nebo vědět měla, musí sama vyvinout úsilí ke zjištění rozhodných skutečností; pouhá nečinnost nepostačuje a nelze ji zhojit úvahou, že by úpadek stejně nezjistila."
+      },
+      {
+        "otazka": "Může standard náležité pečlivosti podle § 241 odst. 5 písm. b) IZ splnit osoba, která dlužníka včas prověřila ve veřejných databázích, a jaký význam má účast dlužníka na veřejných zakázkách?",
+        "odpoved": "Ano, podle okolností může stačit včasné a řádné prověření ve veřejných databázích; účast dlužníka na veřejných zakázkách nevylučuje úpadek, ale potvrzuje absenci veřejnoprávních nedoplatků (§ 74 odst. 1 písm. b) až d) zák. č. 134/2016 Sb.) a může být jednou z právně významných okolností."
+      }
+    ],
+    "pravni_vety": [
+      "Při posouzení výjimky podle § 241 odst. 5 písm. b) insolvenčního zákona se přiměřenost protiplnění za platbu ceny díla zkoumá v rámci celého vztahu ze smlouvy o dílo, bez ohledu na časový odstup mezi provedením díla a úhradou ceny; požadavek současného protiplnění z tohoto ustanovení nevyplývá.",
+      "Standardu náležité pečlivosti podle § 241 odst. 5 písm. b) insolvenčního zákona dostojí jen osoba, která při znalosti nebo povinné znalosti problémů dlužníka s platební morálkou sama vyvinula úsilí ke zjištění rozhodných skutečností; pouhá nečinnost nepostačuje, a to ani s odůvodněním, že by úpadek stejně nezjistila.",
+      "Požadovaný standard náležité pečlivosti závisí na okolnostech konkrétního obchodního styku, zejména na postavení stran, délce spolupráce a platební morálce dlužníka, a vyšší nároky lze klást na osobu, která měla varovné signály."
+    ],
+    "vysledek": "dovolání vyhověno, rozsudek Vrchního soudu v Praze zrušen včetně závislých nákladových výroků a věc vrácena odvolacímu soudu k dalšímu řízení",
+    "pravni_oblast": "insolvenční právo",
+    "dotcene_predpisy": [
+      "§ 241 odst. 1 až 5 IZ",
+      "§ 111 IZ",
+      "§ 237 IZ",
+      "§ 1908 o. z.",
+      "§ 2586 o. z.",
+      "§ 2610 o. z.",
+      "§ 120 odst. 3 o. s. ř.",
+      "§ 118a odst. 3 o. s. ř.",
+      "§ 213b o. s. ř.",
+      "§ 243e o. s. ř.",
+      "§ 74 odst. 1 zák. č. 134/2016 Sb."
+    ],
+    "klicova_slova": [
+      "odpůrčí žaloba",
+      "zvýhodňující právní jednání",
+      "náležitá pečlivost",
+      "přiměřené protiplnění",
+      "smlouva o dílo",
+      "obvyklý obchodní styk",
+      "veřejné zakázky",
+      "poučovací povinnost"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Rozhodnutí rozvíjí a sjednocuje výklad výjimky podle § 241 odst. 5 písm. b) IZ, zejména otázku časového odstupu protiplnění u smlouvy o dílo a standard náležité pečlivosti při varovných signálech.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

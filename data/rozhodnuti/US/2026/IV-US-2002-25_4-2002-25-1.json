@@ -1,0 +1,64 @@
+{
+  "id": "US:4-2002-25_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-2002-25_1",
+  "spisova_znacka": "IV. ÚS 2002/25",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-11-18",
+  "datum_zverejneni": "2026-12-07",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 48. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-48-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 41784,
+  "rozbor": {
+    "shrnuti": "Provozovatelka distribuční soustavy žalovala operátora trhu s elektřinou o vydání bezdůvodného obohacení ve výši zhruba 5,8 miliardy Kč. Šlo o příspěvky na podporu obnovitelných zdrojů (POZE) vybrané a odvedené ve výši 583 Kč/MWh za období od 2. 10. do 31. 12. 2013. Civilní soudy žalobu zamítly s tím, že cenové rozhodnutí ERÚ bylo v souladu se zákonem a stěžovatelka plnila na základě právního důvodu. Nejvyšší soud dovolání odmítl s odkazem na rozsudek 23 Cdo 2330/2022, který Ústavní soud mezitím zrušil nálezem III. ÚS 643/24. Ústavní soud shledal, že napadená rozhodnutí stojí na závěru neslučitelném s tímto nálezem, podle něhož byla výše příspěvku od 2. 10. 2013 zákonem omezena na 495 Kč/MWh. Rozhodnutí civilních soudů proto zrušil pro porušení práva na soudní ochranu, práva na ochranu vlastnictví a vázanosti soudce zákonem. Návrh na postoupení věci plénu nepřijal, proti rozhodnutím ERÚ stížnost odmítl jako nepřípustnou, protože civilní soudy mohou v řízení podle části páté o. s. ř. rozhodnutí ERÚ nahradit.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušují civilní soudy právo na soudní ochranu, právo na ochranu vlastnictví a vázanost soudce zákonem, jestliže zamítnou žalobu provozovatele distribuční soustavy na vydání bezdůvodného obohacení vůči operátorovi trhu pouze proto, že odvedené příspěvky POZE byly za rozhodné období vybrány v souladu s cenovým rozhodnutím ERÚ, ačkoli zákon od 2. 10. 2013 zastropoval příspěvek na nižší částku?",
+        "odpoved": "Ano. Soudce je podle čl. 95 odst. 1 Ústavy vázán zákonem, nikoli podzákonným předpisem, který je se zákonem v rozporu. Pokud soud aplikoval cenové rozhodnutí nad zákonný strop podle § 28 odst. 3 zákona POZE, porušil čl. 36 odst. 1 ve spojení s čl. 11 Listiny a čl. 95 odst. 1 Ústavy."
+      },
+      {
+        "otazka": "Lze závěry nálezu o nezákonnosti vybírání příspěvku POZE nad zákonný strop vztáhnout i na vztah mezi provozovatelem distribuční soustavy a operátorem trhu a použít je v řízeních, která probíhala už před jeho vydáním?",
+        "odpoved": "Ano. Sekundární povinnost provozovatele odvádět příspěvek logicky navazuje na primární povinnost zákazníka a závisí na ní. Podle čl. 89 odst. 2 Ústavy nález působí i v probíhajících řízeních (incidentní retrospektiva) a důvody pro jiný postup nejsou dány."
+      },
+      {
+        "otazka": "Zakládá nesoulad se závěry dřívějšího nálezu, nebo existence odlišného dřívějšího usnesení Ústavního soudu v obdobné věci důvod pro postoupení věci plénu podle § 23 zákona o Ústavním soudu?",
+        "odpoved": "Ne. Závazné jsou jen nálezy (čl. 89 odst. 2 Ústavy), nikoli usnesení. Dopad nálezu na další řízení ani očekávané ekonomické důsledky samy o sobě nezakládají důvod k postoupení věci plénu."
+      }
+    ],
+    "pravni_vety": [
+      "Soudce je při rozhodování vázán zákonem, nikoli podzákonným předpisem, který je se zákonem v rozporu. Pokud civilní soud založí rozhodnutí o nároku na bezdůvodné obohacení na aplikaci cenového rozhodnutí v rozsahu překračujícím zákonem stanovený strop příspěvku, poruší čl. 36 odst. 1 Listiny ve spojení s čl. 95 odst. 1 Ústavy."
+    ],
+    "vysledek": "Ústavní stížnosti částečně vyhověno: usnesení Nejvyššího soudu a rozsudky Městského soudu v Praze a Obvodního soudu pro Prahu 8 zrušeny; ve zbytku (rozhodnutí ERÚ) stížnost odmítnuta jako nepřípustná.",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 11 odst. 1 Listiny",
+      "čl. 11 odst. 5 Listiny",
+      "čl. 89 odst. 2 Ústavy",
+      "čl. 95 odst. 1 Ústavy",
+      "§ 28 odst. 3 zákona č. 165/2012 Sb.",
+      "§ 23 zákona o Ústavním soudu",
+      "§ 82 odst. 2 písm. a) zákona o Ústavním soudu",
+      "§ 250j odst. 2 o. s. ř."
+    ],
+    "klicova_slova": [
+      "příspěvek POZE",
+      "bezdůvodné obohacení",
+      "cenové rozhodnutí ERÚ",
+      "vázanost soudce zákonem",
+      "incidentní retrospektiva",
+      "ochrana vlastnictví",
+      "operátor trhu"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález promítá závěry nálezu III. ÚS 643/24 do sporu mezi provozovatelem distribuční soustavy a operátorem trhu a potvrzuje jejich závaznost a retroaktivní dopad do probíhajících řízení, bez nové právní otázky.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

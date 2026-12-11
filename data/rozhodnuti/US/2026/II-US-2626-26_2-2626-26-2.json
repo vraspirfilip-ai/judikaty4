@@ -1,0 +1,64 @@
+{
+  "id": "US:2-2626-26_2",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2626-26_2",
+  "spisova_znacka": "II. ÚS 2626/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-11-18",
+  "datum_zverejneni": "2026-12-07",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 48. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-48-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 30748,
+  "rozbor": {
+    "shrnuti": "Matka napadla ústavní stížností prozatímní rozhodnutí okresního soudu, kterým byla rodičům uložena střídavá péče 7:7 dnů. Namítala, že jí nebylo umožněno reagovat na vyjádření otce doručené až při jiném soudním roku, a že nezletilé děti neměly skutečnou možnost vyjádřit se ke konkrétní úpravě. Ústavní soud shledal námitku ohledně vyjádření otce nedůvodnou, protože matka měla při jiném soudním roku možnost se s ním seznámit a reagovat. Důvodná však byla námitka participace dětí: ustanovení procesního opatrovníka nestačí, soud musel zajistit skutečnou možnost dětí vyjádřit se, a vycházel navíc ze starého pohovoru s OSPOD. Soud proto deklaroval porušení práva na soudní ochranu podle čl. 36 odst. 1 Listiny, napadené usnesení však nezrušil, neboť již pozbylo účinků, a ostatní námitky shledal předčasnými.",
+    "klicove_otazky": [
+      {
+        "otazka": "Je splněna podmínka § 465b odst. 2 z. ř. s. poskytnutí možnosti vyjádřit se nezletilému před vydáním prozatímního rozhodnutí, jestliže soud pouze ustanovil dítěti opatrovníka, doručil mu návrh a umožnil mu vyjádření, aniž bylo zjištěno, že dítě bylo informováno a mělo možnost vyjádřit vlastní názor ke konkrétní úpravě?",
+        "odpoved": "Ne, podmínka není splněna; rozhodující je skutečná možnost dítěte vyjádřit se přiměřeně jeho věku a vyspělosti (čl. 12 Úmluvy o právech dítěte, § 465b odst. 2 z. ř. s.), kterou lze zajistit i prostřednictvím opatrovníka, jenž dítě informuje a zjistí jeho názor; pochybení se promítá do práva rodiče na soudní ochranu podle čl. 36 odst. 1 Listiny."
+      },
+      {
+        "otazka": "Vyžaduje právo dítěte vyjádřit se v řízení o vydání prozatímního rozhodnutí osobní slyšení dítěte nebo jeho opakované kontaktování před každým návrhem?",
+        "odpoved": "Ne, nejde o bezvýjimečný požadavek; způsob zajištění participace určuje nejlepší zájem dítěte, jeho věk, vyspělost a povaha řízení, a od dalšího zapojení dítěte lze upustit, pokud by představovalo nepřiměřenou zátěž, což musí soud odůvodnit konkrétními okolnostmi."
+      },
+      {
+        "otazka": "Je porušeno právo účastníka na soudní ochranu a rovnost účastníků, jestliže mu je vyjádření protistrany k návrhu na vydání prozatímního rozhodnutí předáno až při jiném soudním roku, avšak je mu umožněno se s ním seznámit a reagovat a nenamítá nedostatek času?",
+        "odpoved": "Ne, § 465b odst. 2 z. ř. s. nevyžaduje, aby soud po každém podání umožnil písemnou reakci; rozhodující je přiměřená možnost se s obsahem seznámit a vyjádřit se před vydáním rozhodnutí, bez podstatného znevýhodnění účastníka (čl. 36 odst. 1 a čl. 37 odst. 3 Listiny)."
+      }
+    ],
+    "pravni_vety": [
+      "Podmínku § 465b odst. 2 z. ř. s., aby před vydáním prozatímního rozhodnutí byla poskytnuta možnost vyjádřit se i nezletilému, nelze považovat za splněnou pouhým ustanovením procesního opatrovníka a poskytnutím prostoru k jeho vyjádření; soud musí zajistit, aby dítě mělo skutečnou možnost vyjádřit vlastní názor, a to způsobem odpovídajícím jeho věku, vyspělosti a nejlepšímu zájmu.",
+      "Právo dítěte vyjádřit se v řízení o prozatímním rozhodnutí nezakládá bezvýjimečný požadavek na osobní slyšení ani opakované kontaktování dítěte; možnost vyjádřit se lze zajistit i prostřednictvím opatrovníka, který dítě přiměřeně informuje, zjistí jeho názor a zeptá se, zda se chce jednání účastnit samo.",
+      "Zásada rovnosti účastníků v řízení o vydání prozatímního rozhodnutí nevyžaduje, aby soud po každém podání účastníka poskytoval ostatním totožný prostor k písemné reakci, pokud měli přiměřenou možnost se s podáním seznámit a vyjádřit se k němu před vydáním rozhodnutí."
+    ],
+    "vysledek": "Ústavní stížnosti vyhověno, konstatováno porušení práva stěžovatelky na soudní ochranu čl. 36 odst. 1 Listiny (deklaratorní výrok); návrh na zrušení usnesení zamítnut, neboť již pozbylo účinků.",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 37 odst. 3 Listiny",
+      "čl. 12 Úmluvy o právech dítěte",
+      "čl. 3 odst. 1 Úmluvy o právech dítěte",
+      "§ 465b odst. 2 z. ř. s.",
+      "§ 465e z. ř. s.",
+      "§ 75 odst. 1 zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "prozatímní rozhodnutí",
+      "participace dítěte",
+      "opatrovník",
+      "rovnost zbraní",
+      "právo na soudní ochranu",
+      "nejlepší zájem dítěte",
+      "deklaratorní výrok"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Nález upřesňuje požadavky na praktické zajištění participačních práv dítěte v nově zavedeném institutu prozatímního rozhodnutí, k němuž dosud neexistuje rozsáhlá judikatura.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

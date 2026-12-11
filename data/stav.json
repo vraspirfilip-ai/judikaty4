@@ -6,8 +6,8 @@
   "US": true
  },
  "posledni_beh": {
-  "NS-deska": "2026-12-04",
-  "US": "2026-12-04"
+  "NS-deska": "2026-12-11",
+  "US": "2026-12-11"
  },
  "zname": {
   "NS:019BD35205FE8F35C1258E90004D6B33": {
@@ -2579,11 +2579,24 @@
    "duvod": "kategorie E",
    "stav": "preskoceno"
   },
+  "NS:UD-20_Cdo_2240_2026": {
+   "datum": "2026-12-11",
+   "duvod": "senát 20",
+   "stav": "preskoceno"
+  },
   "NS:UD-21_Cdo_1473_2026": {
    "datum": "2026-11-27",
    "duvod": "vyhlášeno 2026-11-18",
    "spzn": "21 Cdo 1473/2026",
    "stav": "preskoceno"
+  },
+  "NS:UD-21_Cdo_2281_2025": {
+   "datum": "2026-12-11",
+   "den": "2026-12-11",
+   "duvod": "pracovní právo",
+   "spzn": "21 Cdo 2281/2025",
+   "stav": "vyrazeno",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_21_Cdo_2281_2025.pdf"
   },
   "NS:UD-21_Cdo_2446_2026": {
    "datum": "2026-12-04",
@@ -2663,6 +2676,11 @@
    "spzn": "23 Cdo 766/2026",
    "stav": "preskoceno"
   },
+  "NS:UD-23_ICdo_146_2025": {
+   "datum": "2026-12-11",
+   "spzn": "23 ICdo 146/2025",
+   "stav": "ok"
+  },
   "NS:UD-24_Cdo_1781_2026": {
    "datum": "2026-11-27",
    "den": "2026-11-27",
@@ -2705,6 +2723,11 @@
    "duvod": "senát 25",
    "stav": "preskoceno"
   },
+  "NS:UD-25_Cdo_14_2026": {
+   "datum": "2026-12-11",
+   "duvod": "senát 25",
+   "stav": "preskoceno"
+  },
   "NS:UD-25_Cdo_1555_2025": {
    "datum": "2026-11-27",
    "duvod": "senát 25",
@@ -2715,8 +2738,23 @@
    "duvod": "senát 25",
    "stav": "preskoceno"
   },
+  "NS:UD-25_Cdo_2259_2025": {
+   "datum": "2026-12-11",
+   "duvod": "senát 25",
+   "stav": "preskoceno"
+  },
   "NS:UD-25_Cdo_2328_2026": {
    "datum": "2026-11-27",
+   "duvod": "senát 25",
+   "stav": "preskoceno"
+  },
+  "NS:UD-25_Cdo_2834_2025": {
+   "datum": "2026-12-11",
+   "duvod": "senát 25",
+   "stav": "preskoceno"
+  },
+  "NS:UD-25_Cdo_783_2025": {
+   "datum": "2026-12-11",
    "duvod": "senát 25",
    "stav": "preskoceno"
   },
@@ -2728,6 +2766,11 @@
   "NS:UD-26_Cdo_1783_2026": {
    "datum": "2026-11-27",
    "spzn": "26 Cdo 1783/2026",
+   "stav": "ok"
+  },
+  "NS:UD-26_Cdo_1788_2026": {
+   "datum": "2026-12-11",
+   "spzn": "26 Cdo 1788/2026",
    "stav": "ok"
   },
   "NS:UD-26_Cdo_2008_2026": {
@@ -2761,11 +2804,31 @@
    "spzn": "26 Cdo 2423/2026",
    "stav": "ok"
   },
+  "NS:UD-27_Cdo_2010_2025": {
+   "datum": "2026-12-11",
+   "spzn": "27 Cdo 2010/2025",
+   "stav": "ok"
+  },
+  "NS:UD-27_Cdo_700_2026": {
+   "datum": "2026-12-11",
+   "spzn": "27 Cdo 700/2026",
+   "stav": "ok"
+  },
+  "NS:UD-27_Cdo_762_2026": {
+   "datum": "2026-12-11",
+   "spzn": "27 Cdo 762/2026",
+   "stav": "ok"
+  },
   "NS:UD-27_ICdo_126_2025": {
    "datum": "2026-11-27",
    "duvod": "vyhlášeno 2026-11-16",
    "spzn": "27 ICdo 126/2025",
    "stav": "preskoceno"
+  },
+  "NS:UD-27_ICdo_160_2026": {
+   "datum": "2026-12-11",
+   "spzn": "27 ICdo 160/2026",
+   "stav": "ok"
   },
   "NS:UD-28_Cdo_1719_2026": {
    "datum": "2026-11-27",
@@ -2779,11 +2842,24 @@
    "spzn": "28 Cdo 302/2026",
    "stav": "preskoceno"
   },
+  "NS:UD-28_Cdo_670_2026": {
+   "datum": "2026-12-11",
+   "den": "2026-12-11",
+   "duvod": "restituce",
+   "spzn": "28 Cdo 670/2026",
+   "stav": "vyrazeno",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_28_Cdo_670_2026.pdf"
+  },
   "NS:UD-28_Cdo_796_2026": {
    "datum": "2026-11-27",
    "duvod": "vyhlášeno 2026-11-16",
    "spzn": "28 Cdo 796/2026",
    "stav": "preskoceno"
+  },
+  "NS:UD-29_Cdo_2788_2025": {
+   "datum": "2026-12-11",
+   "spzn": "29 Cdo 2788/2025",
+   "stav": "ok"
   },
   "NS:UD-29_Cdo_730_2026": {
    "datum": "2026-11-27",
@@ -2803,11 +2879,36 @@
    "spzn": "29 ICdo 110/2026",
    "stav": "preskoceno"
   },
+  "NS:UD-29_ICdo_111_2026": {
+   "datum": "2026-12-11",
+   "spzn": "29 ICdo 111/2026",
+   "stav": "ok"
+  },
   "NS:UD-29_ICdo_141_2026": {
    "datum": "2026-11-27",
    "duvod": "vyhlášeno 2026-11-12",
    "spzn": "29 ICdo 141/2026",
    "stav": "preskoceno"
+  },
+  "NS:UD-29_ICdo_149_2026": {
+   "datum": "2026-12-11",
+   "spzn": "29 ICdo 149/2026",
+   "stav": "ok"
+  },
+  "NS:UD-29_ICdo_163_2024": {
+   "datum": "2026-12-11",
+   "spzn": "29 ICdo 163/2024",
+   "stav": "ok"
+  },
+  "NS:UD-29_ICdo_181_2025": {
+   "datum": "2026-12-11",
+   "spzn": "29 ICdo 181/2025",
+   "stav": "ok"
+  },
+  "NS:UD-29_ICdo_191_2024": {
+   "datum": "2026-12-11",
+   "spzn": "29 ICdo 191/2024",
+   "stav": "ok"
   },
   "NS:UD-29_ICdo_192_2024": {
    "datum": "2026-11-27",
@@ -2848,6 +2949,11 @@
    "duvod": "senát 33",
    "stav": "preskoceno"
   },
+  "NS:UD-33_Cdo_1650_2026": {
+   "datum": "2026-12-11",
+   "duvod": "senát 33",
+   "stav": "preskoceno"
+  },
   "NS:UD-33_Cdo_1838_2026": {
    "datum": "2026-12-04",
    "duvod": "senát 33",
@@ -2862,6 +2968,31 @@
    "datum": "2026-12-04",
    "duvod": "senát 33",
    "stav": "preskoceno"
+  },
+  "NS:UD-33_Cdo_2191_2026": {
+   "datum": "2026-12-11",
+   "duvod": "senát 33",
+   "stav": "preskoceno"
+  },
+  "NS:UD-33_Cdo_2289_2026": {
+   "datum": "2026-12-11",
+   "duvod": "senát 33",
+   "stav": "preskoceno"
+  },
+  "NS:UD-33_Cdo_443_2026": {
+   "datum": "2026-12-11",
+   "duvod": "senát 33",
+   "stav": "preskoceno"
+  },
+  "NS:UD-33_Cdo_608_2025": {
+   "datum": "2026-12-11",
+   "duvod": "senát 33",
+   "stav": "preskoceno"
+  },
+  "US:1-1897-26_1": {
+   "datum": "2026-12-11",
+   "spzn": "I. ÚS 1897/26",
+   "stav": "ok"
   },
   "US:1-285-25_1": {
    "datum": "2026-12-04",
@@ -2884,6 +3015,11 @@
    "datum": "2026-11-27",
    "duvod": "zveřejněno 2026-11-18",
    "stav": "preskoceno"
+  },
+  "US:2-2626-26_2": {
+   "datum": "2026-12-11",
+   "spzn": "II. ÚS 2626/26",
+   "stav": "ok"
   },
   "US:2-2784-26_1": {
    "datum": "2026-11-27",
@@ -2923,6 +3059,11 @@
    "duvod": "zveřejněno 2026-11-18",
    "stav": "preskoceno"
   },
+  "US:3-2839-25_1": {
+   "datum": "2026-12-11",
+   "spzn": "III. ÚS 2839/25",
+   "stav": "ok"
+  },
   "US:3-2954-11_2": {
    "datum": "2026-11-27",
    "duvod": "rozhodnuto 2012-03-30",
@@ -2946,11 +3087,26 @@
    "spzn": "III. ÚS 643/24",
    "stav": "preskoceno"
   },
+  "US:4-2002-25_1": {
+   "datum": "2026-12-11",
+   "spzn": "IV. ÚS 2002/25",
+   "stav": "ok"
+  },
   "US:4-3141-15_1": {
    "datum": "2026-12-04",
    "duvod": "rozhodnuto 2016-09-06",
    "spzn": "IV. ÚS 3141/15",
    "stav": "preskoceno"
+  },
+  "US:4-363-25_1": {
+   "datum": "2026-12-11",
+   "spzn": "IV. ÚS 363/25",
+   "stav": "ok"
+  },
+  "US:Pl-25-25_1": {
+   "datum": "2026-12-11",
+   "spzn": "Pl. ÚS 25/25",
+   "stav": "ok"
   }
  }
 }

@@ -1,0 +1,61 @@
+{
+  "id": "NS:UD-27_Cdo_2010_2025",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_27_Cdo_2010_2025.pdf",
+  "spisova_znacka": "27 Cdo 2010/2025",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-08",
+  "datum_zverejneni": "2026-12-08",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 19976,
+  "rozbor": {
+    "shrnuti": "Žalobkyně, společnice s. r. o., požadovala po společnosti informace o soudním řízení, jehož je společnost účastnicí. Žádost vznesla na valné hromadě a později ji upřesnila předžalobní výzvou. Soud prvního stupně žalobě vyhověl, odvolací soud ji zamítl, protože žádost z valné hromady shledal pro neurčitost zdánlivou a navíc uvedl, že § 155 z. o. k. nelze obcházet § 44 o. s. ř. Nejvyšší soud dovolání shledal přípustným a důvodným. Podle ustálené judikatury nelze na určitost žádosti společníka klást přehnané nároky, a pokud je zřejmé, jaké informace žádá, je žádost určitá. Důvody odmítnutí informací jsou navíc taxativně vymezeny v § 156 odst. 1 z. o. k. Rozsudek odvolacího soudu proto zrušil a věc mu vrátil k dalšímu řízení.",
+    "klicove_otazky": [
+      {
+        "otazka": "Je dostatečně určitá žádost společníka společnosti s ručením omezeným vznesená na valné hromadě o poskytnutí informací o soudním řízení, jehož je společnost účastníkem, jestliže je z okolností zřejmé, jakého řízení a jakých informací se týká, ač společník nespecifikoval konkrétní dokumenty?",
+        "odpoved": "Ano, žádost je určitá. Společník nezná obsah požadovaných informací, a proto na popis nelze klást přehnané nároky; žádost se posuzuje podle obsahu a okolností (§ 155 z. o. k., § 553, § 555 odst. 1, § 556 odst. 1 o. z.)."
+      },
+      {
+        "otazka": "Lze jednatelem společnosti s ručením omezeným odmítnout poskytnutí informací o soudním řízení společnosti s odkazem na úpravu nahlížení do spisu podle § 44 o. s. ř. jako na úpravu zvláštní k právu společníka na informace?",
+        "odpoved": "Ne, poskytnutí informací podle § 155 z. o. k. lze odmítnout jen z důvodů taxativně vymezených v § 156 odst. 1 z. o. k. Společník tu nežádá zpřístupnění soudního spisu, ale informace související s účastí společnosti v řízení."
+      }
+    ],
+    "pravni_vety": [
+      "Žádost společníka o poskytnutí informací podle § 155 zákona o obchodních korporacích je určitá, je-li z jejího obsahu a okolností, za nichž byla uplatněna, zřejmé, jakých informací se společník domáhá; společník nemusí vyjmenovat konkrétní dokumenty, které mu nejsou známy.",
+      "Poskytnutí informací společníkovi podle § 155 zákona o obchodních korporacích lze odmítnout jen z důvodů uvedených v § 156 odst. 1 téhož zákona; úprava nahlížení do soudního spisu podle § 44 o. s. ř. není důvodem k jejich odmítnutí."
+    ],
+    "vysledek": "Rozsudek odvolacího soudu zrušen a věc mu vrácena k dalšímu řízení.",
+    "pravni_oblast": "obchodní a korporátní právo",
+    "dotcene_predpisy": [
+      "§ 155 z. o. k.",
+      "§ 156 odst. 1 z. o. k.",
+      "§ 553 o. z.",
+      "§ 555 odst. 1 o. z.",
+      "§ 556 odst. 1 o. z.",
+      "§ 44 o. s. ř.",
+      "§ 237 o. s. ř.",
+      "§ 243e o. s. ř."
+    ],
+    "klicova_slova": [
+      "právo společníka na informace",
+      "s. r. o.",
+      "určitost žádosti",
+      "výklad právního jednání",
+      "důvody odmítnutí informací",
+      "valná hromada",
+      "nahlížení do spisu"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí potvrzuje a rozvíjí ustálenou judikaturu o určitosti žádosti společníka o informace a o taxativnosti důvodů odmítnutí, aniž by měnilo či sjednocovalo judikaturu.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

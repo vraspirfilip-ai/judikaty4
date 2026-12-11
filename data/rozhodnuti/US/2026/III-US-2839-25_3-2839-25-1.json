@@ -1,0 +1,60 @@
+{
+  "id": "US:3-2839-25_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2839-25_1",
+  "spisova_znacka": "III. ÚS 2839/25",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-11-19",
+  "datum_zverejneni": "2026-12-07",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 48. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-48-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 28045,
+  "rozbor": {
+    "shrnuti": "Veřejnoprávní vysílatel napadl ústavní stížností rozsudky městského soudu a Nejvyššího správního soudu, které zamítly jeho žalobu a kasační stížnost proti doměření DPH za rok 2014. Napadený rozsudek NSS (5. senát) aproboval implicitní vypořádání žalobní námitky o nesprávné vstupní hodnotě přijatých plnění při použití výnosové metody. První senát téhož soudu však o čtyři měsíce dříve ve skutkově i právně srovnatelné věci téhož stěžovatele, týkající se jiných zdaňovacích období, tutéž kasační námitku shledal důvodnou a rozsudek městského soudu zrušil pro nepřezkoumatelnost. Ústavní soud uzavřel, že pátý senát tím, že se od dřívějšího rozsudku odchýlil a svůj odlišný závěr vůbec nezdůvodnil, porušil princip předvídatelnosti rozhodování a právo na soudní ochranu. Rozsudek NSS proto zrušil, návrh na zrušení rozsudku městského soudu odmítl jako nepřípustný, protože prostor pro nápravu je dán v řízení před NSS.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušuje právo na soudní ochranu a princip předvídatelnosti rozhodování to, že senát nejvyššího správního soudu ve skutkově a právně srovnatelné věci téhož účastníka posoudí shodnou kasační námitku nepřezkoumatelnosti opačně než jiný senát téhož soudu, aniž se s jeho dřívějším rozsudkem v odůvodnění vypořádá?",
+        "odpoved": "Ano, odlišné rozhodnutí v obdobné věci bez náležitého vysvětlení důvodů porušuje princip předvídatelnosti a tím právo na soudní ochranu a spravedlivý proces podle čl. 36 odst. 1 Listiny a čl. 6 odst. 1 Úmluvy."
+      },
+      {
+        "otazka": "Je pro posouzení porušení principu předvídatelnosti rozhodování významné, zda soud o dřívějším rozhodnutí vlastního jiného senátu v obdobné věci věděl nebo zda se na ně účastník výslovně odvolával?",
+        "odpoved": "Ne, soud musí zajistit vnitřní mechanismy, aby k rozdílnému rozhodování nedocházelo, a musí znát vlastní judikaturu včetně rozhodnutí jiných senátů, takže je lhostejné, zda se účastník skutkové podobnosti domáhal."
+      }
+    ],
+    "pravni_vety": [
+      "Soud, který ve skutkově a právně obdobné věci rozhodne odlišně než dříve, je povinen se v odůvodnění výslovně vypořádat se svým dřívějším rozhodnutím a vysvětlit důvody odlišného závěru; jinak porušuje princip předvídatelnosti rozhodování a právo na soudní ochranu.",
+      "Pro ústavněprávní hodnocení odlišného rozhodnutí v obdobné věci není rozhodné, zda soud o dřívějším rozhodnutí věděl ani zda se účastník skutkové podobnosti výslovně dovolával, neboť soud musí znát svou vlastní judikaturu včetně rozhodnutí jiných senátů."
+    ],
+    "vysledek": "ústavní stížnosti částečně vyhověno, rozsudek Nejvyššího správního soudu zrušen; ve zbytku (návrh na zrušení rozsudku městského soudu) odmítnuta",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 6 odst. 1 Úmluvy",
+      "čl. 1 odst. 1 Ústavy",
+      "čl. 1 Listiny",
+      "čl. 37 odst. 3 Listiny",
+      "§ 82 odst. 2 písm. a) zákona o Ústavním soudu",
+      "§ 82 odst. 3 písm. a) zákona o Ústavním soudu",
+      "§ 75 odst. 1 zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "předvídatelnost rozhodování",
+      "rozdílné rozhodování senátů",
+      "nepřezkoumatelnost",
+      "právo na soudní ochranu",
+      "Nejvyšší správní soud",
+      "DPH odpočet",
+      "veřejnoprávní vysílání"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález navazuje na ustálenou judikaturu o předvídatelnosti rozhodování a aplikuje ji na rozdílné rozhodování dvou senátů téhož soudu bez zdůvodnění, bez zásadně nového právního závěru.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

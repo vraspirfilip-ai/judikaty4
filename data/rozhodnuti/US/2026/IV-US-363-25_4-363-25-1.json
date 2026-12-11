@@ -1,0 +1,64 @@
+{
+  "id": "US:4-363-25_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-363-25_1",
+  "spisova_znacka": "IV. ÚS 363/25",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-11-18",
+  "datum_zverejneni": "2026-12-07",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 48. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-48-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 19863,
+  "rozbor": {
+    "shrnuti": "Stěžovatelka se domáhala zrušení usnesení Nejvyššího soudu, kterým bylo odmítnuto její dovolání proti rozsudku krajského soudu zamítajícímu žalobu o doplatek ceny díla z důvodu uspokojení pohledávky. Nejvyšší soud dovolání odmítl s tím, že rozhodnutí krajského soudu stojí na dvou samostatných důvodech nezpůsobilosti protipohledávek k započtení a že se krajský soud neodchýlil od judikatury k § 1987 odst. 2 o. z. Ústavní soud shledal, že krajský soud spatřoval jedinou překážku započtení v nejistotě a neurčitosti pohledávek, a že tedy druhý samostatný důvod neexistoval. Nejvyšší soud navíc nesprávně předpokládal, že krajský soud zohlednil původ pohledávek z téhož smluvního vztahu, a nevypořádal se s podstatou dovolací argumentace. Ústavní soud proto shledal porušení práva na soudní ochranu a napadené usnesení zrušil.",
+    "klicove_otazky": [
+      {
+        "otazka": "Lze dovolání odmítnout jako nepřípustné pro dva samostatné důvody rozhodnutí odvolacího soudu, jestliže z odůvodnění odvolacího soudu plyne, že jedinou překážkou započtení byla nejistota a neurčitost pohledávek podle § 1987 odst. 2 o. z.?",
+        "odpoved": "Ne, takový postup je založen na nesprávném posouzení důvodů rozhodnutí odvolacího soudu; pokud nejde o dva samostatné důvody, nelze dovolání odmítnout pro nezpochybnění jednoho z nich, a dovolatel tím je zkrácen na právu na soudní ochranu podle čl. 36 odst. 1 Listiny."
+      },
+      {
+        "otazka": "Porušuje právo na soudní ochranu dovolací soud, který dovolání proti rozhodnutí o nezpůsobilosti pohledávky k započtení pro její nejistotu či neurčitost odmítne s odůvodněním, že soudy zohlednily původ vzájemných pohledávek v téže smlouvě, ačkoli z odůvodnění odvolacího soudu nic takového neplyne?",
+        "odpoved": "Ano, závěr o neodchýlení se od ustálené judikatury k § 1987 odst. 2 o. z. postrádá oporu v obsahu napadeného rozhodnutí a nereaguje na podstatu dovolací argumentace, čímž je porušen čl. 36 odst. 1 Listiny."
+      },
+      {
+        "otazka": "Lze za účinnosti současného občanského zákoníku bez dalšího použít judikaturu, podle níž je kompenzační projev neurčitý, pokud nestanoví pořadí započítávaných pohledávek, aniž se zohlední § 1982 odst. 2 ve spojení s § 1933 o. z.?",
+        "odpoved": "Ústavní soud s odkazem na svůj nález sp. zn. III. ÚS 78/25 uvedl, že takovou judikaturu nelze bez dalšího použít, protože nezohledňuje možnost podpůrně určit pořadí pohledávek podle § 1982 odst. 2 ve spojení s § 1933 o. z."
+      }
+    ],
+    "pravni_vety": [
+      "Spočívá-li rozhodnutí odvolacího soudu ve skutečnosti na jediném právním důvodu, nelze dovolání odmítnout jako nepřípustné z důvodu, že dovolatel nezpochybnil jiný, domněle samostatný důvod rozhodnutí.",
+      "Dovolací soud porušuje právo na soudní ochranu, jestliže odmítne dovolání s odůvodněním, že se odvolací soud neodchýlil od ustálené judikatury, ačkoli ve skutečnosti odvolací soud rozhodné okolnosti, o něž se judikatura opírá, vůbec nezohlednil, a nevypořádá se tak s podstatou dovolací argumentace."
+    ],
+    "vysledek": "ústavní stížnosti vyhověno, usnesení Nejvyššího soudu zrušeno pro porušení čl. 36 odst. 1 Listiny",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 89 odst. 2 Ústavy",
+      "§ 1987 odst. 2 o. z.",
+      "§ 1982 odst. 2 o. z.",
+      "§ 1933 o. z.",
+      "§ 237 o. s. ř.",
+      "§ 82 odst. 2 písm. a) zákona o Ústavním soudu",
+      "§ 82 odst. 3 písm. a) zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "započtení",
+      "nejistá a neurčitá pohledávka",
+      "přípustnost dovolání",
+      "samostatné důvody rozhodnutí",
+      "právo na soudní ochranu",
+      "přezkoumatelnost",
+      "smlouva o dílo"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález upřesňuje ústavní požadavky na posuzování přípustnosti dovolání při tvrzených dvou samostatných důvodech rozhodnutí a na odůvodnění neodchýlení se od judikatury, a navazuje na nález sp. zn. III. ÚS 78/25 k započtení.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

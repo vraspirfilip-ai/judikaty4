@@ -1,0 +1,57 @@
+{
+  "id": "NS:UD-27_Cdo_700_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_27_Cdo_700_2026.pdf",
+  "spisova_znacka": "27 Cdo 700/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-08",
+  "datum_zverejneni": "2026-12-08",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 16840,
+  "rozbor": {
+    "shrnuti": "Společnost (její procesní nástupce) žalovala bývalého jednatele o vrácení mzdy a o bezdůvodné obohacení z užívání služebního vozidla, telefonu a pohonných hmot hrazených společností. Soudy žalobu zamítly, protože žalobce neunesl břemeno tvrzení a důkazní břemeno o podmínkách užívání těchto věcí. Nejvyšší soud dovolání v části o vrácení mzdy odmítl pro vadu spočívající v nevymezení přípustnosti. V části o bezdůvodném obohacení dovolání shledal přípustným i důvodným, protože podle § 135 odst. 2 ve spojení s § 194 odst. 5 obch. zák. nese jednatel důkazní břemeno i břemeno tvrzení o tom, že jednal s péčí řádného hospodáře. Proto zrušil rozhodnutí odvolacího i soudu prvního stupně v dotčeném rozsahu a věc vrátil soudu prvního stupně.",
+    "klicove_otazky": [
+      {
+        "otazka": "Komu přísluší břemeno tvrzení a důkazní břemeno ohledně podmínek, za nichž jednatel společnosti s ručením omezeným užíval služební automobil a telefon hrazené společností, jestliže jejich užívání a úhradu nákladů učinil nesporným a spor se týká toho, zda jednal s péčí řádného hospodáře?",
+        "odpoved": "Nese je žalovaný jednatel, který musí tvrdit a prokázat, že věci užíval ve prospěch společnosti nebo na základě nároku (smlouva o výkonu funkce, zákon, pracovní smlouva jako benefit), neboť podle § 135 odst. 2 a § 194 odst. 5 věty druhé obch. zák. nese důkazní břemeno o péči řádného hospodáře jednatel."
+      }
+    ],
+    "pravni_vety": [
+      "Je-li sporné, zda jednatel společnosti s ručením omezeným jednal s péčí řádného hospodáře, nese důkazní břemeno i břemeno tvrzení o skutečnostech svědčících o tom, že tak jednal, jednatel; ohledně ostatních předpokladů odpovědnosti (vznik škody, příčinná souvislost) je nese žalobce."
+    ],
+    "vysledek": "Dovolání v části o zamítnutí žaloby na vrácení mzdy odmítnuto; ve zbylém rozsahu (nárok z bezdůvodného obohacení, 365.542 Kč s přísl.) zrušeny rozsudky odvolacího soudu i soudu prvního stupně včetně nákladových výroků a věc vrácena soudu prvního stupně.",
+    "pravni_oblast": "obchodní a korporátní právo",
+    "dotcene_predpisy": [
+      "§ 135 odst. 2 obch. zák.",
+      "§ 194 odst. 5 obch. zák.",
+      "§ 66 odst. 2 obch. zák.",
+      "§ 572 obch. zák.",
+      "§ 118a o. s. ř.",
+      "§ 237 o. s. ř.",
+      "§ 241a odst. 1 o. s. ř.",
+      "§ 243c odst. 1 o. s. ř.",
+      "§ 243e o. s. ř."
+    ],
+    "klicova_slova": [
+      "jednatel",
+      "péče řádného hospodáře",
+      "důkazní břemeno",
+      "břemeno tvrzení",
+      "bezdůvodné obohacení",
+      "služební automobil",
+      "společnost s ručením omezeným"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí aplikuje a potvrzuje ustálenou judikaturu o rozložení důkazního břemene a břemene tvrzení při posuzování péče řádného hospodáře jednatele na nárok z bezdůvodného obohacení z užívání služebních věcí.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

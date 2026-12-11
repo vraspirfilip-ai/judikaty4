@@ -1,0 +1,65 @@
+{
+  "id": "NS:UD-29_ICdo_191_2024",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_191_2024.pdf",
+  "spisova_znacka": "29 ICdo 191/2024",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-11",
+  "datum_zverejneni": "2026-12-11",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 61549,
+  "rozbor": {
+    "shrnuti": "Kupující nemovitostí, kterému svědčila jen obligační kupní smlouva (vklad vlastnického práva nebyl povolen), se vylučovací žalobou podle § 225 IZ domáhal vyloučení nemovitostí ze soupisu majetkové podstaty dlužnice. Soudy obou stupňů žalobu zamítly. Nejvyšší soud řešil, zda je pro insolvenčního správce závazný soudní smír schválený v jiném incidenčním sporu o platnost kupní smlouvy a zda obligační právo kupujícího (případně probíhající vkladové řízení) je právem nebo jiným důvodem vylučujícím soupis. Smír nezavazuje správce, protože ho uzavřely osoby, které nebyly oprávněny nakládat s majetkovou podstatou, a proto neměl vliv na její rozsah (§ 164 IZ). Pouhý obligační účinek kupní smlouvy není silnějším právem ani jiným důvodem vylučujícím soupis (§ 1105 o. z.). Zamítnutí návrhu na přerušení řízení dovolací soud nepřezkoumává. Dovolání proti nákladovému výroku odmítl, ve zbytku je zamítl.",
+    "klicove_otazky": [
+      {
+        "otazka": "Je pro insolvenčního správce dlužníka podle § 164 IZ závazný soudem schválený smír o platnosti kupní smlouvy k nemovitosti sepsané v majetkové podstatě, uzavřený v řízení vedeném u insolvenčního soudu mezi osobami, z nichž žádná nebyla oprávněna s majetkovou podstatou nakládat?",
+        "odpoved": "Ne; smír má sice podle § 99 odst. 3 o. s. ř. ve spojení s § 7 IZ účinky pravomocného rozsudku, ale závaznost podle § 164 IZ předpokládá incidenční spor, jehož výsledek může ovlivnit rozsah majetkové podstaty a který byl veden s osobou věcně legitimovanou ke správě majetku, což u smíru uzavřeného neoprávněnými osobami nelze."
+      },
+      {
+        "otazka": "Svědčí kupujícímu nemovitosti zapsané v katastru, jemuž dosud svědčí jen obligační účinky kupní smlouvy, právo vylučující soupis nebo jiný důvod podle § 225 odst. 1 IZ, i když probíhá nebo může proběhnout vkladové řízení?",
+        "odpoved": "Ne; kupní smlouva má jen obligační účinek a vlastnictví vzniká až vkladem (§ 1105 o. z.), takže kupující nemá silnější právo vylučující soupis a možnost budoucího povolení vkladu není jiným důvodem; rozhoduje stav v době rozhodování soudu."
+      },
+      {
+        "otazka": "Přezkoumává dovolací soud v řízení o dovolání proti rozhodnutí ve věci samé správnost pravomocného zamítnutí návrhu na přerušení řízení?",
+        "odpoved": "Ne; správnost takového rozhodnutí se v dovolání proti meritornímu rozhodnutí nepřezkoumává."
+      }
+    ],
+    "pravni_vety": [
+      "Soudem schválený smír v incidenčním sporu má účinky pravomocného rozsudku a závaznost podle § 164 IZ se prosazuje i u něj; předpokladem je však, že výsledek sporu může ovlivnit rozsah majetkové podstaty dlužníka a že spor byl veden s osobou věcně legitimovanou ke správě sporného majetku nebo závazků dlužníka.",
+      "Pouhé obligační účinky kupní smlouvy o převodu nemovitosti zapsané v katastru nemovitostí nezakládají právo vylučující zařazení nemovitosti do soupisu majetkové podstaty ani jiný důvod pro její vyloučení ve smyslu § 225 odst. 1 IZ; ani možnost, že kupujícímu bude vklad vlastnického práva povolen, takovým důvodem není."
+    ],
+    "vysledek": "dovolání proti nákladovému výroku odmítnuto, ve zbytku zamítnuto; bez náhrady nákladů dovolacího řízení",
+    "pravni_oblast": "insolvenční právo",
+    "dotcene_predpisy": [
+      "§ 225 odst. 1 IZ",
+      "§ 164 IZ",
+      "§ 159 odst. 1 písm. g) IZ",
+      "§ 231 IZ",
+      "§ 1105 o. z.",
+      "§ 99 odst. 3 o. s. ř.",
+      "§ 159a o. s. ř.",
+      "§ 109 o. s. ř."
+    ],
+    "klicova_slova": [
+      "vylučovací žaloba",
+      "soupis majetkové podstaty",
+      "incidenční spor",
+      "soudní smír",
+      "obligační účinky kupní smlouvy",
+      "vklad do katastru",
+      "závaznost rozsudku"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nejvyšší soud zde výslovně vyložil rozsah závaznosti smíru v incidenčním sporu podle § 164 IZ a rozšířil dosavadní závěry k obligačním účinkům kupní smlouvy na úpravu § 1105 o. z.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

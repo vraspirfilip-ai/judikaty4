@@ -1,0 +1,72 @@
+{
+  "id": "US:Pl-25-25_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-25-25_1",
+  "spisova_znacka": "Pl. ÚS 25/25",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-10-07",
+  "datum_zverejneni": "2026-12-08",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Obecné soudy se musí znovu zabývat restitučním nárokem Římskokatolické farnosti – prelatury Český Krumlov na lesní pozemky v jižních Čechách",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/obecne-soudy-se-musi-znovu-zabyvat-restitucnim-narokem-rimskokatolicke-farnosti-prelatury-cesky-krumlov-na-lesni-pozemky-v-jiznich-cechach"
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 163092,
+  "rozbor": {
+    "shrnuti": "Plénum Ústavního soudu řešilo ústavní stížnost církevní právnické osoby proti zamítnutí její restituční určovací žaloby podle § 18 odst. 1 ZMV. Civilní soudy zamítly žalobu s tím, že stát nabyl pozemky ex lege podle dekretu č. 12/1945 Sb., což měla prokazovat konfiskační vyhláška okresní správní komise z roku 1945. Ústavní soud sjednotil rozporné linie své judikatury: odmítl požadavek „účinné konfiskace“ jako podmínky přechodu vlastnictví, ale zároveň vyloučil, aby soudy bez řádného vyhodnocení uzavřely, že ke konfiskaci došlo. Konfiskační vyhláška okresního orgánu nebyla rozhodnutím o kategorizaci právnické osoby podle § 3 odst. 2 dekretu, a proto sama o sobě konfiskaci neprokazuje; důkazní břemeno ohledně restituční výluky nese žalovaná strana. Napadená rozhodnutí proto porušila právo stěžovatelky na soudní ochranu a byla zrušena; k nálezu jsou připojena dvě odlišná stanoviska.",
+    "klicove_otazky": [
+      {
+        "otazka": "Může v řízení o restituční určovací žalobě církve podle § 18 odst. 1 ZMV obstát jako důkaz konfiskace podle dekretu č. 12/1945 Sb. (a tedy restituční výluky podle § 8 odst. 1 písm. h) ZMV) vyhláška okresního orgánu z roku 1945 označující církevní právnickou osobu za konfiskovanou, jestliže nejde o rozhodnutí zemského národního výboru či ministerstva podle § 3 odst. 2 dekretu?",
+        "odpoved": "Ne, taková vyhláška sama o sobě konfiskaci neprokazuje, neboť o zařazení právnické osoby mezi zrádce a nepřátele rozhodoval výhradně zemský národní výbor (případně ministerstvo) podle § 3 odst. 2 dekretu; žalovaná strana musí doložit takové rozhodnutí, nebo prokázat nesporný (očividný) případ konfiskace."
+      },
+      {
+        "otazka": "Mají civilní soudy při střetu tvrzené konfiskace podle Benešova dekretu a konfiskace komunistickým režimem po únoru 1948 povinnost řádně posoudit, zda došlo ke konfiskaci podle dekretu, i když nelze přezkoumávat vady deklaratorních konfiskačních aktů?",
+        "odpoved": "Ano, soudy se musí přesvědčivě vypořádat s tvrzením, že ke konfiskaci nedošlo, protože to vyžaduje právo na soudní ochranu podle čl. 36 odst. 1 Listiny; doktrína nedotknutelnosti deklaratorních aktů je neosvobozuje od povinnosti zhodnotit, zda je dána výluka podle § 8 odst. 1 písm. h) ZMV."
+      },
+      {
+        "otazka": "Je pro přechod vlastnického práva ke konfiskovanému majetku podle dekretu č. 12/1945 Sb. nutné vedle dekretu též deklaratorní konfiskační rozhodnutí a faktické převzetí majetku státem (tzv. účinná konfiskace)?",
+        "odpoved": "Ne, právním důvodem konfiskace je samotný dekret a vlastnictví přecházelo ex lege k 23. 6. 1945 bez faktického převzetí; Ústavní soud proto korigoval dřívější judikaturu vyžadující „účinnou konfiskaci“."
+      },
+      {
+        "otazka": "Jak se v řízení o restituční určovací žalobě církve rozkládá důkazní břemeno ohledně restitučního titulu a restituční výluky podle dekretu č. 12/1945 Sb.?",
+        "odpoved": "Církev musí prokázat restituční titul, tedy formální i faktické odnětí majetku komunistickým režimem po únoru 1948; důkazní břemeno ohledně výluky podle § 8 odst. 1 písm. h) ZMV, tj. konfiskace podle dekretu před rozhodným obdobím, nese žalovaná strana."
+      }
+    ],
+    "pravni_vety": [
+      "Konfiskační vyhláška okresního orgánu, která nenaplňuje znaky rozhodnutí o kategorizaci právnické osoby mezi zrádce a nepřátele podle § 3 odst. 2 dekretu č. 12/1945 Sb., nemůže pro účely posouzení restituční výluky podle § 8 odst. 1 písm. h) zákona č. 428/2012 Sb. obstát jako důkaz konfiskace podle tohoto dekretu.",
+      "V řízení o restituční určovací žalobě církve podle § 18 odst. 1 zákona č. 428/2012 Sb. musí soud při konfliktu tvrzených konfiskací řádně zhodnotit, zda došlo ke konfiskaci podle dekretu č. 12/1945 Sb., a přesvědčivě se vypořádat s tvrzením, že ke konfiskaci nedošlo; důkazní břemeno ohledně restituční výluky nese žalovaná strana.",
+      "Určovací žalobou podle § 18 odst. 1 zákona č. 428/2012 Sb. nelze obcházet časové vymezení rozhodného období církevních restitucí a domáhat se určení vlastnictví k majetku, který byl církvi zkonfiskován před únorem 1948."
+    ],
+    "vysledek": "Ústavní stížnosti vyhověno; usnesení Nejvyššího soudu, rozsudek Krajského soudu v Českých Budějovicích i rozsudek Okresního soudu v Českých Budějovicích zrušeny pro porušení práva na soudní ochranu (čl. 36 odst. 1 Listiny).",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 11 odst. 1 Listiny",
+      "§ 18 odst. 1 ZMV",
+      "§ 8 odst. 1 písm. h) ZMV",
+      "§ 5 písm. a) ZMV",
+      "§ 3 odst. 2 dekretu č. 12/1945 Sb.",
+      "§ 1 odst. 1 dekretu č. 12/1945 Sb.",
+      "zákon č. 142/1947 Sb.",
+      "§ 82 zákona o Ústavním soudu",
+      "§ 13 zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "církevní restituce",
+      "Benešovy dekrety",
+      "konfiskace",
+      "určovací žaloba",
+      "restituční výluka",
+      "důkazní břemeno",
+      "sjednocení judikatury",
+      "soudní ochrana"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Nález pléna sjednocuje rozporné linie judikatury Ústavního soudu k církevním restitucím, překonává požadavek „účinné konfiskace“ a vymezuje ústavní požadavky na hodnocení konfiskace podle Benešových dekretů včetně rozložení důkazního břemene.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "NS:UD-29_ICdo_163_2024",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_163_2024.pdf",
+  "spisova_znacka": "29 ICdo 163/2024",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-09",
+  "datum_zverejneni": "2026-12-09",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 34425,
+  "rozbor": {
+    "shrnuti": "V incidenčním sporu se žalobce (kupující) domáhal vyloučení nemovitostí z majetkové podstaty dlužníka, které koupil od dlužníka; insolvenční správce tvrdil, že kupní smlouvy jsou neplatné podle § 39 obč. zák. Odvolací soud nemovitosti vyloučil, protože kupní smlouvy nejsou v rozporu s dobrými mravy (nízká cena a odklad splatnosti to samy o sobě nezakládají) a pozdější dodatky o způsobu úhrady ceny jsou kumulativní novací, která nezměnila způsob nabytí vlastnictví. Nejvyšší soud dovolání připustil jen pro otázku neplatnosti pro rozpor s § 196a obch. zák. Závěr o dobrých mravech označil za souladný s judikaturou. Odvolací soud se však nevypořádal s tvrzením o propojení žalobce a dlužníka (osoby blízké) ani s podmínkami § 196a odst. 3 obch. zák., a jeho posouzení je proto neúplné a nesprávné. Rozsudek odvolacího soudu proto zrušil a věc mu vrátil k dalšímu řízení.",
+    "klicove_otazky": [
+      {
+        "otazka": "Může být převod nemovitostí z majetku obchodní společnosti neplatný podle § 39 obč. zák. pro rozpor s § 196a obch. zák., tvrdí-li se, že kupující a prodávající jsou osoby blízké proto, že členové jejich orgánů působí zároveň v orgánech třetí společnosti nebo že je ovládá táž osoba, a hodnota majetku přesahuje jednu desetinu základního kapitálu bez znaleckého posudku?",
+        "odpoved": "Soud věc věcně neuzavřel; odvolací soud musí tato tvrzení řádně zhodnotit, tj. vysvětlit, zda je dán vztah osob blízkých, a případně zkoumat podmínky § 196a odst. 3 obch. zák. Jeho posouzení, které se k nim nevyjádřilo, je neúplné, a tedy nesprávné."
+      },
+      {
+        "otazka": "Zakládá neplatnost kupní smlouvy pro rozpor s dobrými mravy podle § 39 obč. zák. kupní cena podstatně nižší než obvyklá (cca 63 %) spolu s odkladem splatnosti o 21 měsíců, jestliže po vkladu vlastnického práva strany dodatkem změní způsob úhrady ceny (kumulativní novace)?",
+        "odpoved": "Ne, hrubý nepoměr plnění ani odklad splatnosti sám o sobě neplatnost nezakládá (R 57/2011, autonomie vůle). Dodatek po vkladu je kumulativní novací podle § 516 odst. 1 obč. zák. a nemění způsob nabytí vlastnického práva."
+      }
+    ],
+    "pravni_vety": [
+      "Sama o sobě skutečnost, že kupní cena je sjednána podstatně nižší než cena obvyklá, nezakládá absolutní neplatnost kupní smlouvy pro rozpor s dobrými mravy podle § 39 obč. zák.; takový hrubý nepoměr plnění může být významný jen ve spojení s dalšími okolnostmi případu."
+    ],
+    "vysledek": "Rozsudek odvolacího soudu zrušen a věc mu vrácena k dalšímu řízení.",
+    "pravni_oblast": "insolvenční právo",
+    "dotcene_predpisy": [
+      "§ 39 obč. zák.",
+      "§ 116 obč. zák.",
+      "§ 516 odst. 1 obč. zák.",
+      "§ 196a obch. zák.",
+      "§ 225 IZ",
+      "§ 237 o. s. ř.",
+      "§ 243e o. s. ř."
+    ],
+    "klicova_slova": [
+      "vylučovací žaloba",
+      "kupní smlouva",
+      "dobré mravy",
+      "nízká kupní cena",
+      "kumulativní novace",
+      "§ 196a obch. zák.",
+      "osoby blízké",
+      "insolvenční správce"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí potvrzuje dosavadní judikaturu o nízké kupní ceně a kumulativní novaci a nově zdůrazňuje, že soud musí posoudit neplatnost převodu majetku podle § 196a obch. zák. i v případě propojení stran přes třetí osobu.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

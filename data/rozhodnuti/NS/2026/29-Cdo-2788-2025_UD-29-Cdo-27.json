@@ -1,0 +1,59 @@
+{
+  "id": "NS:UD-29_Cdo_2788_2025",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_Cdo_2788_2025.pdf",
+  "spisova_znacka": "29 Cdo 2788/2025",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-09",
+  "datum_zverejneni": "2026-12-09",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 30602,
+  "rozbor": {
+    "shrnuti": "Žalobce, věřitel v dlouhodobém konkurzním (insolvenčním) řízení trvajícím téměř 15 let, požadoval peněžité zadostiučinění za nepřiměřenou délku řízení. Soud prvního stupně mu přiznal 41 750 Kč. Odvolací soud tuto částku zamítl a za dostatečné zadostiučinění označil pouhé konstatování porušení práva, protože významu řízení pro věřitele přikládal především povaze insolvenčního řízení a nízké míře uspokojení (4,837 %). Nejvyšší soud dovolání shledal důvodným. Odvolací soud se odchýlil od ustálené judikatury, protože nepatrný význam řízení dovodil z nízkého uspokojení pohledávky a nezohlednil, že žalobce dosáhl v průběhu řízení věku 75 let, a protože odmítl závěry rozsudku sp. zn. 29 Cdo 483/2024 jako závaznou judikaturu. Rozsudek odvolacího soudu proto v dovolacím rozsahu zrušil a věc vrátil k dalšímu řízení. Poznámka: i když je rozhodnutí označeno jako zkrácené vyhotovení, dodaný text obsahuje úplné odůvodnění.",
+    "klicove_otazky": [
+      {
+        "otazka": "Je u věřitele přihlášeného do insolvenčního řízení, jehož pohledávka byla uspokojena jen nepatrnou částí, význam předmětu řízení natolik nepatrný, že postačí konstatování porušení práva na projednání věci v přiměřené lhůtě, nebo se zásadně poskytne peněžité zadostiučinění podle § 31a zákona č. 82/1998 Sb.?",
+        "odpoved": "Peněžité zadostiučinění se zásadně poskytne. Konstatování porušení práva přichází v úvahu jen zcela výjimečně, např. při nepatrném významu řízení. I snížený (nikoli nepatrný) význam vede zásadně k peněžitému zadostiučinění. Míra uspokojení pohledávky je sice určující pro výši nároku, ale nulové či minimální uspokojení peněžité zadostiučinění automaticky nevylučuje (§ 31a odst. 2 a 3 zákona č. 82/1998 Sb.)."
+      },
+      {
+        "otazka": "Zohlední se při hodnocení významu předmětu insolvenčního řízení pro věřitele (§ 31a odst. 3 písm. e/ zákona č. 82/1998 Sb.) zvýšený význam plynoucí z toho, že věřitel dosáhl věku 75 let teprve v průběhu posuzovaného řízení?",
+        "odpoved": "Ano. Význam předmětu řízení není neměnný a může se v průběhu řízení zvýšit. Rozhodné je, že věřitel věku 75 let dosáhl v době posuzovaného řízení a poté se v něm ještě účastnil. Odvolací soud proto musí tuto okolnost zohlednit."
+      }
+    ],
+    "pravni_vety": [
+      "Význam předmětu řízení pro poškozeného není neměnnou veličinou a může se v průběhu posuzovaného řízení zvýšit či snížit; dosáhne-li poškozený věku 75 let v průběhu posuzovaného řízení, je třeba tuto okolnost při hodnocení významu předmětu řízení zohlednit.",
+      "I snížený (nikoli však nepatrný) význam předmětu řízení pro věřitele v insolvenčním řízení zásadně vede k zadostiučinění v penězích; nízká míra uspokojení pohledávky sama o sobě peněžité zadostiučinění za nepřiměřenou délku řízení nevylučuje."
+    ],
+    "vysledek": "Rozsudek odvolacího soudu zrušen v rozsahu dovolání (mimo potvrzenou část ohledně 320 000 Kč) včetně nákladového výroku a věc vrácena odvolacímu soudu k dalšímu řízení.",
+    "pravni_oblast": "obchodní a korporátní právo",
+    "dotcene_predpisy": [
+      "§ 13 odst. 1 zákona č. 82/1998 Sb.",
+      "§ 31a odst. 1 až 3 zákona č. 82/1998 Sb.",
+      "§ 237 o. s. ř.",
+      "§ 241a odst. 1 o. s. ř.",
+      "§ 243e odst. 1 a 2 o. s. ř.",
+      "§ 243g odst. 1 o. s. ř."
+    ],
+    "klicova_slova": [
+      "nepřiměřená délka insolvenčního řízení",
+      "zadostiučinění v penězích",
+      "význam předmětu řízení",
+      "věřitel",
+      "vyšší věk poškozeného",
+      "konstatování porušení práva",
+      "odpovědnost státu"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí potvrzuje a rozvádí ustálenou judikaturu k odškodnění věřitelů za nepřiměřenou délku insolvenčního řízení, včetně významu věku 75 let dosaženého v průběhu řízení, a odmítá odlišný postup odvolacího soudu.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "NS:UD-23_ICdo_146_2025",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_23_ICdo_146_2025.pdf",
+  "spisova_znacka": "23 ICdo 146/2025",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-07",
+  "datum_zverejneni": "2026-12-07",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 48696,
+  "rozbor": {
+    "shrnuti": "Žalobkyně se v incidenčním sporu domáhala určení pravosti pohledávky z bezdůvodného obohacení za dlužnicí; platila zálohové faktury na účet dlužnice, ačkoli s ní jednala osoba, která předstírala zastoupení dlužnice. Odvolací soud žalobu zamítl: dovodil, že smlouvu o dílo uzavřela žalobkyně s oním jednatelem podle § 555 odst. 2 o. z., že účet byl sjednaným platebním místem a že by bylo v rozporu s dobrými mravy považovat dlužnici (týranou tímto jednatelem) za obohacenou. Nejvyšší soud dovolání shledal přípustným a důvodným. Uvedl, že § 555 odst. 2 o. z. vyžaduje společný úmysl stran a totožné strany simulovaného i disimulovaného jednání, a že předstírané zastoupení se řeší jinými ustanoveními (§ 436, 440, 444 o. z.). Úvahy o rozporu s dobrými mravy byly neúplné, protože soud nezvažoval okolnosti na straně ochuzené žalobkyně. Rozsudek proto zrušil a věc vrátil odvolacímu soudu; ostatní dovolací námitky (vady řízení, překážka věci rozsouzené, koncentrace, opomenuté důkazy) neshledal důvodnými.",
+    "klicove_otazky": [
+      {
+        "otazka": "Lze podle § 555 odst. 2 o. z. posoudit jako zastřené právní jednání smlouvu uzavřenou s osobou, která při jednání předstírala, že jedná jako zástupce jiné osoby, jestliže zastřený úmysl měla jen tato osoba, a nikoli druhá strana?",
+        "odpoved": "Ne, § 555 odst. 2 o. z. předpokládá společný úmysl smluvních stran zastřít jiné právní jednání a totožnost stran simulovaného i disimulovaného jednání; předstírané zastoupení se řeší podle § 436, 440 a 444 o. z."
+      },
+      {
+        "otazka": "Lze zamítnout nárok ochuzeného na vydání bezdůvodného obohacení pro rozpor s dobrými mravy podle § 2 odst. 3 o. z. jen na základě okolností na straně obohaceného (oběti týrání třetí osobou), aniž soud posoudí i okolnosti na straně ochuzeného?",
+        "odpoved": "Ne, soud musí zohlednit všechny relevantní okolnosti na straně obou stran, zejména zda se ochuzený podílel na rozhodných okolnostech nebo o nich mohl vědět; omezená úvaha je zjevně nepřiměřená a zamítnutí žaloby podle § 2 odst. 3 o. z. je možné jen ve zcela výjimečných případech."
+      },
+      {
+        "otazka": "Může být v insolvenčním řízení popřena pohledávka věřitele, který podal insolvenční návrh, ačkoli byla jeho pohledávka osvědčena již při rozhodování o návrhu a rozhodnutí o zahájení řízení či o úpadku nebylo napadeno?",
+        "odpoved": "Ano, rozhodnutí o zahájení řízení nebo o úpadku nezakládá překážku věci rozsouzené, protože právo popřít pohledávku (§ 192 odst. 1 IZ) náleží širšímu okruhu osob a pravost pohledávky se zjišťuje až při přezkumném jednání."
+      }
+    ],
+    "pravni_vety": [
+      "Aplikace § 555 odst. 2 o. z. na zastřené právní jednání předpokládá společný úmysl smluvních stran, aby jimi učiněným simulovaným právním jednáním bylo zastřeno jiné jejich právní jednání, a totožnost smluvních stran simulovaného a disimulovaného jednání.",
+      "Při posouzení, zda je výkon práva na vydání bezdůvodného obohacení v rozporu s dobrými mravy (§ 2 odst. 3 o. z.), musí soud vycházet ze všech okolností věci na straně obohaceného i ochuzeného; úvaha omezená jen na poměry jedné strany je zjevně nepřiměřená.",
+      "Pohledávku věřitele, který podal insolvenční návrh, lze v insolvenčním řízení popřít; rozhodnutí o zahájení insolvenčního řízení či o úpadku nezakládá překážku věci rozsouzené ohledně pravosti této pohledávky."
+    ],
+    "vysledek": "rozsudek odvolacího soudu zrušen a věc vrácena Vrchnímu soudu v Praze k dalšímu řízení",
+    "pravni_oblast": "insolvenční právo",
+    "dotcene_predpisy": [
+      "§ 555 odst. 2 o. z.",
+      "§ 552 o. z.",
+      "§ 2 odst. 3 o. z.",
+      "§ 2991 o. z.",
+      "§ 2993 o. z.",
+      "§ 436 odst. 1 o. z.",
+      "§ 440 o. z.",
+      "§ 444 o. z.",
+      "§ 192 odst. 1 IZ",
+      "§ 237 o. s. ř.",
+      "§ 118a o. s. ř.",
+      "§ 243e o. s. ř.",
+      "čl. 36 odst. 1 Listiny"
+    ],
+    "klicova_slova": [
+      "zastřené právní jednání",
+      "simulace",
+      "bezdůvodné obohacení",
+      "dobré mravy",
+      "popření pohledávky",
+      "incidenční spor",
+      "platební místo",
+      "předstírané zastoupení"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí upřesňuje podmínky aplikace § 555 odst. 2 o. z. při předstíraném zastoupení a požadavky na úvahu o dobrých mravech při nároku z bezdůvodného obohacení, avšak navazuje na ustálenou judikaturu.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

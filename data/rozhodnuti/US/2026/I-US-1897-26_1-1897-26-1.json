@@ -1,0 +1,63 @@
+{
+  "id": "US:1-1897-26_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1897-26_1",
+  "spisova_znacka": "I. ÚS 1897/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-11-19",
+  "datum_zverejneni": "2026-12-07",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 48. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-48-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 20264,
+  "rozbor": {
+    "shrnuti": "Stěžovatel napadl rozhodnutí soudů, jimiž bylo zamítnuto zrušení zajištění jeho majetku (nemovitostí a prostředků na účtech) jako náhradní hodnoty, které v trestním řízení trvalo téměř devět let. Ústavní soud řešil, podle jakých kritérií posuzovat přiměřenost dlouhodobého zajištění z hlediska práva na pokojné užívání majetku. Vyšel z toho, že s délkou zajištění roste intenzita zásahu a požadavek na přísnější přezkum, přičemž rozhodné jsou příčiny délky řízení, jeho složitost, případné neodůvodněné průtahy a individuální dopad. Délku způsobenou mimořádnou složitostí věci, rozsáhlým spisem a nereagujícími zahraničními orgány, bez neodůvodněných průtahů, shledal ještě ústavně akceptovatelnou a ústavní stížnost zamítl.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušuje zajištění majetku obviněného v trestním řízení trvající zhruba devět let právo na pokojné užívání majetku, jestliže délka řízení vyplývá z mimořádné skutkové a právní složitosti věci s více obžalovanými a vysokou škodou, včetně neúspěšného dožádání zahraničních orgánů, a nikoli z neodůvodněných průtahů orgánů činných v trestním řízení?",
+        "odpoved": "Ne; přiměřenost délky zajištění se posuzuje podle všech okolností, zejména příčin délky, složitosti věci a absence neodůvodněných průtahů, a takové zajištění ještě obstojí v ústavněprávním přezkumu (čl. 11 Listiny, § 47 tr. ř.)."
+      },
+      {
+        "otazka": "Podle jakých kritérií a zda podle lhůt pro omezení osobní svobody se posuzuje časová přiměřenost zajištění majetku v trestním řízení z hlediska práva vlastnit majetek?",
+        "odpoved": "Neexistují pevné maximální lhůty; lhůty pro omezení osobní svobody jsou jen odrazovým můstkem. Čím déle zajištění trvá, tím silnější musí být důvody a přísnější přezkum, přičemž se zohlední příčiny trvání, průběh řízení, vliv vývoje na důvodnost zajištění a individuální intenzita zásahu."
+      },
+      {
+        "otazka": "Lze nepřiměřenou délku zajištění majetku přičítat orgánům činným v trestním řízení, jestliže zahraniční justiční orgán delší dobu nereaguje na žádost o právní pomoc a urgence?",
+        "odpoved": "Nelze to bez dalšího považovat za neodůvodněné průtahy přičitatelné českým orgánům, byť stát nese odpovědnost za fungování svého aparátu a řízení nelze donekonečna prodlužovat odkazem na zahraniční dožádání."
+      }
+    ],
+    "pravni_vety": [
+      "Přiměřenost délky zajištění majetku v trestním řízení nelze posuzovat podle pevných lhůt ani podle lhůt stanovených pro omezení osobní svobody, nýbrž podle všech okolností věci, zejména příčin trvání zajištění, složitosti věci, případných neodůvodněných průtahů a individuální intenzity zásahu; čím déle zajištění trvá, tím přísněji je třeba přezkoumávat důvody jeho trvání.",
+      "Delší trvání zajištění majetku, způsobené objektivní složitostí trestní věci, nikoli neodůvodněnými průtahy orgánů činných v trestním řízení, může být ústavně akceptovatelné i po dobu přesahující devět let."
+    ],
+    "vysledek": "ústavní stížnost zamítnuta",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 11 odst. 1 Listiny",
+      "čl. 36 odst. 1 Listiny",
+      "čl. 38 odst. 2 Listiny",
+      "čl. 1 Dodatkového protokolu k Úmluvě",
+      "§ 47 odst. 1 tr. ř.",
+      "§ 79g odst. 1 tr. ř.",
+      "§ 82 odst. 1 zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "zajištění majetku",
+      "zajištění náhradní hodnoty",
+      "přiměřenost délky zajištění",
+      "právo na pokojné užívání majetku",
+      "průtahy v řízení",
+      "mezinárodní právní pomoc",
+      "složitost věci"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález shrnuje a aplikuje ustálenou judikaturu k časové přiměřenosti zajištění majetku a odlišuje ji od dřívějšího nálezu, aniž by zakládal novou linii.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

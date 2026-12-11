@@ -1,0 +1,65 @@
+{
+  "id": "NS:UD-26_Cdo_1788_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_1788_2026.pdf",
+  "spisova_znacka": "26 Cdo 1788/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-11",
+  "datum_zverejneni": "2026-12-11",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 19608,
+  "rozbor": {
+    "shrnuti": "Pronajímatelka se žalobou domáhala vyklizení bytu po skončení poslední z opakovaně uzavíraných nájemních smluv na dobu tří měsíců; nájemkyně byt užívala přes tři roky. Soud prvního stupně žalobu zamítl, odvolací soud ji vyhověl s odkazem na smluvní volnost a obsah poslední smlouvy. Nejvyšší soud dovolání shledal důvodným: u nájmu bytu nelze posuzovat izolovaně jen poslední smlouvu a opakované sjednávání velmi krátké doby určité obchází taxativní výpovědní důvody a přezkum výpovědi. Ujednání o době nájmu je ujednáním zkracujícím práva nájemce, k němuž se nepřihlíží, a nájem se podle § 2204 odst. 1 o. z. považuje za sjednaný na dobu neurčitou. Rozsudek odvolacího soudu proto změnil tak, že rozsudek soudu prvního stupně potvrdil, a rozhodl o nákladech řízení.",
+    "klicove_otazky": [
+      {
+        "otazka": "Může opakované uzavírání navazujících smluv o nájmu bytu na velmi krátkou dobu určitou mezi týmiž stranami obcházet ochranu nájemce podle § 2235 odst. 1 o. z. a být ujednáním zkracujícím jeho práva, k němuž se nepřihlíží?",
+        "odpoved": "Ano, bezdůvodné opakované sjednávání velmi krátké doby nájmu odpovídající spíše přechodnému ubytování obchází taxativní výpovědní důvody a přezkum oprávněnosti výpovědi, a proto se k ujednání o době nájmu podle § 2235 odst. 1 o. z. nepřihlíží."
+      },
+      {
+        "otazka": "Jaký je následek nepřihlížení k ujednání o době trvání nájmu bytu, které zkracuje práva nájemce, a je u řetězených nájmů rozhodný jen obsah poslední smlouvy?",
+        "odpoved": "Nastává pouze absence ujednání o době nájmu, takže se podle § 2204 odst. 1 o. z. nájem považuje za sjednaný na dobu neurčitou a smlouva není neplatná; při dlouhodobém faktickém trvání nájmu na základě více smluv je třeba posoudit celou situaci komplexně, nikoli jen poslední smlouvu."
+      },
+      {
+        "otazka": "Je pro použití úpravy nájmu bytu (§ 2235 a násl. o. z.) rozhodující délka sjednané doby nájmu, nebo účel smlouvy spočívající v uspokojování bytových potřeb nájemce?",
+        "odpoved": "Rozhodující je pouze účel smlouvy; i nájem na dobu kratší než jeden rok je chráněným nájmem bytu, slouží-li k uspokojování bytových potřeb, a vyloučen je jen nájem k zjevně krátkodobému účelu podle § 2235 odst. 2 o. z."
+      }
+    ],
+    "pravni_vety": [
+      "Opakované bezdůvodné sjednávání nebo prodlužování smluv o nájmu bytu mezi týmiž účastníky na velmi krátkou dobu určitou, která odpovídá spíše přechodnému ubytování, obchází zákonnou ochranu nájemce bytu; takové ujednání o době nájmu zkracuje práva nájemce a podle § 2235 odst. 1 o. z. se k němu nepřihlíží, takže se nájem považuje za sjednaný na dobu neurčitou (§ 2204 odst. 1 o. z.).",
+      "Trval-li nájem bytu fakticky delší dobu na základě více postupně uzavíraných smluv, nelze soulad ujednání stran s § 2235 odst. 1 o. z. posuzovat izolovaně podle obsahu poslední smlouvy, ale je třeba posoudit celou situaci komplexně."
+    ],
+    "vysledek": "Rozsudek odvolacího soudu změněn tak, že se rozsudek soudu prvního stupně (zamítnutí žaloby na vyklizení) potvrzuje; žalobkyni uložena náhrada nákladů odvolacího a dovolacího řízení.",
+    "pravni_oblast": "občanské právo hmotné",
+    "dotcene_predpisy": [
+      "§ 2235 odst. 1 o. z.",
+      "§ 2235 odst. 2 o. z.",
+      "§ 2204 odst. 1 o. z.",
+      "§ 2285 o. z.",
+      "§ 2288 o. z.",
+      "§ 2287 o. z.",
+      "§ 243d odst. 1 písm. b) o. s. ř."
+    ],
+    "klicova_slova": [
+      "nájem bytu",
+      "nájem na dobu určitou",
+      "řetězení nájemních smluv",
+      "obcházení zákona",
+      "ochrana nájemce",
+      "výpovědní důvody",
+      "vyklizení bytu",
+      "bytové potřeby"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Nejvyšší soud poprvé řešil, zda opakované sjednávání velmi krátkých nájmů bytu obchází ochranu nájemce, a sjednotil tak výklad § 2235 odst. 1 o. z. pro praxi řetězených nájmů.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}

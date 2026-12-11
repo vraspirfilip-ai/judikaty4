@@ -1,0 +1,59 @@
+{
+  "id": "NS:UD-27_Cdo_762_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_27_Cdo_762_2026.pdf",
+  "spisova_znacka": "27 Cdo 762/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-08",
+  "datum_zverejneni": "2026-12-08",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-11T18:19:09+01:00",
+  "delka_textu": 21236,
+  "rozbor": {
+    "shrnuti": "Žalobci, dědicové podílu ve společnosti s ručením omezeným, která se nepodřídila zákonu o obchodních korporacích, se domáhali doplatku vypořádacího podílu. Odvolací soud určil výši podle § 61 odst. 2 obch. zák. z účetní závěrky a princip poctivého vypořádání neaplikoval, a proto žalobu z větší části zamítl. Nejvyšší soud dovolání v části shledal přípustným pro dosud neřešenou otázku, zda se princip poctivosti vypořádání prosadí i tehdy, když se úprava § 61 odst. 2 obch. zák. stala součástí společenské smlouvy podle § 777 odst. 4 z. o. k. Dovodil, že ano, a proto rozhodnutí odvolacího soudu v dotčeném rozsahu zrušil a věc mu vrátil. Dovolání ve zbylém rozsahu (v částech potvrzujících vyhovující výrok a v části o 90.750 Kč) odmítl.",
+    "klicove_otazky": [
+      {
+        "otazka": "Prosadí se zásada poctivosti vypořádání (vypořádací podíl odpovídá skutečné hodnotě podílu) ve společnosti s ručením omezeným nepodřízené zákonu o obchodních korporacích, u níž se úprava § 61 odst. 2 obch. zák. stala součástí společenské smlouvy na základě domněnky § 777 odst. 4 z. o. k.?",
+        "odpoved": "Ano, společníci, kteří společnost nepodřídili zákonu o obchodních korporacích, si chtěli zachovat stejná práva a povinnosti jako za obchodního zákoníku, a vypořádání se tak řídí obchodním zákoníkem ve smyslu tehdejší judikatury, tedy i s principem poctivého vypořádání (§ 777 odst. 4 z. o. k.)."
+      },
+      {
+        "otazka": "Lze se u společnosti nepodřízené zákonu o obchodních korporacích od principu poctivého vypořádání od 1. 1. 2014 odchýlit?",
+        "odpoved": "Ano, od 1. 1. 2014 má úprava vypořádacího podílu dispozitivní povahu a společníci se mohou odchýlit například výslovným ujednáním, že se princip poctivosti vypořádání nepoužije."
+      }
+    ],
+    "pravni_vety": [
+      "Princip poctivosti vypořádání, podle něhož vypořádací podíl odpovídá skutečné hodnotě podílu společníka, jehož účast zanikla, se prosadí i ve společnosti, která se nepodřídila zákonu o obchodních korporacích a u níž se úprava § 61 odst. 2 obch. zák. stala součástí společenské smlouvy podle § 777 odst. 4 z. o. k.; společníci se však od něj mohou od 1. 1. 2014 smluvně odchýlit."
+    ],
+    "vysledek": "rozsudek odvolacího soudu zrušen ve výrocích o zamítnutí žaloby na 2.839.166,66 Kč s příslušenstvím (každému žalobci) a v nákladových výrocích, věc vrácena odvolacímu soudu; ve zbytku dovolání odmítnuto",
+    "pravni_oblast": "obchodní a korporátní právo",
+    "dotcene_predpisy": [
+      "§ 61 odst. 2 obch. zák.",
+      "§ 777 odst. 4 z. o. k.",
+      "§ 775 z. o. k.",
+      "§ 36 z. o. k.",
+      "§ 265 obch. zák.",
+      "§ 237 o. s. ř.",
+      "§ 243e odst. 1 o. s. ř."
+    ],
+    "klicova_slova": [
+      "vypořádací podíl",
+      "poctivost vypořádání",
+      "společnost s ručením omezeným",
+      "nepodřízení zákonu o obchodních korporacích",
+      "§ 777 odst. 4 z. o. k.",
+      "společenská smlouva",
+      "reálná hodnota podílu"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Nejvyšší soud poprvé řeší dosud nevyřešenou otázku uplatnění principu poctivého vypořádání ve společnostech nepodřízených zákonu o obchodních korporacích a navazuje na ustálenou judikaturu k § 777 odst. 4 z. o. k.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01VksWCTmGdpqLasNp5zM2aD"
+}
