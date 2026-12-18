@@ -1,0 +1,71 @@
+{
+  "id": "NS:UD-29_ICdo_184_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_184_2026.pdf",
+  "spisova_znacka": "29 ICdo 184/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-15",
+  "datum_zverejneni": "2026-12-15",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-18T17:30:22+01:00",
+  "delka_textu": 22194,
+  "rozbor": {
+    "shrnuti": "Insolvenční správce se odpůrčí žalobou domáhal určení neúčinnosti platby 100 000 Kč, kterou z účtu společnosti jím ovládané poukázal dlužníkův investor podle pokynu dlužníka, a jejího vrácení do majetkové podstaty. Odvolací soud žalobu zamítl, protože platba nebyla právním jednáním dlužníka, ale společnosti. Nejvyšší soud shodně se svou nově ustálenou judikaturou uvedl, že takto zdůvodněný závěr neobstojí. Osoba plnící podle pokynu dlužníka svůj dluh vůči němu zároveň vystupuje jako „jiná osoba“, jejímž prostřednictvím dlužník plní svůj dluh věřiteli. Vůle ovládající osoby je navíc i vůlí osoby ovládané. Skutkový stav byl neúplný, proto Nejvyšší soud rozsudek odvolacího soudu zrušil a věc mu vrátil. Odvolací soud má posoudit, jaký vztah vznikl mezi dlužníkem a společností, a případně poučit žalobce podle § 118a odst. 1 o. s. ř.",
+    "klicove_otazky": [
+      {
+        "otazka": "Je platba z bankovního účtu obchodní společnosti ve prospěch věřitele insolvenčního dlužníka, provedená podle pokynu dlužníka, který je jediným společníkem a jednatelem této společnosti, právním jednáním dlužníka způsobilým k odporování podle § 237 odst. 1 insolvenčního zákona?",
+        "odpoved": "Ano, může jím být. Společnost zpravidla plní svůj dluh vůči dlužníkovi (§ 1908 odst. 1 o. z.) a současně jako „jiná osoba“ pomáhá dlužníkovi plnit jeho dluh vůči věřiteli (§ 1908 odst. 1, § 1935 o. z.). Odvolací soud proto nemohl formálním odkazem na to, že platila společnost, uzavřít, že nejde o právní jednání dlužníka."
+      },
+      {
+        "otazka": "Může být vůle jediného společníka a jednatele s. r. o. považována za vůli ovládané společnosti, a jaký význam to má pro posouzení vztahu k penězům, které třetí osoby na pokyn dlužníka poukázaly na účet této společnosti?",
+        "odpoved": "Ano, vůle ovládající osoby je i vůlí osoby ovládané (§ 73, § 74 z. o. k.), takže ovládaná společnost nemohla mít jinou vůli než dlužník. Mezi dlužníkem a jím ovládanou společností proto nemůže jít o bezdůvodné obohacení společnosti na úkor dlužníka, ale vždy o určitou dohodu o tom, jak se s poukázanými částkami nakládá."
+      },
+      {
+        "otazka": "Kdo má prospěch z plnění ve smyslu § 237 odst. 1 insolvenčního zákona, jestliže osoba plnící svůj dluh vůči dlužníkovi poukáže podle pokynu dlužníka peníze jeho věřiteli?",
+        "odpoved": "Prospěch z plnění má věřitel dlužníka, jemuž bylo podle dlužníkova pokynu plněno na úhradu jeho pohledávky, nikoli osoba, která plnila z vlastního majetku (§ 237 odst. 1 insolvenčního zákona ve spojení s § 1908 odst. 1 a § 1935 o. z.)."
+      }
+    ],
+    "pravni_vety": [
+      "Odporovatelným právním jednáním dlužníka může být i platba, kterou se plní dluh.",
+      "Osoba, která podle pokynu dlužníka plní svůj dluh vůči němu tak, že dlužnou částku poukáže věřiteli dlužníka, jednak reálně splní svůj dluh vůči dlužníku, jednak současně vystupuje jako „jiná osoba“, pomocí které plní svůj vlastní dluh dlužník (§ 1908 odst. 1 a § 1935 o. z.); prospěch z takového plnění ve smyslu § 237 odst. 1 insolvenčního zákona má věřitel dlužníka, jemuž bylo podle pokynu plněno.",
+      "Vůle projevená ovládající osobou vůči osobě jí ovládané je i vůlí osoby ovládané, takže ovládaná společnost nemá ve vztahu k dlužníkovi, který ji ovládá, jinou vůli než dlužník."
+    ],
+    "vysledek": "Dovolání žalobce vyhověno: rozsudek Vrchního soudu v Praze zrušen včetně závislých výroků o soudním poplatku a nákladech a věc vrácena odvolacímu soudu k dalšímu řízení",
+    "pravni_oblast": "insolvenční právo",
+    "dotcene_predpisy": [
+      "§ 235 a násl. IZ",
+      "§ 237 odst. 1 IZ",
+      "§ 241 IZ",
+      "§ 1908 odst. 1 o. z.",
+      "§ 1935 o. z.",
+      "§ 1954 o. z.",
+      "§ 1957 odst. 1 o. z.",
+      "§ 2991 odst. 2 o. z.",
+      "§ 73 a § 74 ZOK",
+      "§ 118a odst. 1 o. s. ř.",
+      "§ 213b o. s. ř.",
+      "§ 243e o. s. ř."
+    ],
+    "klicova_slova": [
+      "odpůrčí žaloba",
+      "insolvenční správce",
+      "právní jednání dlužníka",
+      "plnění třetí osobou",
+      "ovládající osoba",
+      "ovládaná společnost",
+      "Ponziho schéma",
+      "neúčinnost platby"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí potvrzuje a opakuje již ustálenou řadu rozsudků téhož senátu o přičitatelnosti platby z účtu ovládané společnosti dlužníkovi pro účely odpůrčí žaloby, aniž zakládá novou judikaturní linii.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01LetXU7emoMr51Qiiu4KiR4"
+}

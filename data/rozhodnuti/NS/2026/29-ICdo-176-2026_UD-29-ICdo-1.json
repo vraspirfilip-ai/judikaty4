@@ -1,0 +1,64 @@
+{
+  "id": "NS:UD-29_ICdo_176_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_176_2026.pdf",
+  "spisova_znacka": "29 ICdo 176/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-15",
+  "datum_zverejneni": "2026-12-15",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-18T17:30:22+01:00",
+  "delka_textu": 26833,
+  "rozbor": {
+    "shrnuti": "Žalobkyně se v incidenčním sporu domáhala zaplacení vypořádacího podílu ze zaniklého společného jmění manželů z majetkové podstaty dlužníka; soudy nižších stupňů žalobu zamítly, protože bytová jednotka byla sepsána podle § 274 insolvenčního zákona a žalobkyně včas neuplatnila nesouhlas s dluhy manžela. Nejvyšší soud řešil, zda šlo o soupis podle § 274 insolvenčního zákona, když soupis u položky uváděl jen, že jde o majetek v nevypořádaném společném jmění manželů. Odkázal na ustálenou judikaturu, podle níž musí být důvod soupisu podle § 274 uveden přímo u příslušné položky soupisu (§ 220 insolvenčního zákona), jinak má soupis účinky prostého soupisu. Pozdější vyrozumění správce ani odůvodnění usnesení soudů nejsou doplněním důvodu soupisu a soudy nezjistily žádnou opravu soupisu. Dovolací soud proto zrušil rozhodnutí odvolacího i insolvenčního soudu a věc vrátil k dalšímu řízení.",
+    "klicove_otazky": [
+      {
+        "otazka": "Lze považovat majetek ze zaniklého nevypořádaného společného jmění manželů za sepsaný do majetkové podstaty podle § 274 insolvenčního zákona, jestliže soupis u dané položky uvádí jen, že jde o majetek v nevypořádaném společném jmění manželů, a důvod soupisu je patrný až z pozdějšího vyrozumění správce a z rozhodnutí soudů?",
+        "odpoved": "Ne, důvod soupisu podle § 274 insolvenčního zákona musí být uveden u příslušné položky soupisu (§ 220 insolvenčního zákona, § 12 odst. 1 písm. l) vyhlášky č. 191/2017 Sb.); jinak jde o prostý soupis a vyrozumění ani rozhodnutí soudů důvod soupisu nedoplňují."
+      },
+      {
+        "otazka": "Může insolvenční správce dodatečně opravit či doplnit soupis majetkové podstaty o důvod, pro který byl majetek zapsán, a odstranit tak nedostatek soupisu?",
+        "odpoved": "Obecně to nelze vyloučit, ale v posuzované věci soudy žádné takové skutkové zjištění o opravě nebo doplnění soupisu neučinily."
+      }
+    ],
+    "pravni_vety": [
+      "Je-li majetek z nevypořádaného společného jmění manželů sepsán do majetkové podstaty podle § 274 insolvenčního zákona, musí být tento důvod soupisu uveden u příslušné položky soupisu (§ 220 insolvenčního zákona); jinak má soupis účinky prostého soupisu majetku ve společném jmění manželů."
+    ],
+    "vysledek": "dovolání vyhověno, rozsudky odvolacího soudu i insolvenčního soudu zrušeny a věc vrácena insolvenčnímu soudu k dalšímu řízení",
+    "pravni_oblast": "insolvenční právo",
+    "dotcene_predpisy": [
+      "§ 274 odst. 1 IZ",
+      "§ 205 odst. 3 IZ",
+      "§ 217 IZ",
+      "§ 220 IZ",
+      "§ 268 IZ",
+      "§ 408 IZ",
+      "§ 409 IZ",
+      "§ 741 o. z.",
+      "§ 731 o. z.",
+      "§ 732 o. z.",
+      "§ 243e o. s. ř.",
+      "§ 12 odst. 1 písm. l) vyhlášky č. 191/2017 Sb."
+    ],
+    "klicova_slova": [
+      "společné jmění manželů",
+      "soupis majetkové podstaty",
+      "důvod soupisu",
+      "§ 274 insolvenčního zákona",
+      "vypořádání SJM",
+      "incidenční spor",
+      "oddlužení"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí aplikuje a potvrzuje ustálenou judikaturu o nutnosti uvést důvod soupisu podle § 274 insolvenčního zákona u položky soupisu, aniž by přinášelo zásadně nový závěr.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01LetXU7emoMr51Qiiu4KiR4"
+}

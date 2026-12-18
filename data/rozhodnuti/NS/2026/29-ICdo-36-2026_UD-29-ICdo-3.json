@@ -1,0 +1,63 @@
+{
+  "id": "NS:UD-29_ICdo_36_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_36_2026.pdf",
+  "spisova_znacka": "29 ICdo 36/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-15",
+  "datum_zverejneni": "2026-12-15",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-18T17:30:22+01:00",
+  "delka_textu": 22290,
+  "rozbor": {
+    "shrnuti": "Insolvenční správce se odpůrčí žalobou domáhal určení neúčinnosti dvou plateb ve prospěch žalované, které byly provedeny z účtu společnosti, jejíž jediný společník a jednatel byl dlužník, na jeho pokyn. Insolvenční soud žalobě vyhověl. Odvolací soud rozsudek změnil a žalobu zamítl, protože platby nebyly právním jednáním dlužníka, ale společnosti. Nejvyšší soud dovolání shledal přípustným a důvodným. Odkázal na své nové ustálené závěry, podle nichž osoba, která na pokyn dlužníka plní svůj dluh vůči němu tím, že zaplatí jeho věřiteli, zároveň jako „jiná osoba“ pomáhá plnit dluh dlužníka. Vůle ovládající osoby je navíc i vůlí osoby ovládané. Skutkový stav byl mezerovitý, proto rozhodl o zrušení rozsudku odvolacího soudu a vrátil mu věc. Poznámka: ač je rozhodnutí označeno jako zkrácené vyhotovení, dodaný text obsahuje úplné odůvodnění, z něhož shrnutí vychází.",
+    "klicove_otazky": [
+      {
+        "otazka": "Je platba z účtu obchodní společnosti, kterou její jediný společník a jednatel (insolvenční dlužník) ovládá, poukázaná na jeho pokyn jeho věřiteli, právním jednáním dlužníka odporovatelným podle § 235 a násl. insolvenčního zákona?",
+        "odpoved": "Ano, může být. Osoba plnící na pokyn dlužníka svůj dluh vůči němu tím, že zaplatí jeho věřiteli, jednak plní svůj dluh, jednak vystupuje jako „jiná osoba“, pomocí které plní dlužník svůj dluh (§ 1908 odst. 1, § 1935 o. z.); prospěch ve smyslu § 237 odst. 1 insolvenčního zákona má věřitel, jemuž bylo plněno."
+      },
+      {
+        "otazka": "Je vůle projevená ovládající osobou (jediným společníkem a jednatelem společnosti s ručením omezeným) ve vztahu k ovládané společnosti zároveň vůlí této ovládané společnosti, a může tedy mezi nimi vzniknout bezdůvodné obohacení plněním bez právního důvodu?",
+        "odpoved": "Vůle ovládající osoby je i vůlí osoby ovládané (§ 74 z. o. k.), takže mezi nimi půjde vždy o určité srozumění o tom, jak společnost spravuje poukázané peníze, a bezdůvodné obohacení ovládané společnosti na úkor ovládající osoby nepřichází v úvahu."
+      }
+    ],
+    "pravni_vety": [
+      "Odporovatelným právním jednáním dlužníka může být i platba, kterou se plní dluh; osoba, která podle pokynu dlužníka plní svůj dluh vůči němu tak, že dlužnou částku poukáže jeho věřiteli, jednak plní svůj dluh, jednak vystupuje jako „jiná osoba“, pomocí které plní svůj dluh dlužník (§ 1908 odst. 1, § 1935 o. z.).",
+      "Prospěch z takového plnění ve smyslu § 237 odst. 1 insolvenčního zákona má věřitel dlužníka, jemuž bylo podle pokynu dlužníka plněno.",
+      "Vůle projevená ovládající osobou vůči ovládané osobě je i vůlí osoby ovládané (§ 74 z. o. k.)."
+    ],
+    "vysledek": "Rozsudek odvolacího soudu zrušen (včetně závislého výroku o nákladech řízení) a věc vrácena odvolacímu soudu k dalšímu řízení.",
+    "pravni_oblast": "insolvenční právo",
+    "dotcene_predpisy": [
+      "§ 235 insolvenčního zákona",
+      "§ 237 odst. 1 IZ",
+      "§ 241 IZ",
+      "§ 1908 odst. 1 o. z.",
+      "§ 1935 o. z.",
+      "§ 1936 o. z.",
+      "§ 74 z. o. k.",
+      "§ 118a odst. 1 o. s. ř.",
+      "§ 243e o. s. ř."
+    ],
+    "klicova_slova": [
+      "odpůrčí žaloba",
+      "neúčinnost právního jednání",
+      "platba třetí osobou na pokyn dlužníka",
+      "ovládající osoba",
+      "jediný společník a jednatel",
+      "plnění cizího dluhu",
+      "Ponziho schéma"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí potvrzuje a rozvíjí nově ustálenou řadu rozsudků Nejvyššího soudu o přičitatelnosti plateb z účtu ovládané společnosti dlužníku v odpůrčích sporech.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01LetXU7emoMr51Qiiu4KiR4"
+}

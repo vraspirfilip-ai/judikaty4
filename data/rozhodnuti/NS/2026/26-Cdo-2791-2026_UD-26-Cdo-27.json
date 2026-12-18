@@ -1,0 +1,67 @@
+{
+  "id": "NS:UD-26_Cdo_2791_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_2791_2026.pdf",
+  "spisova_znacka": "26 Cdo 2791/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-17",
+  "datum_zverejneni": "2026-12-17",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-18T17:30:22+01:00",
+  "delka_textu": 32503,
+  "rozbor": {
+    "shrnuti": "Nájemce bytu se domáhal určení neoprávněnosti výpovědi z nájmu, kterou dal pronajímatel pro bytovou potřebu svého syna. Nájem byl sjednán v roce 2004 na dobu 100 let. Odvolací soud žalobu zamítl, protože nájem posoudil jako nájem na dobu neurčitou a výpověď shledal oprávněnou a ne v rozporu s dobrými mravy. Nejvyšší soud dovolání zamítl. Ustanovení § 2204 odst. 2 o. z. se na nájem sjednaný před 1. 1. 2014 nepoužije ani co do vypověditelnosti, protože tomu brání § 3074 odst. 1 o. z. a jinak by šlo o nepřípustnou pravou retroaktivitu. Závěr o neexistenci rozporu výpovědi s dobrými mravy stál na komplexním posouzení poměrů obou stran a nebyl zjevně nepřiměřený. Vada spočívající v přihlédnutí k novým tvrzením z odvolání (§ 205a o. s. ř.) nemohla mít vliv na správnost rozhodnutí. Pozn.: zdroj je označen jako zkrácené vyhotovení, ale text odůvodnění obsahuje.",
+    "klicove_otazky": [
+      {
+        "otazka": "Uplatní se omezení vypověditelnosti nájmu v prvních padesáti letech podle § 2204 odst. 2 o. z. na výpověď danou po 1. 1. 2014 z nájmu bytu sjednaného před tímto dnem na dobu 100 let, který se podle dřívější úpravy a judikatury posuzuje jako nájem na dobu neurčitou?",
+        "odpoved": "Ne, otázka určité či neurčité doby nájmu se řídí podle dosavadní úpravy (§ 3074 odst. 1 o. z.) a § 2204 odst. 2 o. z. jako celek modifikuje obsah smlouvy v okamžiku jejího ujednání, takže jeho použití na dřívější nájem by byla nepřípustná pravá retroaktivita."
+      },
+      {
+        "otazka": "Lze přihlédnout v odvolacím řízení k novým tvrzením a důkazům o majetkových poměrech nájemce (vlastnictví jiných bytů), uplatněným poprvé v odvolání, jen proto, že by mohly vést k závěru o absolutní neplatnosti výpovědi pro rozpor s dobrými mravy?",
+        "odpoved": "Ne, nové skutečnosti a důkazy je nutno posuzovat podle § 205a o. s. ř. a i důvod absolutní neplatnosti musí vycházet ze skutkového stavu zjištěného na základě procesně přípustně uplatněných tvrzení a důkazů; takové pochybení však nezpůsobí zrušení rozhodnutí, nemohlo-li mít vliv na jeho správnost."
+      },
+      {
+        "otazka": "Je výpověď z nájmu bytu pro bytovou potřebu potomka pronajímatele v rozporu s dobrými mravy, jestliže nájemce je starší a nájem trvá dlouho, ale nejsou dány další mimořádné okolnosti a výpověď je opřena o komplexní posouzení poměrů obou stran?",
+        "odpoved": "Ne, vyšší věk nájemce a dlouhá doba nájmu samy o sobě rozpor s dobrými mravy nezakládají a úvahu soudu lze v dovolání zpochybnit jen při její zjevné nepřiměřenosti (§ 588 o. z.)."
+      }
+    ],
+    "pravni_vety": [
+      "Ustanovení § 2204 odst. 2 o. z. se nepoužije na nájem sjednaný před 1. 1. 2014, a to ani co do vypověditelnosti nájmu v prvních padesáti letech, neboť tomu brání § 3074 odst. 1 věta první za středníkem o. z.; opačný výklad by představoval nepřípustnou pravou retroaktivitu.",
+      "Nové skutečnosti a důkazy uplatněné v odvolacím řízení nelze zohlednit jen proto, že by mohly vést k závěru o absolutní neplatnosti právního jednání; i takový důvod neplatnosti musí vycházet ze skutkového stavu zjištěného na základě procesně přípustně uplatněných tvrzení a důkazů."
+    ],
+    "vysledek": "dovolání zamítnuto; žalobce je povinen nahradit žalovanému náklady dovolacího řízení 3 327,50 Kč",
+    "pravni_oblast": "občanské právo hmotné",
+    "dotcene_predpisy": [
+      "§ 2204 odst. 2 o. z.",
+      "§ 3074 odst. 1 o. z.",
+      "§ 2288 odst. 2 písm. b) o. z.",
+      "§ 580 o. z.",
+      "§ 588 o. z.",
+      "§ 205a o. s. ř.",
+      "§ 118a o. s. ř.",
+      "§ 118b o. s. ř.",
+      "§ 711 odst. 1 obč. zák."
+    ],
+    "klicova_slova": [
+      "nájem bytu",
+      "výpověď z nájmu",
+      "nájem na dobu 100 let",
+      "§ 2204 odst. 2 o. z.",
+      "pravá retroaktivita",
+      "dobré mravy",
+      "bytová potřeba potomka pronajímatele",
+      "neúplná apelace"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Nejvyšší soud poprvé výslovně řeší, zda se § 2204 odst. 2 o. z. použije na výpověď z nájmu sjednaného před 1. 1. 2014 na dobu delší než padesát let, a dále vysvětluje použití § 205a o. s. ř. u námitky absolutní neplatnosti.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01LetXU7emoMr51Qiiu4KiR4"
+}

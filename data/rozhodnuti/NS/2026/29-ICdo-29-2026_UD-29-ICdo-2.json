@@ -1,0 +1,65 @@
+{
+  "id": "NS:UD-29_ICdo_29_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_29_2026.pdf",
+  "spisova_znacka": "29 ICdo 29/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-15",
+  "datum_zverejneni": "2026-12-15",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-18T17:30:22+01:00",
+  "delka_textu": 22517,
+  "rozbor": {
+    "shrnuti": "Insolvenční správce se odpůrčí žalobou domáhal určení neúčinnosti plateb provedených z účtu obchodní společnosti, kterou dlužník jako jediný společník a jednatel ovládal, ve prospěch investorky. Odvolací soud žalobu zamítl, protože platby nebyly právním jednáním dlužníka, ale společnosti. Nejvyšší soud s odkazem na svou následnou ustálenou judikaturu dovodil, že společnost mohla platit podle pokynu dlužníka, jednak splácela svůj dluh vůči dlužníku, jednak jako „jiná osoba“ pomáhala plnit dluh dlužníka vůči žalované (§ 1908 odst. 1, § 1935 o. z.). Ovládaná společnost nemohla mít jinou vůli než ovládající dlužník. Skutkový stav byl pro mezerovitost neúplný, proto odvolací soud rozhodl nesprávně; Nejvyšší soud rozsudek zrušil a věc vrátil k dalšímu řízení, při němž má odvolací soud případně poučit žalobce podle § 118a o. s. ř. Zkrácené vyhotovení z úřední desky, ale odůvodnění je v textu obsaženo.",
+    "klicove_otazky": [
+      {
+        "otazka": "Je platba z účtu obchodní společnosti ovládané dlužníkem (jako jediným společníkem a jednatelem), poukázaná podle jeho pokynu jeho věřiteli, právním jednáním dlužníka odporovatelným podle insolvenčního zákona?",
+        "odpoved": "Ano, může jít o právní jednání dlužníka: ovládaná společnost nemá jinou vůli než ovládající dlužník, platbou plní svůj dluh vůči dlužníku a zároveň jako „jiná osoba“ pomáhá plnit dluh dlužníka vůči věřiteli (§ 1908 odst. 1, § 1935 o. z.)."
+      },
+      {
+        "otazka": "Kdo má prospěch z plnění poukázaného podle pokynu dlužníka jinam než dlužníkovi ve smyslu § 237 odst. 1 insolvenčního zákona?",
+        "odpoved": "Prospěch z plnění má osoba, které se plnění dostalo na úhradu její pohledávky za dlužníkem, tedy věřitel dlužníka, jemuž bylo podle pokynu dlužníka plněno."
+      },
+      {
+        "otazka": "Jak má odvolací soud postupovat, jestliže skutkový stav neumožňuje uzavřít, jaký právní vztah vznikl mezi dlužníkem a jím ovládanou společností ohledně prostředků poukázaných klienty na účet společnosti?",
+        "odpoved": "Má posoudit dostatečnost tvrzení a zjištění a v případě potřeby doplnění tvrzení poučit žalobce podle § 118a odst. 1 o. s. ř. ve spojení s § 213b o. s. ř."
+      }
+    ],
+    "pravni_vety": [
+      "Osoba, která podle pokynu dlužníka plní svůj dluh vůči němu tak, že dlužnou částku poukáže věřiteli dlužníka, jednak splní svůj dluh vůči dlužníku, jednak jako „jiná osoba“ pomáhá plnit vlastní dluh dlužníka (§ 1908 odst. 1, § 1935 o. z.); osobou, která měla prospěch z takového plnění ve smyslu § 237 odst. 1 insolvenčního zákona, je věřitel dlužníka, jemuž bylo plněno.",
+      "Vůle projevená ovládající osobou vůči jí ovládané obchodní korporaci je i vůlí ovládané osoby, takže platba z účtu ovládané společnosti učiněná podle pokynu ovládajícího dlužníka může být jeho právním jednáním."
+    ],
+    "vysledek": "dovolání přípustné; rozsudek Vrchního soudu v Praze zrušen (včetně výroku o nákladech) a věc vrácena odvolacímu soudu k dalšímu řízení",
+    "pravni_oblast": "insolvenční právo",
+    "dotcene_predpisy": [
+      "§ 237 odst. 1 IZ",
+      "§ 241 IZ",
+      "§ 1908 odst. 1 o. z.",
+      "§ 1935 o. z.",
+      "§ 73, § 74 ZOK",
+      "§ 118a odst. 1 o. s. ř.",
+      "§ 213b o. s. ř.",
+      "§ 243e o. s. ř."
+    ],
+    "klicova_slova": [
+      "odpůrčí žaloba",
+      "právní jednání dlužníka",
+      "ovládaná společnost",
+      "plnění za dlužníka",
+      "Ponziho schéma",
+      "zvýhodnění věřitele",
+      "poučovací povinnost"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí potvrzuje ustálenou judikaturu senátu 29 ICdo k přičitatelnosti plateb z účtu ovládané společnosti dlužníku v odpůrčích sporech, nepřináší však zcela novou právní otázku.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01LetXU7emoMr51Qiiu4KiR4"
+}

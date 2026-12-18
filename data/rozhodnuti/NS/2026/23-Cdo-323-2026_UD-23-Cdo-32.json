@@ -1,0 +1,60 @@
+{
+  "id": "NS:UD-23_Cdo_323_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_23_Cdo_323_2026.pdf",
+  "spisova_znacka": "23 Cdo 323/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-15",
+  "datum_zverejneni": "2026-12-15",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-18T17:30:22+01:00",
+  "delka_textu": 36122,
+  "rozbor": {
+    "shrnuti": "Žalobkyně se po žalované domáhala zaplacení rozdílu mezi sjednanou a účtovanou cenou nafty, který si žalovaná započetla proti pohledávkám za přepravu. Soudy nižších stupňů žalobu zamítly pro promlčení, protože doplnění skutkových tvrzení o přepravách po zrušujícím rozsudku Nejvyššího soudu považovaly za změnu žaloby, učiněnou až po uplynutí promlčecí doby. Nejvyšší soud dospěl k závěru, že šlo jen o doplnění dosud neúplných tvrzení, která spolu s původními tvoří jednotný skutkový komplex (stejnou životní událost). Vady žaloby byly odstraněny postupem podle § 43 o. s. ř., a proto účinky podání žaloby včetně stavení promlčecí doby nastaly již dnem jejího podání. Rozsudky soudů obou stupňů proto zrušil a věc vrátil soudu prvního stupně; ostatní námitky (hodnocení důkazů, překvapivost, nepřezkoumatelnost) neshledal důvodnými či přípustnými.",
+    "klicove_otazky": [
+      {
+        "otazka": "Představuje změnu žaloby podle § 95 o. s. ř. doplnění dosud neúplných skutkových tvrzení žalobce (např. o pohledávkách z přepravy, které byly předmětem zápočtu) a změna právní kvalifikace, jestliže nová tvrzení spolu s původními tvoří jednotný skutkový komplex, tedy stejnou životní událost?",
+        "odpoved": "Ne, takové doplnění není změnou skutkového základu žaloby, neboť jde o týž základ procesního nároku a změna právní kvalifikace je v souladu se zásadou iura novit curia bez významu (§ 79 odst. 1, § 95 o. s. ř.)."
+      },
+      {
+        "otazka": "Od kterého okamžiku působí hmotněprávní a procesněprávní účinky podané žaloby, včetně stavení promlčecí doby, jestliže žaloba byla neúplná a její vady byly dodatečně odstraněny doplněním tvrzení postupem podle § 43 o. s. ř.?",
+        "odpoved": "Účinky působí již od podání žaloby, neboť po odstranění vad nastává fikce, že žaloba byla bez vad od počátku, což platí i pro stavení promlčecí doby (§ 43 o. s. ř., § 402 obch. zák.)."
+      }
+    ],
+    "pravni_vety": [
+      "Doplnění dosud neúplných skutkových tvrzení žaloby, jež spolu s původními tvrzeními tvoří jednotný skutkový komplex (stejnou životní událost), není změnou žaloby podle § 95 o. s. ř., a to ani tehdy, vede-li k odlišné právní kvalifikaci nároku.",
+      "Byly-li vady neúplné žaloby odstraněny postupem podle § 43 odst. 1 o. s. ř., působí její hmotněprávní i procesněprávní účinky, včetně stavení běhu promlčecí doby, již od jejího podání."
+    ],
+    "vysledek": "Rozsudky odvolacího soudu i soudu prvního stupně zrušeny a věc vrácena soudu prvního stupně k dalšímu řízení.",
+    "pravni_oblast": "civilní proces",
+    "dotcene_predpisy": [
+      "§ 43 o. s. ř.",
+      "§ 79 odst. 1 o. s. ř.",
+      "§ 95 odst. 1 o. s. ř.",
+      "§ 237 o. s. ř.",
+      "§ 241a odst. 1 o. s. ř.",
+      "§ 243e o. s. ř.",
+      "§ 402 obch. zák."
+    ],
+    "klicova_slova": [
+      "změna žaloby",
+      "skutkový základ procesního nároku",
+      "životní událost",
+      "promlčení",
+      "doplnění žalobních tvrzení",
+      "stavení promlčecí doby",
+      "iura novit curia"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí potvrzuje a aplikuje ustálenou judikaturu o odlišení změny žaloby od doplnění skutkových tvrzení a o účincích odstranění vad žaloby na promlčení, nepřináší však novou právní otázku.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01LetXU7emoMr51Qiiu4KiR4"
+}

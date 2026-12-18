@@ -1,0 +1,65 @@
+{
+  "id": "NS:UD-29_ICdo_104_2024",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_ICdo_104_2024.pdf",
+  "spisova_znacka": "29 ICdo 104/2024",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-15",
+  "datum_zverejneni": "2026-12-15",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-18T17:30:22+01:00",
+  "delka_textu": 34927,
+  "rozbor": {
+    "shrnuti": "V incidenčním sporu o určení pořadí pohledávek správce daně přihlásil do insolvenčního řízení dlužníka pohledávky na dani z přidané hodnoty jako zajištěné zástavním právem k movitým věcem. Zástavní právo bylo zřízeno před zahájením insolvenčního řízení na základě zajišťovacích příkazů. Ty byly zrušeny až v listopadu 2019, tedy po právní moci dodatečných platebních výměrů (9. června 2016). Insolvenční soud zajištění zamítl, odvolací soud určil, že pohledávky jsou zajištěny zástavním právem. Nejvyšší soud dovolání insolvenčního správce zamítl. Pozdější zrušení zajišťovacích příkazů s účinky ex nunc nemá vliv na trvání zástavního práva, které podle § 168 odst. 6 věty druhé daňového řádu pokračuje po pravomocném stanovení daně. Daňová pohledávka vzniká už uskutečněním zdanitelného plnění, nikoli až pravomocným stanovením daně, takže nešlo o budoucí pohledávku a § 248 odst. 2 IZ se neuplatní.",
+    "klicove_otazky": [
+      {
+        "otazka": "Zaniká zástavní právo zřízené správcem daně k zajištění částky stanovené zajišťovacím příkazem, jestliže byl zajišťovací příkaz zrušen pro nezákonnost s účinky ex nunc až poté, co byla daň pravomocně stanovena a účinnost příkazu již zanikla podle § 168 odst. 4 daňového řádu?",
+        "odpoved": "Ne, zástavní právo trvá dál v rozsahu stanovené daně podle § 168 odst. 6 věty druhé daňového řádu, protože zajišťovací příkaz se až do zrušení považuje za správný a pozdější zrušení nezpůsobí zánik již nastalých právních následků."
+      },
+      {
+        "otazka": "Je daňová pohledávka z daně z přidané hodnoty, která v době vydání rozhodnutí o zřízení zástavního práva ani v době zahájení insolvenčního řízení nebyla pravomocně stanovena, pohledávkou budoucí, takže zástavní právo by vzniklo až po účincích zahájení insolvenčního řízení a bylo neúčinné podle § 248 odst. 2 IZ?",
+        "odpoved": "Ne, daňová pohledávka vzniká již uskutečněním zdanitelného plnění a nelze ztotožňovat její vznik s pravomocným stanovením daně. Šlo o existující pohledávku a zástavní právo vzniklo před zahájením insolvenčního řízení."
+      },
+      {
+        "otazka": "Lze do insolvenčního řízení přihlásit daňovou pohledávku, jejíž výše dosud není potvrzena pravomocným platebním výměrem?",
+        "odpoved": "Ano, přihlásit lze každou již existující pohledávku (§ 173 IZ), nevyžaduje se její pravomocné přiznání. Taková pohledávka se přezkoumává jako jakákoli jiná nevykonatelná pohledávka."
+      }
+    ],
+    "pravni_vety": [
+      "Zástavní právo zřízené podle § 168 odst. 6 věty první daňového řádu k zajištění částky stanovené zajišťovacím příkazem trvá v rozsahu stanovené daně i tehdy, je-li zajišťovací příkaz zrušen s účinky ex nunc až poté, co byla daň pravomocně stanovena a účinnost zajišťovacího příkazu zanikla podle § 168 odst. 4 daňového řádu.",
+      "Daňová pohledávka z daně z přidané hodnoty vzniká uskutečněním zdanitelného plnění, nikoli až pravomocným stanovením daně; samotná okolnost, že daň nebyla ke dni zahájení insolvenčního řízení pravomocně stanovena, nečiní z pohledávky pohledávku budoucí."
+    ],
+    "vysledek": "dovolání zamítnuto; žádný z účastníků nemá právo na náhradu nákladů dovolacího řízení",
+    "pravni_oblast": "insolvenční právo",
+    "dotcene_predpisy": [
+      "§ 168 odst. 4 a 6 daňového řádu",
+      "§ 167 odst. 1 daňového řádu",
+      "§ 170 odst. 1 daňového řádu",
+      "§ 3 daňového řádu",
+      "§ 248 odst. 2 IZ",
+      "§ 109 odst. 1 písm. b) IZ",
+      "§ 173 IZ",
+      "§ 243d odst. 1 písm. a) o. s. ř."
+    ],
+    "klicova_slova": [
+      "daňové zástavní právo",
+      "zajišťovací příkaz",
+      "incidenční spor o pořadí pohledávek",
+      "daň z přidané hodnoty",
+      "budoucí pohledávka",
+      "neúčinnost zajištění po zahájení insolvenčního řízení",
+      "presumpce správnosti správního aktu"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nejvyšší soud řeší dosud neřešenou otázku trvání daňového zástavního práva po pozdějším zrušení zajišťovacího příkazu v insolvenčním řízení a navazuje přitom na judikaturu Nejvyššího správního soudu.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01LetXU7emoMr51Qiiu4KiR4"
+}

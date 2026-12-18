@@ -6,8 +6,8 @@
   "US": true
  },
  "posledni_beh": {
-  "NS-deska": "2026-12-11",
-  "US": "2026-12-11"
+  "NS-deska": "2026-12-18",
+  "US": "2026-12-18"
  },
  "zname": {
   "NS:019BD35205FE8F35C1258E90004D6B33": {
@@ -2614,6 +2614,14 @@
    "stav": "vyrazeno",
    "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_21_Cdo_2953_2025.pdf"
   },
+  "NS:UD-21_Cdo_3126_2025": {
+   "datum": "2026-12-18",
+   "den": "2026-12-18",
+   "duvod": "pracovní právo",
+   "spzn": "21 Cdo 3126/2025",
+   "stav": "vyrazeno",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_21_Cdo_3126_2025.pdf"
+  },
   "NS:UD-22_Cdo_1622_2026": {
    "datum": "2026-12-04",
    "spzn": "22 Cdo 1622/2026",
@@ -2670,6 +2678,19 @@
    "spzn": "22 Cdo 7/2025",
    "stav": "ok"
   },
+  "NS:UD-23_Cdo_2296_2025": {
+   "datum": "2026-12-18",
+   "den": "2026-12-18",
+   "duvod": "duševní vlastnictví",
+   "spzn": "23 Cdo 2296/2025",
+   "stav": "vyrazeno",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_23_Cdo_2296_2025.pdf"
+  },
+  "NS:UD-23_Cdo_323_2026": {
+   "datum": "2026-12-18",
+   "spzn": "23 Cdo 323/2026",
+   "stav": "ok"
+  },
   "NS:UD-23_Cdo_766_2026": {
    "datum": "2026-11-27",
    "duvod": "vyhlášeno 2026-11-13",
@@ -2688,6 +2709,14 @@
    "spzn": "24 Cdo 1781/2026",
    "stav": "vyrazeno",
    "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_24_Cdo_1781_2026.pdf"
+  },
+  "NS:UD-24_Cdo_2365_2025": {
+   "datum": "2026-12-18",
+   "den": "2026-12-18",
+   "duvod": "dědické právo",
+   "spzn": "24 Cdo 2365/2025",
+   "stav": "vyrazeno",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_24_Cdo_2365_2025.pdf"
   },
   "NS:UD-24_Cdo_2591_2026": {
    "datum": "2026-12-04",
@@ -2804,6 +2833,11 @@
    "spzn": "26 Cdo 2423/2026",
    "stav": "ok"
   },
+  "NS:UD-26_Cdo_2791_2026": {
+   "datum": "2026-12-18",
+   "spzn": "26 Cdo 2791/2026",
+   "stav": "ok"
+  },
   "NS:UD-27_Cdo_2010_2025": {
    "datum": "2026-12-11",
    "spzn": "27 Cdo 2010/2025",
@@ -2835,6 +2869,14 @@
    "duvod": "vyhlášeno 2026-11-13",
    "spzn": "28 Cdo 1719/2026",
    "stav": "preskoceno"
+  },
+  "NS:UD-28_Cdo_2912_2026": {
+   "datum": "2026-12-18",
+   "den": "2026-12-18",
+   "duvod": "restituce",
+   "spzn": "28 Cdo 2912/2026",
+   "stav": "vyrazeno",
+   "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_28_Cdo_2912_2026.pdf"
   },
   "NS:UD-28_Cdo_302_2026": {
    "datum": "2026-11-27",
@@ -2873,6 +2915,11 @@
    "spzn": "29 ICdo 103/2026",
    "stav": "preskoceno"
   },
+  "NS:UD-29_ICdo_104_2024": {
+   "datum": "2026-12-18",
+   "spzn": "29 ICdo 104/2024",
+   "stav": "ok"
+  },
   "NS:UD-29_ICdo_110_2026": {
    "datum": "2026-11-27",
    "duvod": "vyhlášeno 2026-11-12",
@@ -2900,9 +2947,19 @@
    "spzn": "29 ICdo 163/2024",
    "stav": "ok"
   },
+  "NS:UD-29_ICdo_176_2026": {
+   "datum": "2026-12-18",
+   "spzn": "29 ICdo 176/2026",
+   "stav": "ok"
+  },
   "NS:UD-29_ICdo_181_2025": {
    "datum": "2026-12-11",
    "spzn": "29 ICdo 181/2025",
+   "stav": "ok"
+  },
+  "NS:UD-29_ICdo_184_2026": {
+   "datum": "2026-12-18",
+   "spzn": "29 ICdo 184/2026",
    "stav": "ok"
   },
   "NS:UD-29_ICdo_191_2024": {
@@ -2916,6 +2973,16 @@
    "spzn": "29 ICdo 192/2024",
    "stav": "preskoceno"
   },
+  "NS:UD-29_ICdo_27_2026": {
+   "datum": "2026-12-18",
+   "spzn": "29 ICdo 27/2026",
+   "stav": "ok"
+  },
+  "NS:UD-29_ICdo_29_2026": {
+   "datum": "2026-12-18",
+   "spzn": "29 ICdo 29/2026",
+   "stav": "ok"
+  },
   "NS:UD-29_ICdo_33_2026": {
    "datum": "2026-11-27",
    "duvod": "vyhlášeno 2026-11-12",
@@ -2927,6 +2994,11 @@
    "duvod": "vyhlášeno 2026-11-12",
    "spzn": "29 ICdo 34/2026",
    "stav": "preskoceno"
+  },
+  "NS:UD-29_ICdo_36_2026": {
+   "datum": "2026-12-18",
+   "spzn": "29 ICdo 36/2026",
+   "stav": "ok"
   },
   "NS:UD-29_ICdo_63_2026": {
    "datum": "2026-11-27",
@@ -2989,10 +3061,22 @@
    "duvod": "senát 33",
    "stav": "preskoceno"
   },
+  "US:1-1816-26_1": {
+   "chyba": "Nepodařilo se stáhnout https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1816-26_1: 403 Client Error: Forbidden for url: https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1816-26_1",
+   "datum": "2026-12-18",
+   "pokusy": 1,
+   "stav": "chyba"
+  },
   "US:1-1897-26_1": {
    "datum": "2026-12-11",
    "spzn": "I. ÚS 1897/26",
    "stav": "ok"
+  },
+  "US:1-2415-26_1": {
+   "chyba": "Nepodařilo se stáhnout https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2415-26_1: 403 Client Error: Forbidden for url: https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2415-26_1",
+   "datum": "2026-12-18",
+   "pokusy": 1,
+   "stav": "chyba"
   },
   "US:1-285-25_1": {
    "datum": "2026-12-04",
@@ -3054,6 +3138,12 @@
    "spzn": "III. ÚS 1396/07",
    "stav": "preskoceno"
   },
+  "US:3-255-26_1": {
+   "chyba": "Nepodařilo se stáhnout https://nalus.usoud.cz/Search/GetText.aspx?sz=3-255-26_1: 403 Client Error: Forbidden for url: https://nalus.usoud.cz/Search/GetText.aspx?sz=3-255-26_1",
+   "datum": "2026-12-18",
+   "pokusy": 1,
+   "stav": "chyba"
+  },
   "US:3-2706-26_1": {
    "datum": "2026-11-27",
    "duvod": "zveřejněno 2026-11-18",
@@ -3102,6 +3192,18 @@
    "datum": "2026-12-11",
    "spzn": "IV. ÚS 363/25",
    "stav": "ok"
+  },
+  "US:4-968-26_1": {
+   "chyba": "Nepodařilo se stáhnout https://nalus.usoud.cz/Search/GetText.aspx?sz=4-968-26_1: 403 Client Error: Forbidden for url: https://nalus.usoud.cz/Search/GetText.aspx?sz=4-968-26_1",
+   "datum": "2026-12-18",
+   "pokusy": 1,
+   "stav": "chyba"
+  },
+  "US:Pl-11-26_1": {
+   "chyba": "Nepodařilo se stáhnout https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-11-26_1: 403 Client Error: Forbidden for url: https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-11-26_1",
+   "datum": "2026-12-18",
+   "pokusy": 1,
+   "stav": "chyba"
   },
   "US:Pl-25-25_1": {
    "datum": "2026-12-11",
