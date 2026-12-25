@@ -1,0 +1,71 @@
+{
+  "id": "US:3-2830-26_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2830-26_1",
+  "spisova_znacka": "III. ÚS 2830/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-12-03",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 94245,
+  "rozbor": {
+    "shrnuti": "Pozůstalí po obětech střelby na filozofické fakultě se žalobou na ochranu osobnosti domáhali zákazu a odstranění dokumentární minisérie a navrhli předběžné opatření. Obvodní soud ho nařídil, městský soud usnesení změnil a návrh zamítl s tím, že nebylo osvědčeno, že by minisérie byla způsobilá zasáhnout do osobnostních práv stěžovatelů. Ústavní soud shledal, že městský soud své stěžejní závěry neodůvodnil, nevypořádal podstatné námitky stěžovatelů (veřejný zájem a exces ze zpravodajské licence, způsob zveřejnění a šíření, původ záběrů, § 3 odst. 2 zákona o obětech trestných činů) a bez vysvětlení pominul kritéria ESLP pro střet soukromí a svobody projevu. Porušil tím právo na soudní ochranu podle čl. 36 odst. 1 Listiny, proto jeho usnesení zrušil kasačním výrokem, neboť újma stěžovatelů podle jejich tvrzení trvá a prohlubuje se. Soudce Hulmák uplatnil odlišné stanovisko.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušuje odvolací soud právo na soudní ochranu, jestliže změní předběžné opatření ukládající zdržet se publikace dokumentu o násilném trestném činu tak, že návrh pozůstalých zamítne, s tím že dílo není způsobilé zasáhnout do osobnostních práv, aniž odůvodní tento závěr a vypořádá námitky o excesu ze zpravodajské licence?",
+        "odpoved": "Ano, rozhodnutí o zamítnutí takového návrhu musí mít stejně přísné odůvodnění jako nařízení opatření s efektem plnění; pouhé konstatování veřejného zájmu a nedehonestujícího zpracování bez vypořádání konkrétních námitek porušuje čl. 36 odst. 1 Listiny."
+      },
+      {
+        "otazka": "Vylučuje skutečnost, že obsah přispívá k debatě o věcech veřejného zájmu, způsobilost zveřejnění zasáhnout do osobnostních práv pozůstalých po obětech trestného činu?",
+        "odpoved": "Ne, přispění k veřejné debatě nevylučuje vznik újmy na osobnostních právech dotčených osob; meze zpravodajské licence stanoví § 89 a § 90 o. z. a judikatura a soud musí zkoumat, zda způsob podání nepředstavuje exces."
+      },
+      {
+        "otazka": "Jaká kritéria musí obecný soud zohlednit při střetu práva na soukromí pozůstalých se svobodou projevu médií při zveřejnění informací a záběrů o násilné události?",
+        "odpoved": "Soud musí zvážit kritéria ustálená v judikatuře ESLP a ÚS (např. příspěvek k debatě veřejného zájmu, předmět reportáže, způsob získání informace, obsah, forma, důsledky a šíření zveřejnění, načasování, závažnost sankce, etika a odpovědnost žurnalistiky); jejich pominutí může mít intenzitu protiústavnosti."
+      },
+      {
+        "otazka": "Lze považovat za bezvýznamné, že záběry či informace ve zveřejněném dokumentu mohly být získány nelegálně z vyšetřovacího spisu?",
+        "odpoved": "Ne, původ informací je relevantní (byť ne nutně rozhodující) okolností při vyvažování a soud se s touto námitkou musí řádně vypořádat, protože ochrana svobody projevu je spojena s odpovědným a etickým výkonem novinářské práce."
+      }
+    ],
+    "pravni_vety": [
+      "Odvolací soud, který změní usnesení o nařízení předběžného opatření ukládajícího zdržet se šíření díla tak, že návrh zamítne, musí s nárokem odpovídajícím nařízení takového opatření odůvodnit, proč nebyl osvědčen zásah do práva na ochranu soukromí, a nesmí pominout argumentaci směřující proti důvodu zamítnutí.",
+      "Skutečnost, že obsah přispívá k debatě ve veřejném zájmu, sama o sobě nevylučuje způsobilost vyvolat újmu na osobnostních právech osob, jichž se obsah týká; soud je povinen zvážit kritéria ustálená v judikatuře ESLP a ÚS a posoudit, zda způsob zveřejnění nepřekračuje meze zpravodajské licence."
+    ],
+    "vysledek": "ústavní stížnosti vyhověno, výrok I usnesení Městského soudu v Praze porušil čl. 36 odst. 1 Listiny a byl zrušen",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 10 Listiny",
+      "čl. 17 Listiny",
+      "čl. 8 Úmluvy",
+      "čl. 10 Úmluvy",
+      "§ 81 o. z.",
+      "§ 89 o. z.",
+      "§ 90 o. z.",
+      "§ 75c o. s. ř.",
+      "§ 3 odst. 2 zákona o obětech trestných činů"
+    ],
+    "klicova_slova": [
+      "předběžné opatření",
+      "ochrana osobnosti",
+      "svoboda projevu",
+      "zpravodajská licence",
+      "sekundární viktimizace",
+      "pozůstalí",
+      "právo na odůvodnění",
+      "test proporcionality"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Nález s obecným dopadem shrnuje požadavky na odůvodnění rozhodnutí o předběžném opatření a kritéria pro střet soukromí pozůstalých obětí se svobodou projevu médií v citlivé a veřejně sledované věci.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

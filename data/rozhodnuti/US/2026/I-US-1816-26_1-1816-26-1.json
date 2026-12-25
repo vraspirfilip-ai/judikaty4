@@ -1,0 +1,71 @@
+{
+  "id": "US:1-1816-26_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1816-26_1",
+  "spisova_znacka": "I. ÚS 1816/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-11-19",
+  "datum_zverejneni": "2026-12-18",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 49. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-49-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 51547,
+  "rozbor": {
+    "shrnuti": "Ústavní soud posuzoval ústavní stížnost zvlášť zranitelné oběti znásilnění proti postupu policejního orgánu a státního zastupitelství, které v přípravném řízení vyzvaly k podání vysvětlení několik členů její rodiny, takže se dozvěděli o stíhaném skutku. Šlo o to, zda zásah do práva oběti na informační sebeurčení byl přiměřený cíli objasnit následky skutku. Ústavní soud shledal, že nikoli: nebylo zřejmé, co vysvětlení mohla nad rámec dvou jednoznačných znaleckých posudků objasnit, k podání vysvětlení byly vyzvány i osoby, které nemohly nic přínosného sdělit, oběť nebyla předem vyrozuměna a její námitky byly vypořádány nedostatečně. Ústavní soud proto vyslovil porušení čl. 10 odst. 3 Listiny ve spojení s čl. 10 odst. 1 a 2 Listiny. Soudce Langášek uplatnil odlišné stanovisko, podle něhož Ústavní soud nepřípustně zasahuje do volby vyšetřovací strategie na úkor obviněného.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušují orgány činné v trestním řízení právo zvlášť zranitelné oběti sexuálního trestného činu na informační sebeurčení, jestliže v přípravném řízení předvolají k podání vysvětlení její blízké příbuzné, kteří se tak dozvědí o stíhaném skutku proti její vůli, ačkoli následky skutku již jednoznačně objasnily znalecké posudky?",
+        "odpoved": "Ano, takový zásah je zjevně nepřiměřený cíli objasnit skutek, nejsou-li pro něj dostatečné důvody, nebyl zvážen jeho dopad na oběť a oběť nebyla vyrozuměna ani její námitky řádně vypořádány; porušuje čl. 10 odst. 3 ve spojení s čl. 10 odst. 1 a 2 Listiny."
+      },
+      {
+        "otazka": "Je zásah do práva na informační sebeurčení oběti trestného činu v rámci opatřování důkazů v přípravném řízení sám o sobě protiústavní, nebo za jakých podmínek je přípustný?",
+        "odpoved": "Není protiústavní sám o sobě; musí mít zákonný podklad, sledovat legitimní cíl (objasňování trestné činnosti) a být přiměřený, přičemž protiústavnost zakládá až souhrn okolností případu, nikoli pouhé sdělení informace o oběti bez jejího souhlasu."
+      },
+      {
+        "otazka": "Lze zásah do soukromí oběti v trestním řízení paušálně ospravedlnit poukazem na potřebu vyloučit pochybnosti ve prospěch práv obviněného?",
+        "odpoved": "Ne, povinnost šetrného a důstojného přístupu k oběti nelze stavět do umělého konfliktu se zájmem na objasnění věci; hodnocení závažnosti újmy je navíc otázkou právní a v daném případě již existovaly dva znalecké posudky a lékařské zprávy."
+      },
+      {
+        "otazka": "Mají orgány činné v trestním řízení povinnost vyrozumět oběť o plánovaných úkonech, které mohou způsobit druhotnou újmu (např. podání vysvětlení jejími příbuznými)?",
+        "odpoved": "Výslovnou povinnost zákon neukládá, ale z § 3 odst. 2 zákona o obětech trestných činů lze dovodit požadavek vyrozumět oběť alespoň o úkonech způsobilých druhotnou újmu vyvolat či jí předejít, s výjimkou případů ohrožení účelu řízení; samotné nevyrozumění však porušení práv nezakládá, pouze zvyšuje nepřiměřenost zásahu."
+      }
+    ],
+    "pravni_vety": [
+      "Orgány činné v trestním řízení jsou povinny při opatřování důkazů postupovat tak, aby nezasahovaly do práva zvlášť zranitelné oběti na informační sebeurčení (čl. 10 odst. 3 Listiny) způsobem, který je zjevně nepřiměřený sledovanému cíli.",
+      "Zásah do práva oběti trestného činu na informační sebeurčení v přípravném řízení není protiústavní sám o sobě; nepřiměřeným jej činí teprve souhrn okolností, zejména nedostatek důvodů pro úkon, nezohlednění zranitelnosti oběti, nedostatečné vyrozumění oběti a nevypořádání jejích námitek.",
+      "Povinnost šetrného a důstojného přístupu k oběti trestného činu dopadá i na úkony prováděné bez její účasti, pokud se jí svým obsahem významněji dotýkají, a nelze ji paušálně překonávat poukazem na práva obviněného."
+    ],
+    "vysledek": "ústavní stížnosti vyhověno; vysloveno porušení základního práva stěžovatelky na informační sebeurčení podle čl. 10 odst. 3 ve spojení s čl. 10 odst. 1 a 2 Listiny postupem policejního orgánu a navazujícími přípisy státních zastupitelství",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 10 odst. 1 Listiny",
+      "čl. 10 odst. 2 Listiny",
+      "čl. 10 odst. 3 Listiny",
+      "čl. 8 Úmluvy",
+      "§ 158 odst. 7 tr. ř.",
+      "§ 174 odst. 2 písm. a) tr. ř.",
+      "§ 2 odst. 4 tr. ř.",
+      "§ 3 odst. 2 zákona o obětech trestných činů",
+      "§ 72 odst. 1 písm. a) zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "informační sebeurčení",
+      "zvlášť zranitelná oběť",
+      "sekundární viktimizace",
+      "podání vysvětlení",
+      "přípravné řízení",
+      "právo na soukromí",
+      "přiměřenost zásahu",
+      "jiný zásah orgánu veřejné moci"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Nález s obecným dopadem rozvíjí ústavní ochranu informačního sebeurčení zvlášť zranitelných obětí v přípravném řízení a stanoví kritéria přiměřenosti zásahu při opatřování důkazů, přičemž je doprovázen odlišným stanoviskem.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

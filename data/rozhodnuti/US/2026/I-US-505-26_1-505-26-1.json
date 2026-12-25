@@ -1,0 +1,58 @@
+{
+  "id": "US:1-505-26_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-505-26_1",
+  "spisova_znacka": "I. ÚS 505/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-12-01",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 14318,
+  "rozbor": {
+    "shrnuti": "Stěžovatel napadl usnesení obecných soudů, jimiž mu bylo odepřeno vrácení části soudního poplatku za dovolání ve sporu o určení vlastnictví k velkému počtu nemovitostí; poplatek byl vyměřen podle položky č. 23 bodu 1 písm. b) sazebníku na 1 120 000 Kč místo 14 000 Kč. Ústavní soud nejprve konstatoval, že rozhodnutí o poplatcích přezkoumává zdrženlivě, ale shledal mimořádné okolnosti: osmdesátinásobný rozdíl ve výši poplatku, rozdílnou praxi soudů a předchozí kasační nález v téže věci. Soudy se po zrušujícím nálezu I. ÚS 285/25 znovu jen stručně opřely o jazykový výklad a nevypořádaly se s argumentací stěžovatele (systematický výklad, rozhodnutí Nejvyššího soudu, odlišná praxe jiných soudů). Tím porušily právo na soudní ochranu ve spojení s čl. 89 odst. 2 Ústavy, proto Ústavní soud napadená usnesení zrušil.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušuje právo na soudní ochranu podle čl. 36 odst. 1 Listiny ve spojení s čl. 89 odst. 2 Ústavy postup obecných soudů, které po kasačním nálezu Ústavního soudu pro nedostatečné odůvodnění znovu rozhodnou o výši soudního poplatku za dovolání ve sporu o určení vlastnictví k více nemovitostem shodně a jen stručným jazykovým výkladem sazebníku, aniž se vypořádají s argumentací stěžovatele?",
+        "odpoved": "Ano, soudy tím nerespektují závazný zrušující nález a řádně neodůvodnily své rozhodnutí, zvláště když výše poplatku se podle zvolené interpretace liší osmdesátinásobně; porušují tak čl. 36 odst. 1 Listiny ve spojení s čl. 89 odst. 2 Ústavy."
+      },
+      {
+        "otazka": "Za jakých okolností je Ústavní soud při zdrženlivém přístupu k přezkumu rozhodnutí o soudních poplatcích a nákladech řízení oprávněn přistoupit k meritornímu přezkumu?",
+        "odpoved": "Jen pokud věc provázejí mimořádné okolnosti, které ji činí ústavně významnou; zde je dal extrémní rozdíl ve výši poplatku podle zvolené interpretace, tvrzená rozdílná praxe soudů a předchozí kasační zásah Ústavního soudu v téže věci."
+      }
+    ],
+    "pravni_vety": [
+      "Obecné soudy, jejichž rozhodnutí o soudním poplatku Ústavní soud zrušil pro nedostatečné odůvodnění, jsou povinny při novém rozhodování náležitě reflektovat argumentaci účastníka; jestliže ji opětovně nevypořádají, porušují právo na soudní ochranu ve spojení s čl. 89 odst. 2 Ústavy, neboť nerespektují závazný nález Ústavního soudu."
+    ],
+    "vysledek": "ústavní stížnosti vyhověno; porušeno právo na soudní ochranu (čl. 36 odst. 1 Listiny ve spojení s čl. 89 odst. 2 Ústavy), napadená usnesení Krajského soudu v Brně a Okresního soudu v Břeclavi zrušena",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 89 odst. 2 Ústavy",
+      "čl. 4 Ústavy",
+      "položka č. 23 sazebníku soudních poplatků",
+      "§ 137 odst. 1 o. s. ř.",
+      "§ 82 odst. 2 písm. a) zákona o Ústavním soudu",
+      "§ 82 odst. 3 písm. a) zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "soudní poplatek za dovolání",
+      "určení vlastnictví k nemovitostem",
+      "právo na soudní ochranu",
+      "náležité odůvodnění",
+      "závaznost nálezu Ústavního soudu",
+      "sazebník soudních poplatků",
+      "právní jistota"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález zdůrazňuje povinnost obecných soudů respektovat zrušující nález a řádně odůvodnit rozhodnutí o soudním poplatku i při zdrženlivém přezkumu, ale věcně nevykládá položku sazebníku a vychází z dřívější judikatury.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

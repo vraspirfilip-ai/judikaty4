@@ -1,0 +1,63 @@
+{
+  "id": "US:1-2779-26_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2779-26_1",
+  "spisova_znacka": "I. ÚS 2779/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-12-01",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 12767,
+  "rozbor": {
+    "shrnuti": "Stěžovatel, vzatý do předstižné vazby pro podezření ze zločinu podvodu spáchaného jako člen organizované skupiny, podal žádost o propuštění a nabídl záruky. Obvodní soud pro Prahu 8 žádost zamítl a Městský soud v Praze stížnost zamítl, přičemž v zásadě jen odkázal na odůvodnění obvodního soudu. Ústavní soud shledal, že se městský soud věcně nevypořádal s konkrétními stížnostními námitkami o riziku opakování trestné činnosti ani s nabízenými zárukami a že směšoval vazební důvody. Usnesení městského soudu proto zrušil pro porušení práva na soudní ochranu podle čl. 36 odst. 1 Listiny. Ve zbytku, tedy ohledně hmotněprávních námitek, stížnost odmítl pro subsidiaritu hmotněprávního přezkumu k procesněprávnímu.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušuje stížnostní soud právo na soudní ochranu podle čl. 36 odst. 1 Listiny, jestliže při rozhodování o stížnosti proti zamítnutí žádosti o propuštění z vazby pouze odkáže na odůvodnění soudu prvního stupně a konkrétní stížnostní námitky o riziku pokračování v trestné činnosti a o nabízených zárukách věcně nevypořádá?",
+        "odpoved": "Ano, požadavek řádného odůvodnění se uplatní i u rozhodování o opravných prostředcích ve vazebních věcech a rozhodnutí vyššího soudu, které jen odkazuje na odůvodnění přezkoumávaného rozhodnutí, neobstojí; soud musí reagovat na podstatné argumenty stěžovatele (čl. 36 odst. 1 Listiny)."
+      },
+      {
+        "otazka": "Musí soud při rozhodování o žádosti o propuštění z vazby vysvětlit, proč nepovažuje za dostačující nabízené záruky nahrazující vazbu, ačkoli jejich přijetí je fakultativní?",
+        "odpoved": "Ano, nahrazení vazby je sice pouhou možností, ale soud se musí alespoň stručně vypořádat s tím, proč v konkrétní věci nelze nahrazení vazby považovat za dostatečné; nestačí poukaz na diskreci a obecné konstatování nedostatečnosti záruk."
+      },
+      {
+        "otazka": "Lze odůvodnit pokračování vazby předstižné (§ 67 písm. c) tr. ř.) obavou ze zmaření objasnění věci nebo z nepotrestání trestné činnosti?",
+        "odpoved": "Ne, takové obavy odpovídají spíše vazbě koluzní či útěkové; jejich použitím pro vazbu předstižnou dochází ke směšování vazebních důvodů, což zakládá vadu odůvodnění."
+      }
+    ],
+    "pravni_vety": [
+      "Požadavek řádného odůvodnění soudního rozhodnutí podle čl. 36 odst. 1 Listiny se uplatní i při rozhodování o stížnosti proti zamítnutí žádosti o propuštění z vazby; rozhodnutí stížnostního soudu, které bez věcného vypořádání stížnostních námitek pouze odkazuje na odůvodnění napadeného usnesení, tomuto požadavku nevyhovuje.",
+      "Ačkoli nahrazení vazby je možností, nikoli povinností rozhodujícího orgánu, soud se musí alespoň stručně vypořádat s tím, proč nabízené záruky nepovažuje za dostatečné."
+    ],
+    "vysledek": "",
+    "pravni_oblast": "trestní řízení",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 8 Listiny",
+      "§ 67 písm. c) tr. ř.",
+      "§ 82 odst. 2 písm. a) zákona o Ústavním soudu",
+      "§ 82 odst. 3 písm. a) zákona o Ústavním soudu",
+      "§ 43 odst. 1 písm. e) zákona o Ústavním soudu",
+      "§ 75 odst. 1 zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "vazba předstižná",
+      "žádost o propuštění z vazby",
+      "odůvodnění rozhodnutí",
+      "právo na soudní ochranu",
+      "záruka nahrazující vazbu",
+      "stížnostní soud",
+      "subsidiarita"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález navazuje na ustálenou judikaturu a potvrzuje požadavky na odůvodnění rozhodnutí o stížnosti ve vazebních věcech, včetně vypořádání se s nabízenými zárukami a nezaměňování vazebních důvodů.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

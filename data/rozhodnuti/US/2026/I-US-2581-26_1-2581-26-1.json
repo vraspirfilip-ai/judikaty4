@@ -1,0 +1,62 @@
+{
+  "id": "US:1-2581-26_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2581-26_1",
+  "spisova_znacka": "I. ÚS 2581/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-12-01",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 22838,
+  "rozbor": {
+    "shrnuti": "Advokát zastupující jako zmocněnec poškozenou, která byla zvlášť zranitelnou obětí, napadl usnesení krajského soudu, jímž byla na stížnost odsouzeného podstatně snížena jeho odměna a náhrada hotových výdajů. Krajský soud stížnost odsouzeného stěžovateli nedoručil a nedal mu možnost se k ní vyjádřit, přičemž snížení odůvodnil zejména nedostatečnou účelností úkonů pro adhezní nárok. Ústavní soud shledal porušení práva na spravedlivý proces, rovnosti účastníků a práva vyjádřit se k prováděným důkazům, neboť argumentace stěžovatele měla reálný potenciál ovlivnit rozhodnutí. Zároveň vytkl, že krajský soud chybně pojímal úlohu zmocněnce poškozeného a vylučoval úkony z adhezních jen proto, že sloužily objasnění viny. Napadené usnesení proto zrušil.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušuje stížnostní soud právo zmocněnce poškozeného na spravedlivý proces a rovnost účastníků, jestliže o stížnosti odsouzeného, která významně snižuje jeho odměnu a náhradu hotových výdajů, rozhodne, aniž by mu stížnost doručil a umožnil vyjádření?",
+        "odpoved": "Ano, takový postup zakládá překvapivé rozhodnutí a porušuje čl. 36 odst. 1, čl. 37 odst. 3 a čl. 38 odst. 2 Listiny, pokud argumentace dotčeného měla reálný potenciál výsledek ovlivnit."
+      },
+      {
+        "otazka": "Může soud při určení tarifní hodnoty úkonů zmocněnce poškozeného podle § 10 odst. 5 advokátního tarifu vyloučit úkon z úkonů souvisejících s adhezním nárokem jen proto, že sloužil primárně k objasnění otázky viny obžalovaného?",
+        "odpoved": "Ne, přiznání adhezního nároku závisí i na prokázání viny, takže úkony související s okolnostmi podstatnými pro vinu nelze a priori považovat za nesouvisející s adhezním nárokem; soud však může posuzovat konkrétní význam úkonu pro prosazení nároku a nemusí každý úkon týkající se viny automaticky považovat za adhezní."
+      },
+      {
+        "otazka": "Je úlohou zmocněnce zastupujícího poškozeného v trestním řízení pouze usnadnit uplatnění adhezního nároku, nebo i poskytnout poškozenému (zejména zvlášť zranitelné oběti) podporu a provést jej trestním řízením?",
+        "odpoved": "Zmocněnec nemá jen usnadňovat uplatnění adhezního nároku, ale také psychicky podporovat poškozeného a provázet jej náročným řízením, což platí tím spíše u zvlášť zranitelné oběti podle § 2 odst. 4 zákona o obětech trestných činů."
+      }
+    ],
+    "pravni_vety": [
+      "Rozhodne-li stížnostní soud o stížnosti odsouzeného proti usnesení o odměně a náhradě hotových výdajů zmocněnce poškozeného k tíži zmocněnce, aniž by mu stížnost doručil a umožnil se vyjádřit, poruší jeho právo na spravedlivý proces, rovnost účastníků a právo vyjádřit se k prováděným důkazům, měla-li jeho argumentace reálný potenciál ovlivnit rozhodnutí.",
+      "Úkony právní služby zmocněnce poškozeného související s okolnostmi podstatnými pro prokázání viny obžalovaného nelze a priori považovat za nesouvisející s uplatňováním a prosazováním adhezního nároku; soud nemůže odmítnout zařadit úkon mezi adhezní jen proto, že byl prováděn primárně k objasnění otázky viny."
+    ],
+    "vysledek": "ústavní stížnosti vyhověno, usnesení Krajského soudu v Ústí nad Labem zrušeno",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 37 odst. 3 Listiny",
+      "čl. 38 odst. 2 Listiny",
+      "§ 10 odst. 2 a 5 advokátního tarifu",
+      "§ 2 odst. 4 zákona o obětech trestných činů",
+      "§ 82 odst. 1 a 3 písm. a) zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "odměna zmocněnce poškozeného",
+      "adhezní nárok",
+      "překvapivé rozhodnutí",
+      "právo vyjádřit se ke stížnosti",
+      "zvlášť zranitelná oběť",
+      "advokátní tarif",
+      "rovnost účastníků"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález navazuje na ustálenou judikaturu o povinnosti doručit stížnost dotčenému zmocněnci, ale doplňuje a upřesňuje výklad § 10 odst. 5 advokátního tarifu ohledně úkonů souvisejících s prokazováním viny.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

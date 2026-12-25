@@ -1,0 +1,65 @@
+{
+  "id": "US:2-2637-26_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2637-26_1",
+  "spisova_znacka": "II. ÚS 2637/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-12-02",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 16347,
+  "rozbor": {
+    "shrnuti": "Společenství vlastníků jednotek přihlásilo do exekuce prodejem nemovitých věcí nevykonatelnou pohledávku za vlastníkem jednotky. Soudní exekutor přihlášku odmítl jako neúplnou podle § 336f odst. 2 písm. d) o. s. ř., aniž by vysvětlil, jaká skutečnost významná pro pořadí chybí, a rozhodl až po konání dražby. Ústavní soud shledal, že přihláška obsahovala vše potřebné pro určení pořadí podle § 337c odst. 5 písm. c) o. s. ř. a že odůvodnění je nedostatečné, což zakládá neúnosnou svévoli, a to tím spíše, že odmítnutím stěžovatel ztratil procesní práva a možnost podat novou přihlášku. Usnesení exekutora proto zrušil pro porušení čl. 11 odst. 1 a čl. 36 odst. 1 Listiny; náhradu nákladů řízení nepřiznal.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušuje soudní exekutor právo na soudní ochranu, jestliže odmítne přihlášku pohledávky do exekuce prodejem nemovitých věcí jako neúplnou podle § 336f odst. 2 písm. d) o. s. ř. pouze s odkazem na zákonné ustanovení, aniž vysvětlí, jaká skutečnost významná pro pořadí v přihlášce chybí?",
+        "odpoved": "Ano, takové odůvodnění je nedostatečné a neseznamuje přihlašovatele s úvahami exekutora, čímž je porušeno právo na soudní a jinou právní ochranu podle čl. 36 odst. 1 Listiny; na soudního exekutora se uplatní stejný standard odůvodnění jako na soud."
+      },
+      {
+        "otazka": "Obsahuje přihláška nevykonatelné a nezajištěné pohledávky skutečnosti významné pro pořadí podle § 336f odst. 2 písm. d) o. s. ř., jestliže z ní plyne, že jde o pohledávku společenství vlastníků za náklady spojené se správou domu, nikoli o pohledávku související s trestným činem?",
+        "odpoved": "Ano, takovou přihláškou jsou vyloučena pravidla § 337c odst. 5 písm. a), b), d) a e) o. s. ř. a pořadí se určí podle § 337c odst. 5 písm. c) o. s. ř. podle data podání přihlášky, takže odmítnutí pro neúplnost bez bližšího vysvětlení neobstojí."
+      },
+      {
+        "otazka": "Porušuje soudní exekutor právo na soudní ochranu a vlastnictví, jestliže o včas podané přihlášce rozhodne o jejím odmítnutí až po konání dražebního jednání, čímž přihlašovateli znemožní podat novou přihlášku, a své prodlení nijak neodůvodní?",
+        "odpoved": "Ano, při takové procesní situaci, kdy přihlašovatel ztrácí procesní práva, je vyloučen z rozvrhu a nemá opravný prostředek, musí být odůvodnění o to přesvědčivější; jeho absence spolu s dalšími vadami zakládá neúnosnou svévoli."
+      }
+    ],
+    "pravni_vety": [
+      "Soudní exekutor vykonávající přenesenou státní moc je povinen rozhodnutí o odmítnutí přihlášky pohledávky řádně odůvodnit tak, aby z něj byly seznatelné úvahy, pro které přihlášku považuje za neúplnou, a musí zajistit stejný standard ochrany základních práv jako obecný soud.",
+      "Odmítne-li soudní exekutor přihlášku pohledávky jako neúplnou až po konání dražebního jednání, čímž přihlašovateli znemožní podat novou přihlášku, musí být odůvodnění rozhodnutí o to přesvědčivější; jeho nedostatek zakládá porušení práva na soudní ochranu."
+    ],
+    "vysledek": "ústavní stížnosti vyhověno, usnesení soudního exekutora zrušeno; návrh na náhradu nákladů řízení odmítnut",
+    "pravni_oblast": "exekuce",
+    "dotcene_predpisy": [
+      "čl. 11 odst. 1 Listiny",
+      "čl. 36 odst. 1 Listiny",
+      "čl. 6 odst. 1 Úmluvy",
+      "§ 336f o. s. ř.",
+      "§ 337c odst. 5 o. s. ř.",
+      "§ 43 o. s. ř.",
+      "§ 82 odst. 2 písm. a) zákona o Ústavním soudu",
+      "§ 62 odst. 4 zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "soudní exekutor",
+      "přihláška pohledávky",
+      "odmítnutí přihlášky",
+      "pořadí pohledávky",
+      "odůvodnění rozhodnutí",
+      "dražba",
+      "společenství vlastníků jednotek",
+      "neúnosná svévole"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález potvrzuje a rozvádí požadavky na odůvodnění rozhodnutí soudního exekutora o odmítnutí přihlášky a upřesňuje výklad § 336f a § 337c o. s. ř., nejde však o změnu judikatury.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

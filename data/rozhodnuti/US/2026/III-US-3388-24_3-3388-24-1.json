@@ -1,0 +1,67 @@
+{
+  "id": "US:3-3388-24_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-3388-24_1",
+  "spisova_znacka": "III. ÚS 3388/24",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-12-01",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 21736,
+  "rozbor": {
+    "shrnuti": "Stěžovatelka, evidovaná církevní právnická osoba, se podle zákona o majetkovém vyrovnání s církvemi domáhala vydání lesních pozemků. Obecné soudy žalobě státního podniku vyhověly, protože podle nich byl majetek zkonfiskován již účinností dekretu č. 12/1945 Sb., což dovodily výlučně z Kaplické konfiskační vyhlášky, a restituce je proto vyloučena podle § 8 odst. 1 písm. h) ZMV. Ústavní soud navázal na plenární nález Pl. ÚS 25/25, který sjednotil judikaturu o posuzování konfiskace podle dekretu. Dospěl k závěru, že vyhláška sama o sobě konfiskaci podle dekretu neprokazuje a že důkazní břemeno ohledně konfiskace podle dekretu nese protistrana stěžovatelky. Obecné soudy se odmítly zabývat námitkami proti účinkům vyhlášky, čímž porušily právo na soudní ochranu podle čl. 36 odst. 1 Listiny, a proto Ústavní soud napadená rozhodnutí zrušil.",
+    "klicove_otazky": [
+      {
+        "otazka": "Prokazuje sama o sobě konfiskační vyhláška okresní správní komise, v níž byla uvedena církevní právnická osoba, že její majetek byl ex lege zkonfiskován podle dekretu č. 12/1945 Sb., a vylučuje tak restituci podle § 8 odst. 1 písm. h) ZMV?",
+        "odpoved": "Ne, vyhláška sama o sobě konfiskaci podle dekretu neprokazuje; okresní správní komise nemohla přímo rozhodovat o konfiskaci majetku právnické osoby a chybí tvrzení a důkaz rozhodnutí zemského národního výboru či ministerstev podle § 3 odst. 2 dekretu, popř. důvodů „očividnosti“ konfiskace."
+      },
+      {
+        "otazka": "Kdo nese břemeno tvrzení a důkazní břemeno ohledně konfiskace podle dekretu č. 12/1945 Sb., jestliže restituent prokazuje odnětí majetku po 25. únoru 1948 podle zákonů č. 142/1947 Sb. a č. 46/1948 Sb.?",
+        "odpoved": "Restituenta tíží břemeno prokázat odnětí majetku po 25. únoru 1948; protistrana musí tvrdit a prokázat konfiskaci podle dekretu, tj. rozhodnutí podle § 3 odst. 2 dekretu nebo důvody, pro které byla konfiskace očividná."
+      },
+      {
+        "otazka": "Porušují obecné soudy právo na soudní ochranu podle čl. 36 odst. 1 Listiny, jestliže se v církevní restituci odmítnou zabývat námitkami proti účinkům deklaratorní konfiskační vyhlášky s odkazem na nepřezkoumatelnost jejích vad?",
+        "odpoved": "Ano, soudy se musí zabývat tím, zda na základě konfiskačního aktu skutečně došlo ke konfiskaci podle dekretu, a přesvědčivě se vypořádat s námitkami restituenta; jinak porušují čl. 36 odst. 1 Listiny."
+      },
+      {
+        "otazka": "Může být očividnost důvodů konfiskace právnické osoby podle dekretu č. 12/1945 Sb. dovozena z umístění jejího majetku v sudetoněmecké oblasti a z domnělé německé národnosti jejích duchovních a laiků?",
+        "odpoved": "Ne, samotné umístění majetku v pohraničí ani spekulativní úvaha o národnosti členů nestačí k závěru, že právnická osoba byla očividně zrádcem či nepřítelem republiky nebo že její správa sloužila německému vedení války."
+      }
+    ],
+    "pravni_vety": [
+      "Konfiskační vyhláška okresní správní komise, v níž je jako subjekt konfiskace označena právnická osoba, sama o sobě neprokazuje, že její majetek byl konfiskován podle dekretu č. 12/1945 Sb.; protistrana restituenta musí tvrdit a prokázat rozhodnutí podle § 3 odst. 2 dekretu nebo důvody, pro které byla konfiskace očividná.",
+      "Odmítnou-li se obecné soudy v církevní restituci zabývat námitkami proti účinkům deklaratorního konfiskačního aktu s tím, že nelze zkoumat jeho vady, porušují právo na soudní ochranu podle čl. 36 odst. 1 Listiny."
+    ],
+    "vysledek": "ústavní stížnosti vyhověno, usnesení Nejvyššího soudu, rozsudek Vrchního soudu v Praze i rozsudek Krajského soudu v Českých Budějovicích zrušeny pro porušení čl. 36 odst. 1 Listiny",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "§ 8 odst. 1 písm. h) ZMV",
+      "dekret č. 12/1945 Sb.",
+      "§ 3 odst. 2 dekretu č. 12/1945 Sb.",
+      "zákon č. 142/1947 Sb.",
+      "zákon č. 46/1948 Sb.",
+      "§ 82 odst. 2 písm. a) zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "církevní restituce",
+      "konfiskace podle dekretu č. 12/1945 Sb.",
+      "Kaplická konfiskační vyhláška",
+      "právo na soudní ochranu",
+      "důkazní břemeno",
+      "účinná konfiskace",
+      "Pl. ÚS 25/25"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález aplikuje a rozvíjí závěry plenárního nálezu Pl. ÚS 25/25 na další věc téže stěžovatelky, zejména ohledně rozložení důkazního břemene a posouzení Kaplické konfiskační vyhlášky, sám však novou judikaturní linii nezakládá.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

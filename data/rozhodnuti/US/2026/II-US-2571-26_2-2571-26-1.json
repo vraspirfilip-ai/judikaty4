@@ -1,0 +1,63 @@
+{
+  "id": "US:2-2571-26_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2571-26_1",
+  "spisova_znacka": "II. ÚS 2571/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-11-25",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 53844,
+  "rozbor": {
+    "shrnuti": "Stěžovatelé (věřitelé dlužníka) napadli ústavní stížností opatření místopředsedkyně krajského soudu, jímž byla určena konkrétní osoba insolvenčního správce, kterou dlužník navrhl v reorganizačním plánu, ačkoli reorganizace nebyla současně s rozhodnutím o úpadku povolena. Ústavní soud nejprve uvedl, že opatření předsedy soudu o určení správce je jiným zásahem orgánu veřejné moci, proti němuž není přípustný opravný prostředek, a stížnost je proto přípustná. Dospěl k závěru, že opatření nemělo oporu v zákoně: § 25 odst. 1 insolvenčního zákona umožňuje ustanovit osobu z plánu jen při spojení úpadku s povolením reorganizace a neupravuje určení opatřením předsedy; postup podle § 25 odst. 3 se nekonal, protože správkyně nebyla určena podle pořadí. Šlo-li o určení mimo pořadí podle § 25 odst. 5, muselo být odůvodněno, což se nestalo. Opatření proto porušilo právo na soudní ochranu a na zákonného soudce a bylo zrušeno.",
+    "klicove_otazky": [
+      {
+        "otazka": "Lze opatřením předsedy insolvenčního soudu určit osobu insolvenčního správce navrženou dlužníkem v reorganizačním plánu, jestliže reorganizace nebyla současně s rozhodnutím o úpadku povolena?",
+        "odpoved": "Ne; osobu z reorganizačního plánu ustanoví insolvenční soud jen při spojení rozhodnutí o úpadku s povolením reorganizace (§ 25 odst. 1 věta druhá IZ) a odstavec 1 určení opatřením předsedy neupravuje, jinak by dlužník získal nezákonnou výhodu při volbě správce."
+      },
+      {
+        "otazka": "Musí být opatření předsedy insolvenčního soudu, kterým je správce určen mimo zákonné pořadí, odůvodněno a je jeho absence ústavně relevantní vadou, když proti opatření není přípustný opravný prostředek?",
+        "odpoved": "Ano; podle § 25 odst. 5 IZ musí opatření obsahovat alespoň základní, logické a srozumitelné důvody postupu mimo pořadí a absence zákonného podkladu i odůvodnění dosahuje ústavního rozměru (čl. 36 odst. 1 Listiny)."
+      },
+      {
+        "otazka": "Lze proti opatření předsedy insolvenčního soudu o určení insolvenčního správce, které nemá povahu rozhodnutí, brojit přímo ústavní stížností?",
+        "odpoved": "Ano; jde o jiný zásah orgánu veřejné moci podle § 72 odst. 1 písm. a) zákona o Ústavním soudu, neboť opravné prostředky nejsou přípustné a § 26 IZ poskytuje jen omezený přezkum rozhodnutí o ustanovení správce."
+      }
+    ],
+    "pravni_vety": [
+      "Osobu insolvenčního správce určenou v reorganizačním plánu ustanoví insolvenční soud podle § 25 odst. 1 insolvenčního zákona jen tehdy, je-li s rozhodnutím o úpadku spojeno povolení reorganizace; opatřením předsedy soudu takovou osobu určit nelze.",
+      "Určí-li předseda insolvenčního soudu insolvenčního správce mimo zákonné pořadí, musí své opatření odůvodnit; chybí-li zákonný podklad a odůvodnění a není-li proti opatření opravný prostředek, je porušeno právo na soudní ochranu a na zákonného soudce."
+    ],
+    "vysledek": "ústavní stížnosti vyhověno; opatření místopředsedkyně Krajského soudu v Ostravě porušilo čl. 36 odst. 1 a čl. 38 odst. 1 Listiny a bylo zrušeno",
+    "pravni_oblast": "insolvenční právo",
+    "dotcene_predpisy": [
+      "§ 25 odst. 1 IZ",
+      "§ 25 odst. 3 IZ",
+      "§ 25 odst. 5 IZ",
+      "§ 148 odst. 2 IZ",
+      "§ 4 vyhlášky č. 311/2007 Sb. (jednací řád)",
+      "čl. 36 odst. 1 Listiny",
+      "čl. 38 odst. 1 Listiny"
+    ],
+    "klicova_slova": [
+      "insolvenční správce",
+      "opatření předsedy soudu",
+      "reorganizace",
+      "reorganizační plán",
+      "zákonný soudce",
+      "odůvodnění opatření",
+      "rotační princip"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález navazuje na nález sp. zn. IV. ÚS 3141/15 a upřesňuje vztah § 25 odst. 1, 3 a 5 insolvenčního zákona při určování správce navrženého dlužníkem, když reorganizace nebyla povolena.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

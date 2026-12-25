@@ -1,0 +1,66 @@
+{
+  "id": "US:2-1230-26_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=2-1230-26_1",
+  "spisova_znacka": "II. ÚS 1230/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-12-02",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 24327,
+  "rozbor": {
+    "shrnuti": "Stěžovatel byl disciplinárně potrestán odvolací komisí fotbalové asociace a domáhal se u soudů neplatnosti jejího rozhodnutí. Městský soud a vrchní soud věc posuzovaly podle § 258 a násl. o. z. s tím, že komise není rozhodčí komisí spolku. Nejvyšší soud dovolání odmítl jako zjevně bezdůvodné, neboť komisi označil za rozhodčí komisi spolku podle § 265 o. z., jejíž rozhodnutí se přezkoumávají jen podle zákona o rozhodčím řízení. Ústavní soud shledal, že Nejvyšší soud založil rozhodnutí na právním posouzení, které nebylo předmětem argumentace účastníků a které se odchylovalo od výslovného závěru nižších soudů, aniž stěžovateli umožnil se k němu vyjádřit. Porušil tím právo na soudní ochranu a právo být slyšen, proto usnesení Nejvyššího soudu zrušil; ve zbytku stížnost odmítl jako předčasnou.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušuje Nejvyšší soud právo na soudní ochranu a právo být slyšen, jestliže odmítne dovolání jako zjevně bezdůvodné na základě právní kvalifikace, která se odchyluje od výslovného závěru nižších soudů a nebyla v řízení předmětem argumentace účastníků, aniž dovolateli umožní se k ní vyjádřit?",
+        "odpoved": "Ano, takový postup zakládá překvapivé rozhodnutí a porušuje čl. 36 odst. 1 a čl. 38 odst. 2 Listiny, neboť účastník nemohl předvídat novou právní kvalifikaci ani k ní účinně argumentovat."
+      },
+      {
+        "otazka": "Lze po dovolateli požadovat, aby v dovolání preventivně zpochybňoval právní kvalifikaci, kterou přijaly soudy nižších stupňů a která nebyla v řízení nikým zpochybněna?",
+        "odpoved": "Ne, dovolateli nelze k tíži klást, že neotevřel otázku, s níž souhlasil a která nebyla předmětem sporu; dovolání směřuje proti rozhodnutí odvolacího soudu a jeho přípustnost je vázána na řešení právní otázky podle § 237 o. s. ř."
+      },
+      {
+        "otazka": "Jakým způsobem má Nejvyšší soud dovolateli umožnit vyjádření k odlišnému právnímu posouzení, aniž by překročil meze dovolacího přezkumu podle § 241b odst. 3 a § 242 odst. 4 o. s. ř.?",
+        "odpoved": "Postačí, když Nejvyšší soud účastníky písemně upozorní na možnost odlišného právního posouzení a poskytne jim přiměřenou lhůtu k vyjádření; nařízení jednání podle § 243a odst. 1 o. s. ř. není nezbytné."
+      }
+    ],
+    "pravni_vety": [
+      "Hodlá-li Nejvyšší soud odmítnout dovolání na základě právního posouzení, které se odchyluje od závěru soudů nižších stupňů a které nebylo předmětem argumentace účastníků, musí jim zásadně umožnit se k němu vyjádřit; jinak porušuje právo na soudní ochranu a právo být slyšen.",
+      "Odlišný právní názor Nejvyššího soudu než soudů nižších stupňů sám o sobě nezakládá překvapivost rozhodnutí; rozhodující je, zda účastníci mohli takové posouzení s ohledem na průběh řízení předvídat a zda měli možnost se k němu vyjádřit."
+    ],
+    "vysledek": "Ústavní stížnosti vyhověno: usnesení Nejvyššího soudu zrušeno pro porušení čl. 36 odst. 1 a čl. 38 odst. 2 Listiny; ve zbývající části (proti rozhodnutím nižších soudů) stížnost odmítnuta.",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 38 odst. 2 Listiny",
+      "čl. 6 odst. 1 Úmluvy",
+      "§ 237 o. s. ř.",
+      "§ 243a odst. 1 o. s. ř.",
+      "§ 241b odst. 3 o. s. ř.",
+      "§ 242 odst. 4 o. s. ř.",
+      "§ 265 o. z.",
+      "§ 258 o. z.",
+      "§ 43 odst. 1 písm. e) zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "zákaz překvapivých rozhodnutí",
+      "právo být slyšen",
+      "dovolání",
+      "zjevně bezdůvodné dovolání",
+      "spolek",
+      "rozhodčí komise spolku",
+      "předvídatelnost rozhodnutí"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález rozvíjí ustálenou judikaturu o zákazu překvapivých rozhodnutí na situaci odmítnutí dovolání Nejvyšším soudem na základě nové právní kvalifikace a uvádí praktický postup, jak kontradiktornost zachovat.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

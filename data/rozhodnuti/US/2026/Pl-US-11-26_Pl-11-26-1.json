@@ -1,0 +1,70 @@
+{
+  "id": "US:Pl-11-26_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-11-26_1",
+  "spisova_znacka": "Pl. ÚS 11/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-11-25",
+  "datum_zverejneni": "2026-12-18",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 49. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-49-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 99015,
+  "rozbor": {
+    "shrnuti": "Skupina senátorů navrhla zrušení bodu 5 písm. c) Přílohy zákona o poskytování dávek osobám se zdravotním postižením, který přiznává příspěvek na motorové vozidlo osobám s poruchou autistického spektra a těžkým funkčním postižením jen při opakovaných závažných projevech autoagrese nebo heteroagrese přetrvávajících i přes zavedenou léčbu. Ústavní soud po ověření legislativního procesu provedl test racionality, protože rozlišovacím kritériem je konkrétní projev zdravotního postižení, což je v oblasti sociálního zabezpečení běžné. Dospěl k závěru, že vyloučení osob s jinými, stejně závažnými projevy neslučitelnými s veřejnou dopravou (úzkost, senzorické přetížení, dezorientace) je nahodilé, logicky nekonzistentní a nerozumné, a porušuje čl. 1 Listiny. Ustanovení zrušil s odkladem osmnácti měsíců. Pojem „léčba“ vyložil ústavně konformně tak, že zahrnuje nejen farmakoterapii, ale i psychologické intervence, KBT a ABA, neboť opačný výklad by porušoval čl. 7 odst. 1 Listiny.",
+    "klicove_otazky": [
+      {
+        "otazka": "Je v souladu se zásadou rovnosti podle čl. 1 Listiny, že příspěvek na motorové vozidlo pro osoby s poruchou autistického spektra a těžkým funkčním postižením je vázán jen na opakované závažné projevy autoagrese nebo heteroagrese, ačkoli i jiné srovnatelně závažné projevy (úzkost, senzorické přetížení, dezorientace) znemožňují využívání veřejné dopravy?",
+        "odpoved": "Ne, rozlišení podle projevu agrese neobstojí ani v testu racionality, protože je nahodilé a logicky nekonzistentní ve vztahu k účelu kompenzovat nemožnost využívat veřejnou dopravu; fiskální cíl lze sledovat např. výší příspěvku, nikoli svévolným vyloučením srovnatelně postižených (čl. 1 Listiny)."
+      },
+      {
+        "otazka": "Jaká je intenzita ústavního přezkumu, když zákon v systému sociálních dávek rozlišuje mezi osobami se zdravotním postižením podle konkrétního projevu téhož postižení?",
+        "odpoved": "Jde o kritérium běžně a nezbytně používané v dané oblasti, proto se uplatní nižší intenzita přezkumu (test racionality) namísto testu proporcionality, která se vyžaduje u rozlišování mezi osobami s postižením a bez postižení."
+      },
+      {
+        "otazka": "Zahrnuje podmínka „zavedené léčby“ u příspěvku na motorové vozidlo pro osoby s poruchou autistického spektra pouze farmakoterapii, nebo i jiné formy léčby?",
+        "odpoved": "Pojem léčba je třeba vykládat ústavně konformně tak, že zahrnuje i psychologickou intervenci, KBT a ABA; podmínění nároku výhradně farmakoterapií by bylo státním paternalismem v rozporu s čl. 7 odst. 1 Listiny a závazně se uplatní vůči správním orgánům (čl. 89 odst. 2 Ústavy)."
+      }
+    ],
+    "pravni_vety": [
+      "Podmíní-li zákon nárok na příspěvek na pořízení motorového vozidla pro osoby s poruchou autistického spektra a těžkým funkčním postižením jedním konkrétním projevem postižení (agresí), ačkoli jiné srovnatelně závažné projevy rovněž znemožňují užívání veřejné dopravy, jde o nerozumné a svévolné rozlišení v rozporu s čl. 1 Listiny.",
+      "Rozlišování mezi různými projevy téhož zdravotního postižení v systému sociálních dávek je kritériem běžně používaným v dané oblasti, a proto podléhá přezkumu nižší intenzity (test racionality).",
+      "Pojem „zavedená léčba“ v příloze zákona o poskytování dávek osobám se zdravotním postižením nelze ztotožňovat s farmakoterapií; zahrnuje i další formy léčby (psychologická intervence, KBT, ABA), neboť jinak by šlo o zásah do práva na nedotknutelnost osoby podle čl. 7 odst. 1 Listiny."
+    ],
+    "vysledek": "Návrhu vyhověno; bod 5 písm. c) Přílohy zákona č. 329/2011 Sb. se ruší posledním dnem osmnáctého měsíce od vyhlášení nálezu ve Sbírce zákonů.",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 1 Listiny",
+      "čl. 3 odst. 1 Listiny",
+      "čl. 7 odst. 1 Listiny",
+      "čl. 30 odst. 2 Listiny",
+      "čl. 88 odst. 1 Ústavy",
+      "čl. 89 odst. 2 Ústavy",
+      "§ 9 odst. 4 zákona č. 329/2011 Sb.",
+      "§ 10 zákona č. 329/2011 Sb.",
+      "§ 58 odst. 1 zákona o Ústavním soudu",
+      "§ 64 odst. 1 písm. b) zákona o Ústavním soudu",
+      "§ 68 odst. 2 zákona o Ústavním soudu",
+      "Úmluva o právech osob se zdravotním postižením"
+    ],
+    "klicova_slova": [
+      "příspěvek na zvláštní pomůcku",
+      "motorové vozidlo",
+      "porucha autistického spektra",
+      "rovnost a diskriminace",
+      "test racionality",
+      "autoagrese a heteroagrese",
+      "zavedená léčba",
+      "derogace s odkladem"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Plenární nález ÚS s obecným dopadem ruší část zákonné přílohy upravující sociální dávku a upřesňuje intenzitu přezkumu rozlišování podle projevů zdravotního postižení i ústavně konformní výklad pojmu léčba.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

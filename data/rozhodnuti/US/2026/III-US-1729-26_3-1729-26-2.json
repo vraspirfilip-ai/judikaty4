@@ -1,0 +1,52 @@
+{
+  "id": "US:3-1729-26_2",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1729-26_2",
+  "spisova_znacka": "III. ÚS 1729/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-12-03",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 12806,
+  "rozbor": {
+    "shrnuti": "Otec se domáhal snížení výživného na dvě nezletilé děti s odkazem na zhoršené poměry své obchodní společnosti. Okresní soud návrh zamítl, protože zjistil vysoké peněžní toky od společnosti k otci, že si jako jediný společník a jednatel určuje odměnu sám, a že vyvádí majetek do svěřenského fondu. Krajský soud rozsudek změnil a výživné snížil, aniž se s těmito nosnými zjištěními vypořádal, a bez dalšího převzal otcovo tvrzení o ekonomické tísni. Ústavní soud shledal napadený rozsudek nepřezkoumatelným a založeným na nedostatečném dokazování, dospěl k porušení práva matky na soudní ochranu podle čl. 36 odst. 1 Listiny a rozsudek zrušil.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušuje právo na soudní ochranu odvolací soud, který ve věci snížení výživného změní rozsudek soudu prvního stupně na základě pouhého tvrzení rodiče o zhoršených poměrech jeho společnosti, aniž se vypořádá s nosnými zjištěními soudu prvního stupně o reálných příjmech tohoto rodiče, a bez doplnění dokazování o tvrzené ekonomické potíže?",
+        "odpoved": "Ano, takový postup je nepřezkoumatelný a vychází z nedostatečného dokazování, takže porušuje právo stěžovatelky na soudní ochranu podle čl. 36 odst. 1 Listiny."
+      }
+    ],
+    "pravni_vety": [
+      "Odůvodnění soudního rozhodnutí musí obsahovat alespoň stručný přezkoumatelný postup, jakým soud k výroku dospěl; změní-li odvolací soud rozhodnutí soudu prvního stupně, musí se přesvědčivě vypořádat s jeho nosnými důvody, jinak nelze vyloučit svévoli a rozhodnutí porušuje čl. 36 odst. 1 Listiny."
+    ],
+    "vysledek": "ústavní stížnosti vyhověno, rozsudek Krajského soudu v Brně zrušen pro porušení čl. 36 odst. 1 Listiny",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 32 odst. 4 Listiny",
+      "čl. 3 odst. 1 Úmluvy o právech dítěte",
+      "čl. 89 odst. 2 Ústavy",
+      "§ 82 odst. 3 písm. a) zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "výživné",
+      "snížení výživného",
+      "nepřezkoumatelnost",
+      "odůvodnění rozhodnutí",
+      "právo na soudní ochranu",
+      "příjmy podnikatele",
+      "dokazování"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález aplikuje ustálené požadavky na přezkoumatelné odůvodnění a vypořádání nosných důvodů prvostupňového rozhodnutí na věc snížení výživného, bez nového obecného právního závěru.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "US:Pl-15-25_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-15-25_1",
+  "spisova_znacka": "Pl. ÚS 15/25",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-12-02",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 121391,
+  "rozbor": {
+    "shrnuti": "Skupina senátorů navrhla zrušit § 7x a 7y lex Ukrajina, které od roku 2025 podmiňují udělení českého občanství občanům Ruské federace předložením dokladu o pozbytí ruského občanství a plošně přerušují řízení o udělení občanství a o prohlášení. Ústavní soud shledal, že pozměňovací návrh nebyl neústavním přílepkem. Evropská úmluva o státním občanství není referenčním hlediskem přezkumu ústavnosti, lze k ní však přihlížet interpretačně. Rozlišování podle ruského občanství není podezřelým kritériem a postačí test rozumnosti, který úprava splňuje; neporušuje ani svrchovanost státu, dělbu moci či právo na soudní ochranu. Návrh proto zamítl; sedm soudců uplatnilo odlišné stanovisko.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušuje princip rovnosti (čl. 1 Listiny) zákonná podmínka, že občan státu vystupujícího vůči České republice nepřátelsky může získat české občanství jen po doložení pozbytí dosavadního občanství, s výjimkami pro azylanty, osoby s významným přínosem pro stát a určení otcovství?",
+        "odpoved": "Ne; státní občanství není v oblasti úpravy nabývání občanství podezřelým rozlišovacím kritériem, proto se uplatní test rozumnosti, který úprava splňuje, neboť sleduje legitimní cíl ochrany bezpečnostních a zahraničněpolitických zájmů a je způsobilá k němu přispět (čl. 1 Listiny)."
+      },
+      {
+        "otazka": "Porušuje zákon o plošném přerušení řízení o udělení občanství a o prohlášení u občanů nepřátelského státu na dobu neurčitou (do zrušení dočasné ochrany) princip rovnosti, dělbu moci a právo na soudní a jinou právní ochranu?",
+        "odpoved": "Ne; jde o obecnou normu sledující legitimní cíl, nenahrazuje individuální správní akt, a protože na občanství není nárok, přerušení řízení neporušuje čl. 36 Listiny; legitimita opatření může časem slábnout a Ústavní soud ji může přezkoumat znovu."
+      },
+      {
+        "otazka": "Porušuje svrchovanost státu (čl. 1 Ústavy) podmínka udělení občanství spočívající v propuštění ze státoobčanského svazku původního státu, na jehož právním řádu a rozhodnutí vyvázání závisí, i když jde o stát vystupující nepřátelsky?",
+        "odpoved": "Ne; o udělení občanství rozhodují vždy české orgány a závislost vyvázání na právu původního státu je jen důsledkem suverenity obou států, přičemž ústavnost české úpravy nezávisí na obsahu cizího právního řádu."
+      },
+      {
+        "otazka": "Je mezinárodní smlouva ratifikovaná prezidentem po 1. 6. 2002, ač s ní Parlament vyslovil souhlas před euronovelou Ústavy, součástí referenčního rámce přezkumu ústavnosti podle konkursního nálezu?",
+        "odpoved": "Ne; rozhodná je ratifikace po účinnosti euronovely, proto Evropská úmluva o státním občanství referenčním hlediskem není, může však mít interpretační význam podle čl. 1 odst. 2 Ústavy."
+      }
+    ],
+    "pravni_vety": [
+      "Princip rovnosti a zákaz svévole se uplatní i při stanovení podmínek nabývání státního občanství, třebaže na občanství není právní nárok ani základní právo; zákonodárce je při určování těchto podmínek vázán pouze ústavním pořádkem.",
+      "Státní příslušnost není podezřelým rozlišovacím kritériem v právní úpravě nabývání a pozbývání státního občanství, protože jde o kritérium v této oblasti běžně a nezbytně používané; odlišné zacházení se proto posuzuje z hlediska rozumnosti.",
+      "Mezinárodní smlouva o lidských právech, jejíž ratifikace byla dovršena až po účinnosti euronovely Ústavy, netvoří referenční rámec přezkumu ústavnosti podle konkursního nálezu, lze k ní však přihlížet jako k výkladové pomůcce podle čl. 1 odst. 2 Ústavy."
+    ],
+    "vysledek": "Návrh na zrušení § 7x a 7y zákona č. 65/2022 Sb. zamítnut.",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "§ 7x zákona č. 65/2022 Sb.",
+      "§ 7y zákona č. 65/2022 Sb.",
+      "čl. 1 Listiny",
+      "čl. 3 odst. 1 Listiny",
+      "čl. 36 Listiny",
+      "čl. 1 odst. 1 a 2 Ústavy",
+      "čl. 2 odst. 1 Ústavy",
+      "čl. 10 Ústavy",
+      "čl. 12 Ústavy",
+      "čl. 5 odst. 1 a čl. 16 Evropské úmluvy o státním občanství",
+      "§ 70 odst. 2 zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "státní občanství",
+      "lex Ukrajina",
+      "občané Ruské federace",
+      "dvojí občanství",
+      "princip rovnosti",
+      "legislativní přílepek",
+      "Evropská úmluva o státním občanství",
+      "suverenita"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Nález pléna řeší novou a sporně vnímanou otázku ústavnosti plošných omezení přístupu k občanství podle státní příslušnosti a vyjasňuje postavení Evropské úmluvy o státním občanství v přezkumu ústavnosti.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

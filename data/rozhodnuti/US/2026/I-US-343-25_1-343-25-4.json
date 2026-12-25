@@ -1,0 +1,70 @@
+{
+  "id": "US:1-343-25_4",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-343-25_4",
+  "spisova_znacka": "I. ÚS 343/25",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-12-02",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 30314,
+  "rozbor": {
+    "shrnuti": "Stěžovatelé, oběti sexuální trestné činnosti trenéra sportovního klubu, se v adhezním řízení domáhali náhrady nemajetkové újmy. Krajský soud jim přiznal jen část požadovaných částek a se zbytkem je odkázal na občanskoprávní řízení, což vrchní soud potvrdil. Snížení odůvodnily likvidačními dopady do majetkové sféry škůdce a mnohostí poškozených. Ústavní soud vázaný stanoviskem pléna Pl. ÚS-st. 63/26 shledal, že soudy bez zkoumání formy zavinění k újmě připustily nepřípustné soudcovské dotváření práva, a zrušil zamítavý výrok rozsudku vrchního soudu. Ve zbytku ústavní stížnosti odmítl jako nepřípustné; vrchní soud musí znovu posoudit formu zavinění a vypořádat zbylé námitky.",
+    "klicove_otazky": [
+      {
+        "otazka": "Lze v adhezním řízení snížit (moderovat) náhradu nemajetkové újmy způsobené trestným činem proti duševní a tělesné integrity z důvodu likvidačních dopadů do majetkové sféry škůdce, aniž soud zkoumal formu zavinění škůdce ke vzniklé újmě?",
+        "odpoved": "Ne, snížení je vyloučeno, pokud byla újma způsobena úmyslně (§ 2953 odst. 1 věta třetí ve spojení s § 2894 odst. 2 o. z.); soud proto musí vždy zkoumat formu zavinění k újmě, jinak jde o nepřípustné dotváření práva a porušení čl. 36 odst. 1 Listiny ve spojení s čl. 2 odst. 1 a čl. 95 odst. 1 Ústavy."
+      },
+      {
+        "otazka": "Je pro možnost moderace náhrady nemajetkové újmy rozhodná forma zavinění ke spáchanému trestnému činu, nebo forma zavinění ke způsobené újmě?",
+        "odpoved": "Rozhodná je forma zavinění k újmě, nikoli k trestnému činu, neboť úmyslné spáchání trestného činu neznamená, že byla úmyslně způsobena i nemajetková újma."
+      },
+      {
+        "otazka": "Může být důvodem ke snížení náhrady nemajetkové újmy jednotlivým poškozeným množství poškozených, které by v souhrnu mohlo mít likvidační dopad na škůdce?",
+        "odpoved": "Ne, takový závěr by vedl k absurdnímu důsledku, že by rozsáhlejší trestná činnost působila ve prospěch škůdce."
+      },
+      {
+        "otazka": "Je v souladu s právem na soudní ochranu odkázat zvlášť zranitelné oběti trestného činu se zbytkem nároku na náhradu újmy na občanskoprávní řízení, umožňuje-li skutkový stav o nároku rozhodnout již v adhezním řízení?",
+        "odpoved": "Ne, taková nedůvodná odkázání mohou vést k sekundární viktimizaci a snížení provedené z nepřípustných důvodů je nutno chápat jako projev nedůvodného odkázání."
+      }
+    ],
+    "pravni_vety": [
+      "Obecný soud nemůže v adhezním řízení snížit náhradu nemajetkové újmy způsobené úmyslně škůdcem, který trestným činem zasáhl do duševní a tělesné integrity poškozeného, z důvodu likvidačních dopadů do majetkové sféry škůdce; před případným snížením musí vždy zkoumat formu zavinění škůdce k újmě, nikoli jen k trestnému činu.",
+      "Množství poškozených není důvodem ke snížení náhrady nemajetkové újmy z hlediska likvidačních dopadů do majetkové sféry škůdce."
+    ],
+    "vysledek": "Ústavní stížnosti částečně vyhověno: výrok rozsudku Vrchního soudu v Praze o zamítnutí odvolání stěžovatelů zrušen pro porušení čl. 36 odst. 1 Listiny ve spojení s čl. 2 odst. 1 a čl. 95 odst. 1 Ústavy; ve zbytku odmítnuto.",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 2 odst. 1 Ústavy",
+      "čl. 95 odst. 1 Ústavy",
+      "§ 2953 odst. 1 o. z.",
+      "§ 2894 odst. 2 o. z.",
+      "§ 2951 odst. 2 o. z.",
+      "§ 2957 o. z.",
+      "§ 228 tr. ř.",
+      "§ 229 odst. 2 tr. ř."
+    ],
+    "klicova_slova": [
+      "náhrada nemajetkové újmy",
+      "moderace",
+      "adhezní řízení",
+      "forma zavinění",
+      "zvlášť zranitelné oběti",
+      "sekundární viktimizace",
+      "soudcovské dotváření práva",
+      "likvidační dopad"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Nález aplikuje stanovisko pléna Pl. ÚS-st. 63/26, jímž se mění dosavadní judikatura o moderaci náhrady nemajetkové újmy způsobené úmyslným trestným činem, a má obecný dopad na adhezní řízení.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

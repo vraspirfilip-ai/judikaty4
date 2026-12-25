@@ -1,0 +1,75 @@
+{
+  "id": "US:4-968-26_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=4-968-26_1",
+  "spisova_znacka": "IV. ÚS 968/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-11-24",
+  "datum_zverejneni": "2026-12-18",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 49. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-49-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 82268,
+  "rozbor": {
+    "shrnuti": "Stěžovatelka, oběť znásilnění, napadla postup orgánů veřejné moci při rozhodování o podmíněném propuštění odsouzeného, o jehož žádosti nebyla vyrozuměna, ač o informace požádala. Ústavní soud posoudil dílčí pochybení jako celek a shledal, že Okresní soud v Rakovníku (nevyžádal trestní spis, rozhodoval na základě starého výpisu z evidence stíhaných osob), policejní orgán (nedoručil usnesení o zahájení trestního stíhání věznici) a věznice (ignorovala část žádosti místo jejího postoupení soudu) porušily pozitivní závazky státu a sekundárně viktimizovaly stěžovatelku. Okresní soud Plzeň-město se na řetězci pochybení nepodílel. Zrušení usnesení o podmíněném propuštění Ústavní soud odmítl, protože by bylo neproporcionálním zásahem do práv odsouzeného a právní jistoty, a omezil se na deklaratorní výrok, neboť soud uložil omezující opatření a ochranu stěžovatelky tím přesto zajistil. Stěžovatelce přiznal náhradu nákladů vůči třem pochybivším orgánům.",
+    "klicove_otazky": [
+      {
+        "otazka": "Může Ústavní soud k ústavní stížnosti poškozeného zrušit usnesení o podmíněném propuštění odsouzeného, jestliže orgány veřejné moci řetězcem pochybení porušily pozitivní závazky státu vůči oběti, ač soud uložil dohled a omezující opatření?",
+        "odpoved": "Ne; ústavní právo oběti na to, aby odsouzený nebyl podmíněně propuštěn, neexistuje a zrušení by neproporcionálně zasáhlo do práv odsouzeného a právní jistoty, proto Ústavní soud zpravidla vysloví jen porušení práv a ke zrušení sáhne zcela výjimečně (čl. 3 a čl. 8 Úmluvy)."
+      },
+      {
+        "otazka": "Porušují orgány veřejné moci pozitivní závazky k ochraně oběti násilného trestného činu, jestliže se podání oběti s žádostí o vyrozumění o podmíněném propuštění nedostane k soudu rozhodujícímu o podmíněném propuštění, soud nevyžádá trestní spis a rozhoduje bez znalosti nového trestního stíhání?",
+        "odpoved": "Ano; nedostatečná koordinace a sdílení informací (nepostoupení žádosti věznicí, nedoručení usnesení o zahájení stíhání policejním orgánem) a rozhodování bez trestního spisu a aktuálních informací brání autonomnímu, proaktivnímu a komplexnímu posouzení rizik a znemožňují participační práva oběti, což v souhrnu vede k neústavní sekundární viktimizaci."
+      },
+      {
+        "otazka": "Lze při rozhodování o podmíněném propuštění přihlédnout k novému trestnímu stíhání odsouzeného, aniž by byla porušena presumpce neviny?",
+        "odpoved": "Ano, v rozsahu nezbytném pro posouzení polepšení a prognózy řádného života podle § 88 odst. 1 tr. zák. a za respektování presumpce neviny, tedy bez přičtení trestní odpovědnosti (čl. 40 odst. 1 a 2 Listiny, § 2 odst. 2 tr. ř.)."
+      },
+      {
+        "otazka": "Je dána povinnost soudu, který v prvním stupni odsoudil pachatele, poučit poškozeného podle § 228 odst. 4 tr. ř. a postoupit jeho žádost o informace soudu rozhodujícímu o podmíněném propuštění, o jehož řízení neví?",
+        "odpoved": "Ne; chybějící poučení podle § 228 odst. 4 tr. ř. nemá význam, pokud oběť uplatnila informační práva podle zákona o obětech trestných činů, a nalézací soud nemůže postoupit žádost soudu, o jehož řízení nevěděl, protože odpovědnost za obstarání podkladů nese soud rozhodující o podmíněném propuštění."
+      }
+    ],
+    "pravni_vety": [
+      "Poškozenému nesvědčí ústavně zaručené právo na to, aby odsouzený nebyl podmíněně propuštěn z výkonu trestu; ústavnímu přezkumu podléhají jen neústavní vady řízení o podmíněném propuštění podřaditelné pod čl. 3 nebo čl. 8 Úmluvy.",
+      "Je-li státním orgánům známo předchozí násilí nebo výhrůžky odsouzeného vůči konkrétní oběti, musí být před jeho podmíněným propuštěním provedeno aktuální a individualizované posouzení rizika, umožněna participace oběti a přijato adekvátní operativní opatření; státní orgány jsou povinny si k tomu vzájemně rychle sdílet relevantní informace.",
+      "Při rozhodování o podmíněném propuštění může soud v rozsahu nezbytném pro posouzení polepšení a prognózy řádného života přihlédnout i k jednání odsouzeného, které je předmětem dosud neskončeného trestního stíhání, pokud tím nepřičítá odsouzenému trestní odpovědnost a respektuje presumpci neviny."
+    ],
+    "vysledek": "ústavní stížnosti částečně vyhověno – vysloveno porušení základních práv stěžovatelky usnesením OS v Rakovníku, postupem policejního orgánu a věznice; stížnost proti postupu OS Plzeň-město a návrh na zrušení usnesení o podmíněném propuštění zamítnuty; přiznána náhrada nákladů vůči třem orgánům",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 3 Úmluvy",
+      "čl. 8 Úmluvy",
+      "čl. 7 odst. 1 a 2 Listiny",
+      "čl. 10 odst. 2 Listiny",
+      "čl. 40 odst. 1 a 2 Listiny",
+      "§ 228 odst. 4 tr. ř.",
+      "§ 331 odst. 1 tr. ř.",
+      "§ 160 odst. 2 písm. g) tr. ř.",
+      "§ 2 odst. 2 tr. ř.",
+      "§ 88 odst. 1 tr. zák.",
+      "§ 11 zákona o obětech trestných činů",
+      "§ 82 odst. 1 a 2 písm. a) zákona o Ústavním soudu",
+      "§ 62 odst. 4 a 5 zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "podmíněné propuštění",
+      "oběť trestného činu",
+      "sekundární viktimizace",
+      "pozitivní závazky státu",
+      "participační práva poškozeného",
+      "presumpce neviny",
+      "posouzení rizik",
+      "sdílení informací mezi orgány"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Ústavní soud poprvé věcně přezkoumal ústavní stížnost poškozeného proti podmíněnému propuštění odsouzeného, vymezil limity tohoto přezkumu a pozitivní závazky státu při propuštění pachatele s obecným dopadem.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

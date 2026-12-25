@@ -1,0 +1,66 @@
+{
+  "id": "US:3-972-25_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=3-972-25_1",
+  "spisova_znacka": "III. ÚS 972/25",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-11-26",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 16028,
+  "rozbor": {
+    "shrnuti": "Stěžovatel, stíhaný ve spojené věci čtyř obžalob pro drogovou trestnou činnost včetně zločinu s trestní sazbou 2 až 10 let, žádal o bezplatnou obhajobu nebo obhajobu za sníženou odměnu. Okresní soud a Krajský soud v Ostravě žádost zamítly s tím, že není nemajetný, je práce schopen a jeho dluhy svědčí o špatné platební morálce. Ústavní soud shledal porušení práva na soudní ochranu a práva na obhajobu. Soudy sice popsaly rozporné důkazy, ale neučinily konkrétní závěr o majetkové situaci, neposoudily předpokládanou nákladnost obhajoby ve vztahu k nízkopříjmovému obviněnému s dluhy a nezabývaly se ani přiznáním obhajoby za sníženou odměnu. Krajský soud navíc odmítl odkaz na své jiné rozhodnutí v obdobné věci pouhým tvrzením, že každé řízení je individuální. Ústavní soud proto zrušil usnesení krajského soudu, návrh na zrušení usnesení okresního soudu zamítl, protože pochybení lze napravit ve stížnostním řízení.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušují obecné soudy právo na obhajobu a na soudní ochranu, jestliže zamítnou nárok na bezplatnou obhajobu či obhajobu za sníženou odměnu u nízkopříjmového a zadluženého obviněného, aniž učiní konkrétní závěr o jeho majetkové situaci a posoudí předpokládanou nákladnost obhajoby a možnost hradit ji alespoň zčásti?",
+        "odpoved": "Ano, soudy musí vycházet z aktuální majetkové situace a výdělkových možností obviněného, nikoli z nepodložených hypotéz, a musí zvážit předpokládané náklady obhajoby i přiznání alespoň snížené odměny; jinak porušují čl. 36 odst. 1 a čl. 40 odst. 3 Listiny a § 33 odst. 2 tr. ř."
+      },
+      {
+        "otazka": "Může soud odepřít nárok na bezplatnou obhajobu s odůvodněním, že dluhy obviněného jsou projevem špatné platební morálky a nikoli objektivní nemajetnosti, případně že si neschopnost hradit obhajobu způsobil sám?",
+        "odpoved": "Ne, z hlediska zákona i ústavy nezáleží na tom, proč obviněný nemá dostatek prostředků, a soudy nemohou nad rámec § 33 odst. 2 tr. ř. dovozovat další podmínky, např. objektivní příčiny platební neschopnosti."
+      },
+      {
+        "otazka": "Musí soud při rozhodování o žádosti o bezplatnou obhajobu zohlednit exekučně vymáhané dluhy a omezenou dostupnost prostředků nízkopříjmového obviněného a smí vycházet z jeho dřívější schopnosti zaplatit trest či zvolit obhájce?",
+        "odpoved": "Soud musí přihlédnout k okolnostem oslabujícím možnost obviněného zajistit prostředky, jako jsou exekuce a dluhy; dřívější schopnost zaplatit trest či zvolit obhájce nelze přeceňovat, pokud nebyl zkoumán zdroj příjmů, jenž mohl být i trestnou činností."
+      },
+      {
+        "otazka": "Může soud odmítnout odkaz účastníka na své jiné rozhodnutí v obdobné věci pouze povšechným tvrzením, že každé řízení je přísně individuální?",
+        "odpoved": "Ne, s ohledem na požadavek předvídatelnosti soudního rozhodování musí soud uvést, proč se závěry z obdobné věci neaplikují, tedy že je považuje za nesprávné nebo že jde o věc právně či skutkově odlišnou."
+      }
+    ],
+    "pravni_vety": [
+      "Při rozhodování o nároku na bezplatnou obhajobu či obhajobu za sníženou odměnu musí soud vycházet z aktuální majetkové situace a výdělkových možností obviněného, přihlédnout k jeho dluhům a exekucím a posoudit předpokládanou nákladnost obhajoby; možnost hradit obhajobu alespoň zčásti musí zvážit, jinak porušuje právo na obhajobu.",
+      "Soud nemůže odmítnout nárok na bezplatnou obhajobu s poukazem na to, že si obviněný svou neschopnost obhajobu hradit způsobil sám, ani vyžadovat další podmínku, že platební neschopnost má objektivní příčiny.",
+      "Soud nemůže odmítnout poukaz účastníka na své rozhodnutí v obdobné věci pouze obecným tvrzením o individualitě každého řízení, ale musí uvést, proč se závěry z obdobné věci neaplikují."
+    ],
+    "vysledek": "Ústavní stížnosti částečně vyhověno: usnesení Krajského soudu v Ostravě zrušeno, porušení čl. 36 odst. 1 a čl. 40 odst. 3 Listiny konstatováno; ve zbytku (návrh na zrušení usnesení okresního soudu) zamítnuto.",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 40 odst. 3 Listiny",
+      "čl. 6 odst. 3 písm. c) Úmluvy",
+      "§ 33 odst. 2 tr. ř.",
+      "§ 82 odst. 1 a odst. 3 písm. a) zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "bezplatná obhajoba",
+      "obhajoba za sníženou odměnu",
+      "majetkové poměry obviněného",
+      "majetková potencialita",
+      "právo na obhajobu",
+      "předvídatelnost rozhodování",
+      "nález ÚS"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález shrnuje a rozvíjí ustálenou judikaturu k § 33 odst. 2 tr. ř. (nákladnost obhajoby u nízkopříjmových obviněných, zákaz dodatečných podmínek) a zdůrazňuje povinnost soudů vypořádat se s odkazem na vlastní obdobná rozhodnutí.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "NS:UD-26_Cdo_2906_2026",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_26_Cdo_2906_2026.pdf",
+  "spisova_znacka": "26 Cdo 2906/2026",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-22",
+  "datum_zverejneni": "2026-12-22",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 14310,
+  "rozbor": {
+    "shrnuti": "Žalobkyně, neúspěšná účastnice veřejné soutěže o nejvhodnější nabídku na nájem objektu, se domáhala určení neplatnosti nájemní smlouvy uzavřené mezi vyhlašovatelem soutěže a vítězným účastníkem. Soudy nižších stupňů žalobu zamítly pro nedostatek naléhavého právního zájmu, protože žalobkyně nadále užívala předmět nájmu a uplatňovala své nájemní právo z opční doložky v jiných řízeních. Nejvyšší soud dovolání shledal přípustným a důvodným. Dovodil, že závěry o naléhavém právním zájmu neúspěšného účastníka obchodní veřejné soutěže platí i pro veřejnou soutěž podle § 1772 a násl. o. z., pokud nemá k dispozici jiný účinnější prostředek ochrany. Ostatní řízení se týkají jiné právní pozice žalobkyně (opční doložka) a žaloba na vyklizení je vedena proti ní jako žalované, proto rozsudek odvolacího soudu zrušil a věc mu vrátil.",
+    "klicove_otazky": [
+      {
+        "otazka": "Má neúspěšný účastník veřejné soutěže o nejvhodnější nabídku podle § 1772 a násl. o. z. naléhavý právní zájem na určení neplatnosti smlouvy uzavřené v soutěži mezi vyhlašovatelem a jiným účastníkem, nemá-li jiný účinnější prostředek ochrany svých práv?",
+        "odpoved": "Ano, neúspěšný účastník má v takovém případě naléhavý právní zájem podle § 80 o. s. ř., neboť závěr o neplatnosti smlouvy může ovlivnit jeho právní postavení včetně možnosti uzavřít smlouvu v další soutěži; závěry k obchodní veřejné soutěži se uplatní i podle § 1772 a násl. o. z."
+      },
+      {
+        "otazka": "Vylučuje naléhavý právní zájem neúspěšného účastníka veřejné soutěže na určení neplatnosti smlouvy to, že tentýž účastník uplatňuje v jiných řízeních nájemní právo z opční doložky dřívější smlouvy a je žalován na vyklizení předmětu nájmu?",
+        "odpoved": "Ne, jiná řízení se týkají odlišné právní pozice (oprávněného z opční doložky) a naléhavost zájmu se posuzuje z hlediska možnosti žalovat na plnění z pozice žalobce, nikoli žalovaného (§ 80 o. s. ř.)."
+      }
+    ],
+    "pravni_vety": [
+      "Neúspěšný účastník veřejné soutěže o nejvhodnější nabídku (§ 1772 a násl. o. z.), který nemá k dispozici jiný právní prostředek, jímž by mohl účinněji hájit svá uzavřenou smlouvou dotčená práva, má naléhavý právní zájem (§ 80 o. s. ř.) na určení neplatnosti smlouvy uzavřené v rámci této soutěže mezi vyhlašovatelem a jiným účastníkem.",
+      "Naléhavost právního zájmu na určovací žalobě se posuzuje z hlediska možnosti žalovat na plnění z pozice žalobce, nikoli žalovaného."
+    ],
+    "vysledek": "rozsudek odvolacího soudu zrušen a věc vrácena odvolacímu soudu k dalšímu řízení",
+    "pravni_oblast": "civilní proces",
+    "dotcene_predpisy": [
+      "§ 80 o. s. ř.",
+      "§ 1772 o. z.",
+      "§ 1778 o. z.",
+      "§ 281 obch. zák.",
+      "§ 287 odst. 2 obch. zák.",
+      "§ 237 o. s. ř.",
+      "§ 243e o. s. ř."
+    ],
+    "klicova_slova": [
+      "veřejná soutěž o nejvhodnější nabídku",
+      "určovací žaloba",
+      "naléhavý právní zájem",
+      "neplatnost nájemní smlouvy",
+      "neúspěšný účastník soutěže",
+      "opční doložka"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Nejvyšší soud poprvé v poměrech občanského zákoníku řeší otázku naléhavého právního zájmu neúspěšného účastníka veřejné soutěže o nejvhodnější nabídku a rozšiřuje na ni dřívější judikaturu k obchodní veřejné soutěži.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

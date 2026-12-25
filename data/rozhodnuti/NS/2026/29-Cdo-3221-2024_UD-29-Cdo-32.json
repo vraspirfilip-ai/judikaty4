@@ -1,0 +1,59 @@
+{
+  "id": "NS:UD-29_Cdo_3221_2024",
+  "soud": "NS",
+  "url": "https://www.nsoud.cz/fileadmin/user_upload/Uredni_deska/UD_-_civilni/Vyhlas._zneni_rozsudku_29_Cdo_3221_2024.pdf",
+  "spisova_znacka": "29 Cdo 3221/2024",
+  "ecli": "",
+  "forma": "rozsudek",
+  "datum_rozhodnuti": "2026-12-22",
+  "datum_zverejneni": "2026-12-22",
+  "kategorie": "",
+  "extra": {
+    "zdroj": "úřední deska",
+    "zmena": "",
+    "ma_oduvodneni": false
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 23851,
+  "rozbor": {
+    "shrnuti": "Zhotovitel stavby se po objednateli domáhal vrácení částky vyplacené z bankovní záruky, kterou objednatel čerpal poté, co nechal vady střešního systému odstranit třetí osobou na náklady zhotovitele. Soudy nižších stupňů žalobu zamítly. Nejvyšší soud shledal dovolání přípustným jen k otázce, zda lze po koncentraci řízení přihlédnout k námitce o (ne)připočtení DPH k nákladům na opravu. Nárok na náhradu nákladů na odstranění vad třetí osobou podle něj bankovní záruka za povinnosti v záruční době zajišťuje, a to i když byl uplatněn až po jejím uplynutí. Povinnost soudů odůvodnit, proč určily náklady včetně DPH, však existuje bez ohledu na procesní aktivitu účastníka; odvolací soud ji nesplnil, proto je jeho posouzení neúplné. Rozsudek proto zrušil v rozsahu 3.003.923 Kč s příslušenstvím a ve výrocích o nákladech i navazující usnesení, jinak dovolání odmítl.",
+    "klicove_otazky": [
+      {
+        "otazka": "Zajišťuje bankovní záruka sjednaná k zajištění splnění povinností zhotovitele v záruční době i nárok objednatele na náhradu nákladů na odstranění vad díla třetí osobou, jestliže vady vznikly a byly vytčeny v záruční době, ale náklady byly vyúčtovány až po jejím uplynutí?",
+        "odpoved": "Ano, takový nárok vznikl z porušení povinnosti odstranit vady v záruční době; zvolený způsob odstranění vad (třetí osobou na účet zhotovitele) na tom nic nemění, neboť obsah práv z bankovní záruky určuje záruční listina (§ 313 a násl. obch. zák.)."
+      },
+      {
+        "otazka": "Musí soud odůvodnit, proč určil výši účelně vynaložených nákladů na odstranění vad díla včetně daně z přidané hodnoty, i když námitku proti jejímu připočtení vznesl účastník až po koncentraci řízení?",
+        "odpoved": "Ano, povinnost konkretizovat důvody pro určení výše nákladů s DPH má soud bez ohledu na procesní aktivitu účastníka; neučiní-li tak, je právní posouzení neúplné a tím nesprávné."
+      }
+    ],
+    "pravni_vety": [
+      "Bankovní záruka zajišťující splnění povinností zhotovitele v záruční době zajišťuje i nárok objednatele na náhradu nákladů na odstranění vad díla třetí osobou na účet zhotovitele, jestliže tento nárok vznikl z porušení povinnosti vady v záruční době odstranit; okamžik uplatnění či vyúčtování nákladů po uplynutí záruční doby je bez významu."
+    ],
+    "vysledek": "rozsudek odvolacího soudu zrušen v potvrzujícím výroku ve věci samé ohledně 3.003.923 Kč s příslušenstvím, ve výrocích o nákladech a související usnesení o nákladech zrušeno, věc vrácena odvolacímu soudu; jinak dovolání odmítnuto",
+    "pravni_oblast": "obchodní a korporátní právo",
+    "dotcene_predpisy": [
+      "§ 313 obch. zák.",
+      "§ 237 o. s. ř.",
+      "§ 243c o. s. ř.",
+      "§ 118a odst. 3 o. s. ř.",
+      "§ 118b odst. 1 o. s. ř.",
+      "§ 127 odst. 1 o. s. ř.",
+      "§ 92e zákona o DPH"
+    ],
+    "klicova_slova": [
+      "bankovní záruka",
+      "záruční doba",
+      "vady díla",
+      "odstranění vad třetí osobou",
+      "DPH",
+      "koncentrace řízení",
+      "smlouva o dílo"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Rozhodnutí potvrzuje ustálenou judikaturu k bankovní záruce a řeší dosud nezodpovězenou otázku povinnosti soudu odůvodnit výši nákladů včetně DPH navzdory koncentraci řízení.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

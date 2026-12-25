@@ -1,0 +1,72 @@
+{
+  "id": "US:1-2415-26_1",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2415-26_1",
+  "spisova_znacka": "I. ÚS 2415/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-11-19",
+  "datum_zverejneni": "2026-12-18",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 49. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-49-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 42441,
+  "rozbor": {
+    "shrnuti": "Nezletilý stěžovatel zachycený na záznamech ze skryté kamery podal k ÚOOÚ stížnost podle čl. 77 GDPR; ÚOOÚ zahájil přestupkové řízení s Českou televizí a další osobou a poté jej zastavil. Správní soudy odmítly stěžovatelovu žalobu proti usnesení o zastavení pro nedostatek aktivní legitimace, protože nebyl účastníkem přestupkového řízení. Ústavní soud ústavní stížnost zamítl. Řízení o stížnosti podle čl. 77 GDPR je samostatné a vede se podle hlavy VI správního řádu, přestupkové řízení se týká jen vztahu státu a obviněného a GDPR nezakládá právo na uložení sankce. Subjekt údajů má právo na plný soudní přezkum rozhodnutí o stížnosti včetně meze uvážení při volbě nápravného opatření, takže ÚOOÚ musí o původní stížnosti rozhodnout. NSS nepoložením předběžné otázky Soudnímu dvoru základní práva neporušil, protože šlo o výklad vnitrostátního práva.",
+    "klicove_otazky": [
+      {
+        "otazka": "Je v souladu s právem na účinnou soudní ochranu (čl. 36 Listiny, čl. 47 Listiny EU, čl. 78 GDPR), že subjekt údajů, jehož stížnost podle čl. 77 GDPR vedla k přestupkovému řízení, nemůže podat správní žalobu proti rozhodnutí o zastavení tohoto řízení, jestliže nebyl jeho účastníkem?",
+        "odpoved": "Ano, pokud ÚOOÚ o stížnosti samostatně rozhodne a toto rozhodnutí podléhá plnému soudnímu přezkumu; přestupkové řízení se týká vztahu státu a obviněného a GDPR nezakládá právo na uložení sankce (čl. 78 GDPR, § 65 s. ř. s.)."
+      },
+      {
+        "otazka": "Jaké náležitosti musí mít rozhodnutí dozorového úřadu o stížnosti podle čl. 77 GDPR a jak rozsáhlý je jeho soudní přezkum?",
+        "odpoved": "Rozhodnutí musí obsahovat závěr, zda zpracování porušilo GDPR, a úvahu o volbě nápravného opatření podle čl. 58 odst. 2 GDPR či důvod jeho neuložení; správní soud je přezkoumá v plné jurisdikci, zda úřad jednal s řádnou péčí a dodržel meze uvážení, aniž by nahrazoval jeho diskreci."
+      },
+      {
+        "otazka": "Splňuje zásady rovnocennosti a efektivity vnitrostátní procesní úprava, podle níž se stížnost podle čl. 77 GDPR vyřizuje v řízení o žádosti podle hlavy VI správního řádu odděleně od přestupkového řízení?",
+        "odpoved": "Ano, tato úprava není méně příznivá než ochrana jiných vnitrostátních práv a výkon práv z unijního práva neznemožňuje ani nadměrně neztěžuje, za předpokladu splnění požadavků na rozhodnutí o stížnosti a následný soudní přezkum."
+      },
+      {
+        "otazka": "Porušuje nejvyšší správní soud právo na soudní ochranu a zákonného soudce, jestliže nepoloží Soudnímu dvoru předběžnou otázku ohledně rozdílu mezi rozhodnutím o stížnosti podle čl. 77 GDPR a rozhodnutím v přestupkovém řízení?",
+        "odpoved": "Ne, pokud pochybnosti spočívají ve výkladu vnitrostátního práva v mezích procesní autonomie a výklad unijního práva byl judikaturou Soudního dvora objasněn (acte éclairé), a soud to řádně odůvodnil (čl. 267 SFEU)."
+      }
+    ],
+    "pravni_vety": [
+      "Subjekt údajů nemá právo na soudní přezkum rozhodnutí vydaného v přestupkovém řízení s jinou osobou, má však právo na plný a účinný soudní přezkum rozhodnutí dozorového úřadu o své stížnosti podle čl. 77 GDPR, včetně dodržení mezí uvážení při volbě nápravného opatření.",
+      "Dozorový úřad musí o stížnosti podle čl. 77 GDPR rozhodnout rozhodnutím obsahujícím závěr, zda zpracování porušilo GDPR, a úvahu o použití nápravných pravomocí podle čl. 58 odst. 2 GDPR, případně o důvodech, proč od nich upouští."
+    ],
+    "vysledek": "ústavní stížnost zamítnuta",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 a 2 Listiny",
+      "čl. 38 odst. 1 Listiny",
+      "čl. 47 Listiny základních práv EU",
+      "čl. 77 GDPR",
+      "čl. 78 GDPR",
+      "čl. 58 odst. 2 GDPR",
+      "čl. 267 SFEU",
+      "§ 65 s. ř. s.",
+      "§ 46 odst. 1 s. ř. s.",
+      "hlava VI správního řádu",
+      "čl. 10a Ústavy"
+    ],
+    "klicova_slova": [
+      "GDPR",
+      "stížnost podle čl. 77 GDPR",
+      "účinná soudní ochrana",
+      "aktivní legitimace",
+      "přestupkové řízení",
+      "procesní autonomie",
+      "předběžná otázka",
+      "Úřad pro ochranu osobních údajů"
+    ],
+    "vyznam": "vysoký",
+    "duvod_vyznamu": "Nález s obecným dopadem vyjasňuje procesní rámec a rozsah soudního přezkumu vyřízení stížnosti podle GDPR v českém správním právu a zavazuje ÚOOÚ i správní soudy.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}

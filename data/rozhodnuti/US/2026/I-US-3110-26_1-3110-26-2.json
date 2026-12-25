@@ -1,0 +1,58 @@
+{
+  "id": "US:1-3110-26_2",
+  "soud": "US",
+  "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-3110-26_2",
+  "spisova_znacka": "I. ÚS 3110/26",
+  "ecli": "",
+  "forma": "nález",
+  "datum_rozhodnuti": "2026-12-01",
+  "datum_zverejneni": "2026-12-21",
+  "kategorie": "",
+  "extra": {
+    "zdroj_titulek": "Souhrn nálezů vyhlášených v 50. týdnu roku 2026",
+    "zdroj_odkaz": "https://www.usoud.cz/aktualne/souhrn-nalezu-vyhlasenych-v-50-tydnu-roku-2026"
+  },
+  "zpracovano": "2026-12-25T17:37:52+01:00",
+  "delka_textu": 9406,
+  "rozbor": {
+    "shrnuti": "Stěžovatel podal po vyhlášení usnesení o výkonu zbytku trestu blanketní stížnost a jeho obhájce následně včas zaslal okresnímu soudu doplnění odůvodnění, o jehož zaslání byl informován den před předložením spisu stížnostnímu soudu. Doplnění nebylo ke spisu připojeno a krajský soud stížnost zamítl, aniž by k němu přihlédl. Ústavní soud shledal, že soudy pochybily, neboť doplnění řádně doručené soudu prvního stupně nepřipojily ke spisu, a že tím porušily právo na soudní ochranu a právo na obhajobu. Pochybení nelze klást k tíži stěžovateli, neboť mohlo reálně ovlivnit výsledek řízení a krajský soud se doplněním nezabýval ani v rozsahu revizního principu. Napadené usnesení proto zrušil.",
+    "klicove_otazky": [
+      {
+        "otazka": "Porušuje stížnostní soud právo na soudní ochranu a právo na obhajobu, jestliže rozhodne o stížnosti obviněného v trestním řízení bez přihlédnutí k doplnění jejího odůvodnění, které obhájce včas zaslal soudu prvního stupně, ale ten je nepřipojil ke spisu předloženému stížnostnímu soudu?",
+        "odpoved": "Ano, porušuje, neboť pochybení soudů nelze klást k tíži stěžovatele a skutečnosti v doplnění mohly reálně ovlivnit výsledek řízení, přičemž se jimi stížnostní soud nezabýval ani v rozsahu revizního principu (čl. 36 odst. 1 a čl. 40 odst. 3 Listiny)."
+      },
+      {
+        "otazka": "Lze judikaturu o povinnosti soudu při blanketní stížnosti vyčkat doplnění odůvodnění vztáhnout obdobně i na situaci, kdy si stěžovatel lhůtu k doplnění nevyhradil, ale řádně doručené doplnění nebylo předloženo stížnostnímu soudu?",
+        "odpoved": "Ano, závěry judikatury lze vztáhnout obdobně, protože soudy nepostupovaly bez ohledu na vyhrazenou lhůtu, ale chybně nepřipojily ke spisu řádně doručené doplnění, a obhájce jednal v dobré víře."
+      }
+    ],
+    "pravni_vety": [
+      "Nepřipojí-li soud prvního stupně ke spisu předkládanému stížnostnímu soudu řádně a včas doručené doplnění odůvodnění stížnosti obviněného a stížnostní soud rozhodne bez přihlédnutí k němu, porušuje tím právo obviněného na soudní ochranu a právo na obhajobu, jestliže se jeho obsahem nezabýval ani v rozsahu revizního principu a mohlo ovlivnit výsledek řízení."
+    ],
+    "vysledek": "Ústavní stížnosti vyhověno, porušení čl. 36 odst. 1 a čl. 40 odst. 3 Listiny konstatováno a usnesení Krajského soudu v Hradci Králové - pobočky v Pardubicích zrušeno.",
+    "pravni_oblast": "ústavní právo a základní práva",
+    "dotcene_predpisy": [
+      "čl. 36 odst. 1 Listiny",
+      "čl. 40 odst. 3 Listiny",
+      "čl. 87 odst. 1 písm. d) Ústavy",
+      "§ 143 odst. 1 tr. ř.",
+      "§ 2 odst. 4 tr. ř.",
+      "§ 82 odst. 2 písm. a) zákona o Ústavním soudu",
+      "§ 82 odst. 3 písm. a) zákona o Ústavním soudu"
+    ],
+    "klicova_slova": [
+      "blanketní stížnost",
+      "doplnění odůvodnění stížnosti",
+      "právo na obhajobu",
+      "právo na soudní ochranu",
+      "stížnostní soud",
+      "revizní princip",
+      "podmíněné propuštění"
+    ],
+    "vyznam": "střední",
+    "duvod_vyznamu": "Nález aplikuje a rozšiřuje ustálenou judikaturu o blanketních stížnostech na situaci, kdy doplnění odůvodnění nebylo připojeno ke spisu, ale nejde o změnu či sjednocení judikatury.",
+    "jen_procesni": false
+  },
+  "model": "claude-sonnet-5-5",
+  "davka": "msgbatch_01PenF1L26oinm6aY19SrRkf"
+}
